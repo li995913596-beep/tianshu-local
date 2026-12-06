@@ -12,6 +12,17 @@ body { margin: 0; padding: 0; background: #000; display: flex; justify-content: 
 <body>
 <div id="container"></div>
 <script>
+// 提供 Flash ExternalInterface 需要的 JS 函数
+function checkSoundPlugins() {
+    console.log("checkSoundPlugins called");
+    return false;  // 返回 false 表示没有 WMP
+}
+
+// 其他可能需要的函数
+function getUrl() { return ""; }
+function closeConn() { console.log("closeConn"); }
+function addBookmark() { console.log("addBookmark"); }
+
 window.RufflePlayer = window.RufflePlayer || {};
 window.addEventListener("load", function() {
     const ruffle = window.RufflePlayer.newest();
