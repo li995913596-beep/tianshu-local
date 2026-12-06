@@ -9,10 +9,10 @@
 <login>0</login>
 <debug>1</debug>
 <multiopen>1</multiopen>
-<localconnection>3</localconnection>
+<localconnection>0</localconnection>
 <operation_com>0</operation_com>
-<sound_url>http://localhost:8080/sound</sound_url>
-<resource_url>http://localhost:8080/</resource_url>
+<sound_url>./sound/</sound_url>
+<resource_url>./</resource_url>
 <cookie_login>0</cookie_login>
 <language>zh_CN</language>
 <layout>layout_CN</layout>
