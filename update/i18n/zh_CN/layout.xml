@@ -12,4 +12,7 @@
 <UserLogin_regBtn x="380" y="252" width="98" height="26" />
 <UserLogin_webBtn x="380" y="290" width="98" height="26" />
 <UserLogin_soundOffCB x="-220" y="265" width="90" height="223" />
+<UserLogin_textWelcome x="200" y="20" width="200" height="30" />
+<UserLogin_textUsername x="50" y="52" width="70" height="20" />
+<UserLogin_textPassword x="50" y="86" width="70" height="20" />
 </layout>
