@@ -5,34 +5,31 @@
 <title>天书奇谈 - 本地版</title>
 <style>
 body { margin: 0; padding: 0; background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-#container { width: 1005px; height: 600px; }
+#container { width: 1005px; height: 600px; background: #111; }
 </style>
-<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 </head>
 <body>
-<div id="container"></div>
+<div id="container">
+    <object type="application/x-shockwave-flash" data="Loading_0.9.43.648.swf" width="1005" height="600">
+        <param name="movie" value="Loading_0.9.43.648.swf">
+        <param name="quality" value="high">
+        <param name="AllowScriptAccess" value="always">
+        <param name="wmode" value="opaque">
+    </object>
+</div>
+
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 <script>
-// 提供 Flash ExternalInterface 需要的 JS 函数
-function checkSoundPlugins() {
+// JS functions for ExternalInterface
+window.checkSoundPlugins = function() {
     console.log("checkSoundPlugins called");
-    return false;  // 返回 false 表示没有 WMP
-}
+    return false;
+};
+window.getUserId = function() { return ""; };
+window.insertJs = function(url) { console.log("insertJs:", url); };
+window.setcookie = function(n, v, d) { console.log("setcookie:", n, v); };
 
-// 其他可能需要的函数
-function getUrl() { return ""; }
-function closeConn() { console.log("closeConn"); }
-function addBookmark() { console.log("addBookmark"); }
-
-window.RufflePlayer = window.RufflePlayer || {};
-window.addEventListener("load", function() {
-    const ruffle = window.RufflePlayer.newest();
-    const player = ruffle.createPlayer();
-    const container = document.getElementById("container");
-    container.appendChild(player);
-    player.style.width = "1005px";
-    player.style.height = "600px";
-    player.load("Loading_0.9.43.648.swf");
-});
+console.log("Page loaded, waiting for Ruffle...");
 </script>
 </body>
 </html>
