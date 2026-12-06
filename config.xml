@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <server>localhost</server>
+    <port>8080</port>
+    <resource_url>./</resource_url>
+    <version>0.9.43.648</version>
+    <debug>true</debug>
+</config>
