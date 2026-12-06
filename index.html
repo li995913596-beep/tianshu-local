@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>天书奇谈 - 本地版</title>
+<style>
+body { margin: 0; padding: 0; background: #000; }
+#flashcontent { 
+    position: absolute; 
+    top: 50%; 
+    left: 50%; 
+    margin: -300px 0 0 -502px; 
+}
+</style>
+<script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+</head>
+<body>
+<div id="flashcontent">
+    <p style="color:#fff;text-align:center;padding-top:200px;">
+        正在加载游戏...<br><br>
+        如果无法显示，请安装 <a href="https://ruffle.rs/" style="color:#4af;">Ruffle</a> 浏览器扩展
+    </p>
+</div>
+
+<script>
+var so = new SWFObject("Loading_0.9.43.648.swf", "Loading", "1005", "600", "9", "#000000");
+so.addParam("quality", "high");
+so.addParam("AllowScriptAccess", "always");
+so.addParam("menu", "false");
+so.addParam("wmode", "opaque");
+so.write("flashcontent");
+</script>
+</body>
+</html>
