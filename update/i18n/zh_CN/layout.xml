@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layout>
-<UserLogin>
-<x>0</x>
-<y>0</y>
-<width>1005</width>
-<height>600</height>
-</UserLogin>
-<LoginPanel>
-<x>300</x>
-<y>200</y>
-<width>400</width>
-<height>300</height>
-</LoginPanel>
-</layout>
+<layouts>
+<item name="UserLogin" x="0" y="0" width="1005" height="600"/>
+<item name="LoginPanel" x="300" y="200" width="400" height="300"/>
+<item name="ServerList" x="100" y="100" width="800" height="400"/>
+</layouts>
