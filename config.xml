@@ -25,5 +25,5 @@
 <app_url/>
 <login_url/>
 <gm_mail>0</gm_mail>
-<double_click>0</double_click>
+<double_click>1</double_click>
 </config>
