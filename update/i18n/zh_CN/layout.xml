@@ -1,33 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layout>
-<UserLogin>
-<x>0</x>
-<y>0</y>
-<width>1005</width>
-<height>600</height>
-</UserLogin>
-<UserLogin_inputBg1>
-<x>350</x>
-<y>250</y>
-<width>300</width>
-<height>40</height>
-</UserLogin_inputBg1>
-<UserLogin_inputBg2>
-<x>350</x>
-<y>300</y>
-<width>300</width>
-<height>40</height>
-</UserLogin_inputBg2>
-<UserLogin_btnLogin>
-<x>400</x>
-<y>360</y>
-<width>100</width>
-<height>40</height>
-</UserLogin_btnLogin>
-<LoginPanel>
-<x>300</x>
-<y>200</y>
-<width>400</width>
-<height>300</height>
-</LoginPanel>
-</layout>
+<root>
+<layout name="UserLogin" x="0" y="0" w="1005" h="600"/>
+<layout name="UserLogin_inputBg1" x="350" y="250" w="300" h="40"/>
+<layout name="UserLogin_inputBg2" x="350" y="300" w="300" h="40"/>
+<layout name="UserLogin_btnLogin" x="400" y="360" w="100" h="40"/>
+<layout name="UserLogin_username" x="360" y="255" w="280" h="30"/>
+<layout name="UserLogin_password" x="360" y="305" w="280" h="30"/>
+</root>
