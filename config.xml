@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <config>
-    <server>localhost</server>
-    <port>8080</port>
-    <resource_url>./</resource_url>
-    <version>0.9.43.648</version>
-    <debug>true</debug>
+<version>0.9.43.648</version>
+<server_ip>127.0.0.1</server_ip>
+<server_port>7800</server_port>
+<username>test</username>
+<password>123456</password>
+<policy_url></policy_url>
+<login>0</login>
+<debug>1</debug>
+<multiopen>1</multiopen>
+<localconnection>3</localconnection>
+<operation_com>0</operation_com>
+<sound_url>http://localhost:8080/sound</sound_url>
+<resource_url>http://localhost:8080/</resource_url>
+<cookie_login>0</cookie_login>
+<language>zh_CN</language>
+<layout>layout_CN</layout>
+<charge_type>0</charge_type>
+<currency_type>0</currency_type>
+<shortcut></shortcut>
+<vip_abroad>0</vip_abroad>
+<server_url>localhost</server_url>
+<survey_url/>
+<app_url/>
+<login_url/>
+<gm_mail>0</gm_mail>
+<double_click>0</double_click>
 </config>
