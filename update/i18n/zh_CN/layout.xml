@@ -1,32 +1,3071 @@
-<?xml version="1.0" encoding="utf-8"?>
-<layout>
-<UserLogin x="0" y="0" width="1005" height="600" />
-<UserLogin_inputBg1 x="126" y="50" width="110" height="25" />
-<UserLogin_inputBg2 x="126" y="84" width="110" height="25" />
-<UserLogin_username x="130" y="52" width="100" height="20" />
-<UserLogin_inputName x="130" y="52" width="100" height="20" />
-<UserLogin_password x="130" y="86" width="100" height="20" />
-<UserLogin_inputPassword x="130" y="86" width="100" height="20" />
-<UserLogin_loginBtn x="18" y="142" />
-<UserLogin_saveCB x="40" y="115" width="100" height="24" />
-<UserLogin_forceCB x="150" y="115" width="100" height="24" />
-<UserLogin_facebook x="380" y="214" width="98" height="26" />
-<UserLogin_regBtn x="380" y="252" width="98" height="26" />
-<UserLogin_webBtn x="380" y="290" width="98" height="26" />
-<UserLogin_soundOffCB x="-220" y="265" width="90" height="223" />
-<UserLogin_textWelcome x="200" y="20" width="200" height="30" />
-<UserLogin_textUsername x="50" y="52" width="70" height="20" />
-<UserLogin_textName x="50" y="52" width="70" height="20" />
-<UserLogin_textPassword x="50" y="86" width="70" height="20" />
-<UserLogin_textPassWord x="50" y="86" width="70" height="20" />
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Panel>
+	<UserLogin width="265" height="200" x="267" y="210" />
+	<UserLogin_inputBg1 x="125" y="57" />
+	<UserLogin_inputBg2 x="125" y="84" />
+	<UserLogin_textWelcome x="265" y="60" />
+	<UserLogin_textName x="115" y="58" />
+	<UserLogin_textPassWord x="115" y="85" />
+	<UserLogin_inputName x="126" y="57" width="110" height="25" />
+	<UserLogin_inputPassword x="126" y="84" width="110" height="25" />
+	<UserLogin_loginBtn x="18" y="142" />
+	<UserLogin_saveCB x="40" y="115" width="100" height="24" />
+	<UserLogin_forceCB x="150" y="115" width="100" height="24" />
+	<UserLogin_facebook x="380" y="214" width="98" height="26" />
+	<UserLogin_regBtn x="380" y="252" width="98" height="26" />
+	<UserLogin_webBtn x="380" y="290" width="98" height="26" />
+	<UserLogin_soundOffCB x="-220" y="265" width="90" height="223" />
+	<!---------------------------------------------选线start-------------------------------------------->
+	<SelectLine width="275" height="366" x="90" y="210" />
+	<SelectLineMore height="445" />
+	<SelectLine_lineBtn x="20" y="50" height="32" width="236" />
+	<SelectLine_backBtn x="55" y="-40" />
+	<SelectLine_text x="45" y="30" />
+	<SelectLine_input x="30" y="28" />
+	<!---------------------------------------------选线end-------------------------------------------->
+	<!---------------------------------------------创建人物start-------------------------------------------->
+	<CreateRole width="220" height="365" x="90" y="210" />
+	<CreateRole_portrait y="64" />
+	<CreateRole_title x="257" y="10" />
+	<CreateRole_titleBg x="238" y="0" />
+	<CreateRole_role x="235" y="62" width="110" height="77" />
+	<CreateRole_roleClick width="160" height="280" />
+	<CreateRole_roleBg x="233" y="60" height="77" />
+	<CreateRole_subImg y="287" />
+	<CreateRole_input x="323" y="391" width="105" height="18" />
+	<CreateRole_inputBg x="150" y="365" />
+	<CreateRole_text x="235" y="392" />
+	<CreateRole_confirmBtn x="261" y="428" />
+	<CreateRole_backBtn x="421" y="428" />
+	<CreateRole_desc x="493" y="100" width="165" height="215" />
+	<CreateRole_step1 x="100" y="-50" />
+	<CreateRole_step2 x="420" y="300" />
+	<CreateRole_step3 x="60" y="350" />
+	<CreateRole_load width="160" height="290"/>
+	<!---------------------------------------------创建人物end-------------------------------------------->
+	<!---------------------------------------------选择人物start-------------------------------------------->
+	<SelectRole width="220" height="365" x="90" y="210" />
+	<SelectRole_portrait y="64" />
+	<SelectRole_title width="666" height="40" />
+	<SelectRole_titleBg x="238" y="0" />
+	<SelectRole_role x="240" y="60" height="60" />
+	<SelectRole_text x="490" y="160" />
+	<SelectRole_desc x="490" y="160" width="170" height="119" />
+	<SelectRole_load width="160" height="290"/>
+	<SelectRole_frame width="73" height="44" x="5" y="5" />
+	<SelectRole_roleGlow x="-2" y="-2" />
+	<SelectRole_textTop y="163" />
+	<SelectRole_textLeft x="530" y="180" height="18" />
+	<SelectRole_subImg y="287" />
+	<SelectRole_textRight x="622" y="180" height="18" />
+	<SelectRole_confirmBtn x="260" y="419" width="143" height="67" />
+	<!---------------------------------------------选择人物end-------------------------------------------->
+	<!---------------------------------------------公告面板（公告+活动+排行榜+新手奖励）start-------------------------------------------->
+	<PlacardPanel width="620" height="400" y="118" />
+	<PlacardPanel_bg x="90" y="118" />
+	<PlacardPanel_board x="22" y="55" />
+	<PlacardPanel_active x="30" y="60" />
+	<PlacardPanel_loginTextarea x="0" y="20" width="252" height="300" />
+	<PlacardPanel_loginBonus x="255" y="0" />
+	<PlacardPanel_billboard x="27" y="50" />
+	<PlacardPanel_billboardTab x="110" y="0" width="50"/>
+	<PlacardPanel_billBoardactive x="380" />
+	<PlacardPanel_bill x="110" y="280" />
+	<PlacardPanel_petChest x="110" y="280" />
+	<PlacardPanel_petChestName x="155" y="0" />
+	<PlacardPanel_boxNum x="0" y="0" width="378" height="27" />
+	<PlacardPanel_bonus x="30" y="45" />
+	<PlacardPanel_bonusList x="0" y="0" width="100" height="335" />
+	<PlacardPanel_bonusRightBtn x="523" width="80" height="27" />
+	<PlacardPanel_bonusRTBtn y="50" height="30" />
+	<PlacardPanel_bonusRBBtn y="-20" height="30" />
+	<PlacardPanel_bonusGrid x="110" y="20" width="378" height="378" hWidth="50,180,70,78,100" hHeight="25" />
+	<PlacardPanel_activeGrid x="0" y="0" width="240" height="480" hWidth="100,140,65,185" hHeight="25" />
+	<PlacardPanel_activeText x="0" y="240" width="480" height="70" />
+	<RaceRank_bonusGrid x="14" y="77" width="562" height="213" hWidth="56,118,56,118,79,56,79" hHeight="26" />
+	<RaceServer_bonusGrid x="14" y="42" width="555" height="350" hWidth="103,264,96,96" hHeight="26" />
+	<CampRank_bonusGrid x="14" y="77" width="562" height="278" hWidth="56,118,56,118,107,107" hHeight="26" />
+	<CrossServerRace_bonusGrid x="14" y="42" width="555" height="350" hWidth="56,83,216,72,74,70" hHeight="26" />
+	<Bonus_tab x="0" y="0" width="60" />
+	<Bonus_sprite y="20" />
+	<Bonus_bg1 x="0" y="0" />
+	<Bonus_bg2 x="0" y="154" />
+	<Bonus_title1 x="190" y="0" width="475" height="28" />
+	<Bonus_title2 width="475" height="340" />
+	<Bonus_descText x="60" y="26" />
+	<Bonus_newText x="5" y="225" />
+	<Bonus_bonusText x="5" y="254" width="470" height="4" />
+	<Bonus_frame x="0" y="20" width="475" height="310" />
+	<Bonus_freeBtn x="340" y="128" width="120" height="19" />
+	<Bonus_buyBtn x="80" y="286" width="80" height="19" />
+	<Bonus_ChargeBtn x="320" y="286" width="80" height="19" />
+	<Bonus_grid row="5" x="33" y="48" width="90" height="55" />
+	<Bonus_grid2 x="10" y="190" />
+	<Bonus_gridText x="-15" y="33" />
+	<Bonus_platinaText1 x="95" y="100" />
+	<Bonus_platinaText2 x="95" y="200" />
+	<Bonus_platinaBtn1 x="350" y="100" width="120" height="19" />
+	<Bonus_platinaBtn2 x="350" y="200" width="120" height="19" />
+	<Bonus_stepText x="150" y="14" />
+	<Bonus_descText2 x="60" y="24" />
+	<Bonus_title3 x="190" y="4" />
+	<Bonus_freeBtn2 x="340" y="280" width="120" height="19" />
+	<Bonus_gridPointVIP1 x="40" y="100" />
+	<Bonus_gridPointVIP2 x="40" y="200" />
+	<LoginBonus_title x="95" y="0" />
+	<LoginBonus_frame x="2" y="20" width="232" height="0" />
+	<LoginBonus_dayTitle width="190" height="86" />
+	<LoginBonus_dayText x="0" y="60" />
+	<LoginBonus_dayDesc x="0" y="85" width="238" height="83" />
+	<LoginBonus_dayItem x="130" y="25" />
+	<LoginBonus_dayBtn x="196" y="62" width="40" />
+	<LoginBonus_bg1 x="0" y="30" width="190" height="27" />
+	<LoginBonus_silverBg x="0" y="180" width="145" height="18" align="left"/>
+	<LoginBonus_silverMoney x="0" y="210" />
+	<LoginBonus_silverItem x="130" y="175" />
+	<LoginBonus_silverText x="0" y="180" />
+	<LoginBonus_silverBtn x="196" y="215" width="40" />
+	<LoginBonus_divide x="3" y="245" width="185" height="0" />
+	<LoginBonus_goldBg x="0" y="255" width="145" height="18" align="left"/>
+	<LoginBonus_goldMoney x="0" y="285" />
+	<LoginBonus_goldItem x="130" y="247" />
+	<LoginBonus_goldText x="0" y="255" />
+	<LoginBonus_goldBtn x="196" y="285" width="40" />
+	<LoginBonus_bitmap x="150" y="175" height="75" />
+	<LoginBonus_textLess x="145" />
+	<LoginBonus_textMore x="190" />
+	<LoginBonus_protectLoginBtn x="396" y="62" width="50"/>
+	<BillBoard_col1 width="80" />
+	<BillBoard_col2 width="180" />
+	<BillBoard_col3 width="90" />
+	<BillBoard_col4 width="138" />
+	<BillBoard_col2Old width="100" />
+	<BillBoard_col3Old width="70" />
+	<BillBoard_col4Old width="78" />
+	<BillBoard_text x="2" y="5" />
+	<BillBoard_textArea x="110" y="210" width="378" height="57" />
+	<BillBoard_chestTextArea width="290" />
+	<BillBoard_chestText width="140" height="20" />
+	<BillBoard_petChestText width="140" height="20" />
+	<BillBoard_chestFrame x="0" y="0" width="225" height="50" />
+	<BillBoard_petChestFrame x="0" y="0" width="225" height="50" />
+	<BillBoard_petChestInput x="-59" y="25" width="140" />
+	<!---------------------------------------------公告面板（公告+活动+排行榜+新手奖励）end-------------------------------------------->
+	<!---------------------------------------------自动寻路面板start-------------------------------------------->
+	<NpcPanel x="50" y="130" width="240" height="400" />
+	<NpcPanel_accordion x="13" y="44" height="270" />
+	<NpcPanel_label height="20" />
+	<NpcPanel_list x="0" y="0" width="207" />
+	<NpcPanel_listBtn x="5" y="0" />
+	<NpcPanel_input x="-43" y="-10" width="210" />
+	<NpcPanel_title x="60" y="-18" />
+	<NpcPanel_scrollPanel x="5" width="206" />
+	<NpcPanel_button x="75" y="-10" width="90" />
+	<!---------------------------------------------自动寻路面板end-------------------------------------------->
+	<!---------------------------------------------商城面板start-------------------------------------------->
+	<MallPanel width="535" height="360" />
+	<MallPanel_tabBar1 x="20" y="53" width="73" />
+	<MallPanel_tabBar2 x="430" y="88" width="79" height="24" />
+	<MallPanel_frame x="20" y="73" width="410" height="250" />
+	<MallPanel_input x="362" y="45" width="109" />
+	<MallPanel_grid row="6" col="10" x="30" y="83" width="40" height="40" />
+	<MallPanel_gridBg x="-2" y="-2" />
+	<MallPanel_chargGoldButton x="440" y="290" width="75" height="27" />
+	<MallPanel_purchaseBtn x="440" y="320" width="75" height="27" />
+	<MallPanel_item width="32" height="32" />
+	<!---------------------------------------------商城面板end-------------------------------------------->
+	<!---------------------------------------------系统设置面板（基本设置+画面设置）start-------------------------------------------->
+	<SystemPanel width="250" height="399" />
+	<SystemPanel_tabBar width="43" x="20" y="46" />
+	<SystemPanel_tab width="70" />
+	<SystemPanel_frame x="20" y="67" width="210" height="240" />
+	<SystemPanel_slider x="84" y="75" />
+	<SystemPanel_checkBox width="80" height="20" />
+	<SystemPanel_checkBox1 x="30" y="100" width="80" height="22" />
+	<SystemPanel_checkBox2 x="33" y="135" height="22" />
+	<SystemPanel_checkBox3 x="30" y="80" />
+	<SystemPanel_checkBox4 x="30" y="254" />
+	<SystemPanel_saveBtn x="85" y="275" />
+	<SystemPanel_serverBtn x="50" y="311" width="150" height="25" />
+	<SystemPanel_roleBtn x="50" y="337" width="150" height="25" />
+	<SystemPanel_exitBtn x="50" y="363" width="150" height="25" />
+	<SystemPanel_suggestFrame x="40" y="85" width="40" height="188" />
+	<SystemPanel_graphicText x="30" y="220" />
+	<SystemPanel_graphicCB width="84" height="95" />
+	<SystemPanel_lowBtn x="60" y="93" height="32" />
+	<SystemPanel_midBtn x="105" y="93" height="32" />
+	<SystemPanel_highBtn x="150" y="93" height="32" />
+	<!---------------------------------------------系统设置面板（基本设置+画面设置）end-------------------------------------------->
+	<!---------------------------------------------小地图面板start-------------------------------------------->
+	<SmallMapPanel width="12" height="56" />
+	<SmallMapPanel_map x="6" y="6" />
+	<SmallMapPanel_xy x="0" y="-20" />
+	<SmallMapPanel_x x="16" y="-19" />
+	<SmallMapPanel_y x="55" y="-19" />
+	<SmallMapPanel_bigMapBtn x="-32" y="-10" />
+	<SmallMapPanel_flyBtn x="-40" y="-95" />
+	<SmallMapPanel_businessCB x="12" y="10" width="20" height="50" />
+	<SmallMapPanel_missionCB x="72" y="10" width="20" height="50" />
+	<SmallMapPanel_sourceCB x="12" y="28" width="20" height="50" />
+	<SmallMapPanel_pointCB x="72" y="28" width="20" height="50" />
+	<!---------------------------------------------小地图面板end-------------------------------------------->
+	<!---------------------------------------------大地图面板start-------------------------------------------->
+	<BigMapPanel width="470" height="420" />
+	<BigMapPanel_map x="20" y="50" width="431" height="313" />
+	<BigMapPanel_list x="20" y="380" />
+	<BigMapPanel_labelBg width="20" />
+	<BigMapPanel_label x="10" y="3" />
+	<BigMapPanel_combobox width="130" height="95" />
+	<BigMapPanel_button x="363" y="375" width="90" />
+	<!---------------------------------------------大地图面板end-------------------------------------------->
+	<!---------------------------------------------传送面板start-------------------------------------------->
+	<SendPanel x="250" y="410" width="300" height="80" />
+	<SendPanel_progress x="11" y="20" />
+	<SendPanel_title x="11" y="40" />
+	<SendPanel_button x="198" y="35" width="90" />
+	<!---------------------------------------------传送面板end-------------------------------------------->
+	<!---------------------------------------------开启宝箱面板start-------------------------------------------->
+	<ChestPreOpenPanel width="295" height="465" x="252" y="68" />
+	<ChestPreOpenPanel_textFrame1 width="260" height="50" x="26" y="262" />
+	<ChestPreOpenPanel_textFrame2 width="201" height="50" x="87" y="336" />
+	<ChestPreOpenPanel_textFrame3 width="201" height="50" x="87" y="400" />
+	<ChestPreOpenPanel_frame1 width="260" height="50" x="16" y="90" />
+	<ChestPreOpenPanel_frame2 width="260" height="50" x="16" y="200" />
+	<ChestPreOpenPanel_frame3 width="200" height="40" x="16" y="40" />
+	<ChestPreOpenPanel_frame4 width="200" height="40" x="16" y="150" />
+	<ChestPreOpenPanel_textfield1 width="260" x="20" y="92" />
+	<ChestPreOpenPanel_textfield2 width="260" x="20" y="202" />
+	<ChestPreOpenPanel_icon1 x="20" y="41" />
+	<ChestPreOpenPanel_icon2 x="20" y="150" />
+	<ChestPreOpenPanel_text1 x="80" y="55" />
+	<ChestPreOpenPanel_text2 x="80" y="165" />
+	<ChestPreOpenPanel_text3 x="110" y="316" />
+	<ChestPreOpenPanel_line y="322" hWidth="20,90,210,280" />
+	<ChestPreOpenPanel_input1 width="60" x="80" y="52" />
+	<ChestPreOpenPanel_input2 width="60" x="80" y="162" />
+	<ChestPreOpenPanel_openBtn1 width="60" height="40" x="220" y="38" />
+	<ChestPreOpenPanel_openBtn2 width="60" height="40" x="220" y="148" />
+	<ChestPreOpenPanel_getBtn1 width="60" height="26" x="16" y="365" />
+	<ChestPreOpenPanel_getBtn2 width="60" height="26" x="16" y="430" />
+	<ChestPreOpenPanel_point1 x="26" y="275" width="42" />
+	<ChestPreOpenPanel_point2 x="30" y="330" />
+	<ChestPreOpenPanel_point3 x="83" y="347" width="40" />
+	<ChestPreOpenPanel_point4 x="30" y="396" />
+	<ChestPreOpenPanel_point5 x="83" y="412" width="40" />
+	<!---------------------------------------------开启宝箱面板end-------------------------------------------->
+	<!---------------------------------------------开启宠物宝箱面板start-------------------------------------------->
+	<PetChestPrePanel width="295" height="465" x="252" y="68" />
+	<PetChestPrePanel_textFrame1 width="260" height="70" x="16" y="90" />
+	<PetChestPrePanel_textFrame2 width="260" height="100" x="25" y="174" />
+	<PetChestPrePanel_frame1 width="190" height="35" x="20" y="40" />
+	<PetChestPrePanel_frame2 width="210" height="60" x="75" y="310" />
+	<PetChestPrePanel_frame3 width="210" height="60" x="75" y="390" />
+	<PetChestPrePanel_textfield1 width="260" x="18" y="92" />
+	<PetChestPrePanel_textfield2 width="260" x="20" y="232" />
+	<PetChestPrePanel_icon x="25" y="40" />
+	<PetChestPrePanel_text1 x="70" y="52" />
+	<PetChestPrePanel_text2 x="90" y="284" />
+	<PetChestPrePanel_line y="288" hWidth="15,90,200,275" />
+	<PetChestPrePanel_input width="50" x="95" y="49" />
+	<PetChestPrePanel_openBtn width="60" height="40" x="215" y="38" />
+	<PetChestPrePanel_showBtn width="60" height="40" x="215" y="228" />
+	<PetChestPrePanel_getBtn1 width="40" height="26" x="20" y="346" />
+	<PetChestPrePanel_getBtn2 width="40" height="26" x="20" y="426" />
+	<PetChestPrePanel_point1 x="23" y="306" />
+	<PetChestPrePanel_point2 x="72" y="326" width="42" />
+	<PetChestPrePanel_point3 x="23" y="386" />
+	<PetChestPrePanel_point4 x="72" y="406" width="42" />
+	<PetChestPrePanel_point5 x="25" y="190" width="42" />
+	<!---------------------------------------------开启宠物宝箱面板end-------------------------------------------->
+	<!---------------------------------------------宝箱轮盘面板start-------------------------------------------->
+	<ChestItemPanel x="272" y="125" width="256" height="350" />
+	<ChestItemPanel_input x="-34" y="303" width="130" />
+	<ChestItemPanel_checkbox x="25" y="278" width="100" height="30" />
+	<ChestItemPanel_button x="160" y="280" width="80" height="45" />
+	<ChestItemPanel_point width="45" height="45" row="5" col="5" />
+	<ChestItemPanel_point1 x="108" y="183" />
+	<ChestItemPanel_point2 x="24" y="50" />
+	<ChestItemPanel_buttonNew x="165" y="280" width="75" height="40" />
+	<ChestItemPanel_iteminput x="-24" y="240" width="188" height="19" />
+	<ChestItemPanel_infoText x="20" y="45" width="215" height="110" />
+	<ChestItemPanel_frame x="28" y="165" width="215" height="105" />
+	<ChestItemPanel_effect x="-5" y="72"  />
+	<!---------------------------------------------宝箱轮盘面板end-------------------------------------------->
+	<!---------------------------------------------邮件面板start-------------------------------------------->
+	<MailPanel x="15" y="120" width="318" height="422" />
+	<MailPanel_tabBar x="19" y="46" width="43" />
+	<MailPanel_tab width="93" />
+	<MailPanel_frame x="19" y="67" width="280" height="298" />
+	<MailItemPanel row="1" col="6" width="46" height="46" />
+	<ViewList_layer x="19" y="67" />
+	<ViewList_curPage x="28" y="381" />
+	<ViewList_maxPage x="208" y="381" />
+	<ViewList_numPage x="60" y="378" />
+	<ViewList_pageBg x="128" y="378" width="72" />
+	<ViewList_pageNum x="152" y="378" />
+	<ViewList_prevBtn x="131" y="383" />
+	<ViewList_nextBtn x="185" y="383" />
+	<ViewList_item height="49" />
+	<ViewSend width="295" height="465" />
+	<ViewSend_mailLabel x="29" y="80" />
+	<ViewSend_titleLabel x="42" y="108" />
+	<ViewSend_frame x="26" y="134" width="267" height="109" />
+	<ViewSend_text x="236" y="241" />
+	<ViewSend_moneyInput1 x="26" y="256" />
+	<ViewSend_moneyInput2 x="26" y="342" />
+	<ViewSend_sendCB x="66" y="279" width="100" height="20" />
+	<ViewSend_receiveCB x="181" y="279" width="100" height="20" />
+	<ViewSend_item x="26" y="303" />
+	<ViewSend_mailInput width="118" x="22" y="78" />
+	<ViewSend_titleInput width="212" x="22" y="106" />
+	<ViewSend_chooseFriendBtn width="73" x="219" y="72" />
+	<ViewSend_sendBtn width="59" x="36" y="375" />
+	<ViewSend_cancelBtn width="59" x="224" y="375" />
+	<!---------------------------------------------邮件面板end-------------------------------------------->
+	<!---------------------------------------------自动战斗设置面板start-------------------------------------------->
+	<AutoBattleItemPanel width="450" height="350" />
+	<AutoBattleItemPanel_item x="100" y="50" />
+	<AutoBattleItemPanel_skill x="310" y="50"/>
+	<AutoBattleItemPanel_life x="120" y="127"/>
+	<AutoBattleItemPanel_mana x="120" y="200"/>
+	<AutoBattleItemPanel_player1 x="62" y="78"/>
+	<AutoBattleItemPanel_playerbg1 width="59" x="48" y="75" />
+	<AutoBattleItemPanel_player2 x="292" y="78" />
+	<AutoBattleItemPanel_playerbg2 width="59" x="278" y="75" />
+	<AutoBattleItemPanel_pet1 x="181" y="78" />
+	<AutoBattleItemPanel_petbg1 width="59" x="168" y="75" />
+	<AutoBattleItemPanel_pet2 x="377" y="78" />
+	<AutoBattleItemPanel_petbg2 width="59" x="363" y="75" />
+	<AutoBattleItemPanel_frame1 width="242" height="320" x="18" y="56" />
+	<AutoBattleItemPanel_frame2 width="160" height="320" x="270" y="56" />
+	<AutoBattleItemPanel_item1 width="120" x="60" y="105" />
+	<AutoBattleItemPanel_item2 width="120" x="60" y="180" />
+	<AutoBattleItemPanel_item3 x="290" y="190" />
+	<AutoBattleItemPanel_item4 x="375" y="120" />
+	<AutoBattleItemPanel_item5 x="290" y="120" />
+	<AutoBattleItemPanel_text1 x="285" y="102" />
+	<AutoBattleItemPanel_text2 x="369" y="102" />
+	<AutoBattleItemPanel_text3 x="285" y="173" />
+	<AutoBattleItemPanel_textarea1 width="145" height="73" x="278" y="250" />
+	<AutoBattleItemPanel_textarea2 width="225" height="73" x="27" y="250" />
+	<AutoBattleItemPanel_checkBox x="290" y="228" />
+	<!---------------------------------------------自动战斗设置面板end-------------------------------------------->
+	<!---------------------------------------------人物面板start-------------------------------------------->
+	<PlayerPanel x="55" y="95" width="295" height="465" />
+	<PlayerPanel_frame x="15" y="65" width="265" height="380" />
+	<PlayerPanel_viewProperty x="5" y="30" />
+	<PlayerPanel_viewPlayerAnti x="5" y="20" />
+	<PlayerPanel_viewArm x="3" y="30" />
+	<PlayerPanel_viewReputation x="0" y="20" />
+	<PlayerPanel_viewPVP x="5" y="30" />
+	<PlayerPanel_viewHeart x="5" y="30" />
+	<PlayerPanel_viewBagde x="5" y="30" />
+	<PlayerPanel_tabBar x="19" y="45" width="51" />
+	<PlayerPanel_openForBattle x="500" y="70" />
+	<PlayerPanel_state x="20" y="50" />
+	<!---------------------------------------------人物面板end-------------------------------------------->
+	<!---------------------------------------------观察人物面板start-------------------------------------------->
+	<OtherPlayerPanel x="-293" y="70" width="288" height="465" />
+	<OtherPlayerPanel_frame x="15" y="65" width="258" height="380" />
+	<OtherPlayerPanel_viewProperty x="5" y="30" />
+	<OtherPlayerPanel_viewArm x="5" y="30" />
+	<OtherPlayerPanel_viewHeart x="5" y="30" />
+	<OtherPlayerPanel_tab x="15" y="45" width="51" />
+	<!---------------------------------------------观察人物面板end-------------------------------------------->
+	<!---------------------------------------------宠物面板start-------------------------------------------->
+	<PetPanel x="32" y="70" width="295" height="500" />
+	<PetPanel_logo x="20" y="70" />
+	<PetPanel_header x="76" y="140" />
+	<PetPanel_state x="20" y="50" />
+	<PetPanel_list x="160" y="50" width="124" height="100" />
+	<PetPanel_countInput x="101" y="151" width="124" />
+	<PetPanel_expInput x="-49" y="465" width="275" />
+	<PetPanel_frame1 x="10" y="200" width="134" height="150" />
+	<PetPanel_frame2 x="150" y="200" width="134" height="150" />
+	<PetPanel_frame3 x="10" y="365" width="134" height="95" />
+	<PetPanel_frame4 x="150" y="365" width="134" height="95" />
+	<PetPanel_baseCB x="10" y="355" width="135" height="110" />
+	<PetPanel_magicCB x="150" y="355" width="135" height="110" />
+	<PetPanel_baseProp x="13" y="373" />
+	<PetPanel_magicProp x="153" y="373" />
+	<PetPanel_propText x="53" y="2" width="130" height="16" align="left" />
+	<PetPanel_propText2 x="42" width="130"/>
+	<PetPanel_pointText width="100" />
+	<PetPanel_freeBtn width="48" />
+	<PetPanel_renameBtn width="48" />
+	<PetPanel_fightBtn width="48" />
+	<PetPanel_restBtn width="48" />
+	<PetPanel_infoBtn width="68" />
+	<PetPanel_feedBtn width="69" />
+	<PetPanel_ferocityBtn width="45" height="22" />
+	<PetPanel_balanceBtn width="45" height="22" />
+	<PetPanel_survivalBtn width="45" height="22" />
+	<PetPanel_addBtn x="96" />
+	<PetPanel_minusBtn x="111" />
+	<PetPanel_confirmBtn x="153" y="325" width="130" height="22" />
+	<PetPanel_trainBtn x="153" y="303"/>
+	<PetPanel_topBtn x="8" y="170" />
+	<PetPanel_btmBtn x="238" y="303" width="43" />
+	<PetPanel_leftPro x="15" y="205" />
+	<PetPanel_rightPro x="155" y="205" />
+	<!---------------------------------------------宠物面板end-------------------------------------------->
+	<!---------------------------------------------宠物改名面板start-------------------------------------------->
+	<PetNamePanel x="200" y="200" width="400" height="120" />
+	<PetNamePanel_input x="140" y="50" />
+	<PetNamePanel_confirm x="70" y="80" />
+	<PetNamePanel_cancel x="270" y="80" />
+	<!---------------------------------------------宠物改名面板end------------------------------------------->
+	<!---------------------------------------------宠物详情面板start-------------------------------------------->
+	<!--详情面板新布局start-->
+	<PetAdvancePanel_new x="20" y="60" width="480" height="500" />
+	<PetAdvancePanel_new_frame1 x="14" y="55" width="175" height="405" />
+	<PetAdvancePanel_new_frame2 x="207" y="55" width="260" height="250" />
+	<PetAdvancePanel_new_frame3 x="207" y="320" width="260" height="140" />
+	<PetAdvancePanel_new_buttons x="200" y="465" width="40" height="22" />
+	
+	<ViewPetWuRate_new_itemBtn x="8" y="220" width="120" height="22" />
+	<ViewPetWuRate_new_autoupBtn x="13" y="380" width="60" height="22" />
+	<ViewPetWuRate_new_upBtn x="100" y="380" width="60" height="22" />
+	<ViewPetWuRate_new_growCB x="85" y="288" width="76" height="150" />
+	<ViewPetWuRate_new_useCB x="85" y="266" width="76" />
+	<ViewPetWuRate_new_qualityInput x="-48" y="242" width="150" height="22" />
+	<PetWuRatioAdd_new x="90" y="244" />
+	<PetWuRatioText_new x="109" y="242" />
+	<ViewPetWuRate_new_putGrid x="11" y="311" />
+	<ViewPetWuRate_new_check x="26" y="362" width="90" height="20" />
+	<ViewPetWuRate_new_point1 x="130" y="15" />
+	<ViewPetWuRate_new_point2 x="130" y="55" />
+	<ViewPetWuRate_new_point3 x="130" y="95" />
+	<ViewPetWuRate_new_point4 x="130" y="135" />
+	<ViewPetWuRate_new_point5 x="130" y="175" />
+	<ViewPetWuRate_new_point x="16" y="316" />
+	
+	<ViewPetNeiDan_new_frame x="10" y="20" width="146" height="111" />
+	<ViewPetNeiDan_new_shape x="15" y="25" width="35" height="35" />
+	<ViewPetNeiDan_new_shapeText x="18" y="34" width="35" height="35" />
+	<ViewPetNeiDan_new_offBtn x="180" y="20" width="65" />
+	<ViewPetNeiDan_new_eatedBtn x="180" y="48" width="65" />
+	<ViewPetNeiDan_new_expBtn x="180" y="76" width="65" />
+	<ViewPetNeiDan_new_eatBtn x="180" y="104" width="65" />	
+	<ViewPetNeiDan_new_propTips x="580" y="550" width="245" />
+	<ViewPetNeiDan_new_tip x="120" y="320" />
+	
+	<ViewPetSkill_new x="12" y="25" />	
+	<ViewPetSkill_new_learnFrame x="16" y="192" width="233" height="50"/>
+	<ViewPetSkill_new_learnBtn x="98" y="167" width="50" height="22" />
+	<ViewPetSkill_new_deleteBtn x="98" y="107" width="50" height="22" />
+	<ViewPetSkill_new_disciplineBtn x="98" y="137" width="50" height="22" />
+	<ViewPetSkill_new_perceiveBtn x="194" y="107" width="60" height="80" />
+	<ViewPetSkill_new_point x="11" y="111" />
+	<ViewPetSkill_new_point1 x="11" y="151"/>
+	<ViewPetSkill_new_skillItem x="5" y="13"/>
+	
+	<ViewPetUnderstanding width="255" height="340" x="430" y="170"/>
+	<ViewPetUnderstanding_autoupBtn x="175" y="80" width="55" height="22"/>
+	<ViewPetUnderstanding_upBtn x="175" y="180" width="55" height="22"/>
+	<ViewPetUnderstanding_lockBtn x="147" y="242" width="97" height="50"/>
+	<ViewPetUnderstanding_grid x="18" y="95" />
+	<ViewPetUnderstanding_useCB x="48" y="48" width="120"/>
+	<ViewPetUnderstanding_wuCB x="76" y="70" width="92" height="150"/>
+	<ViewPetUnderstanding_learnText x="18" y="155" width="130" />
+	<ViewPetUnderstanding_lockText x="18" y="230" width="120" />
+	<ViewPetUnderstanding_learnFrame x="18" y="155" height="65" />
+	<ViewPetUnderstanding_lockFrame x="0" y="0" height="85" />
+	<ViewPetUnderstanding_point x="5" y="5" />
+	<!--详情面板新布局end-->
+	<ViewPetInfo_frame x="5" y="357" width="125" height="224" />
+	<ViewPetInfo_propBg x="10" y="355" width="135" height="22" />
+	<ViewPetInfo_prop x="15" y="357" width="53" height="22" />
+	<PetAdvancePanel x="20" y="60" width="295" height="500" />
+	<PetAdvancePanel_tab x="12" y="45" width="41" />
+	<PetAdvancePanel_frame x="12" y="65" width="271" height="421" />
+	<ViewPetInfo x="-3" />
+	<ViewPetInfo_spiritBtn x="172" y="117" />
+	<ViewPetInfo_getGrow x="215" y="212" />
+	<ViewPetInfo_getWu x="215" y="345" />
+	<ViewPetInfo_lswz x="198" y="35" />
+	<ViewPetInfo_learnText x="164" y="227" width="103" />
+	<ViewPetInfo_lockText x="10" y="368" width="150" />
+	<ViewPetInfo_learnFrame x="164" y="227" height="100" />
+	<ViewPetInfo_lockFrame x="-2" y="-2" height="70" />
+	<ViewPetInfo_skillInput x="-52" y="26" width="125" height="22" />
+	<ViewPetInfo_useCB x="39" y="227" width="120" />
+	<ViewPetInfo_wuCB x="67" y="249" width="92" height="150" />
+	<ViewPetInfo_textBg x="8" y="25" width="260" height="22" />
+	<ViewPetInfo_propFrame x="133" y="26" width="134" height="146" />
+	<ViewPetInfo_playerProp x="18" y="26" width="22" height="22" />
+	<ViewPetInfo_viewProp x="135" y="30" width="17" height="17" />
+	<ViewPetInfo_value width="53" />
+	<ViewPetInfo_value2 width="42" />
+	<ViewPetInfo_bpProp x="180" y="195" width="134" height="146" />
+	<ViewPetInfo_qualityInput x="-51" y="200" width="260" height="22" />
+	<ViewPetInfo_qualityInput2 y="176" />
+	<ViewPetInfo_scroll x="8" y="25" width="124" height="122" />
+	<ViewPetInfo_autoupBtn x="8" y="317" width="150" height="25" />
+	<ViewPetInfo_upBtn x="8" y="340" width="150" height="25" />
+	<ViewPetInfo_lockBtn x="165" y="378" width="100" height="55" />
+	<ViewPetInfo_grid x="8" y="272" />
+	<ViewPetInfo_point x="5" y="5" />
+	<ViewPetInfo_point1 x="236" y="245" />
+	<ViewPetInfo_point2 x="236" y="323" />
+	<ViewPetInfo_point3 x="236" y="206" />
+	<ViewPetInfo_point4 x="236" y="284" />
+	<ViewPetInfo_point5 x="236" y="362" />
+	<ViewRidePetWatchInfo_point1 x="236" y="265" />
+	<ViewRidePetWatchInfo_point2 x="236" y="343" />
+	<ViewRidePetWatchInfo_point3 x="236" y="226" />
+	<ViewRidePetWatchInfo_point4 x="236" y="304" />
+	<ViewRidePetWatchInfo_point5 x="236" y="382" />
+	<ViewPetSkill x="5" y="30" />
+	<ViewPetSkill_quickBtn x="50" y="391" />
+	<ViewPetSkill_skillInfo x="-59" y="147" width="261" height="22" />
+	<ViewPetSkill_scroll x="0" y="176" width="180" height="190" />
+	<ViewPetSkill_learnInfo x="0" y="0" width="200" />
+	<ViewPetSkill_learnFrame x="0" y="0" height="140" />
+	<ViewPetSkill_arrow x="-5" y="5" />
+	<ViewPetSkill_learnBtn x="-15" y="52" width="50" height="22" />
+	<ViewPetSkill_deleteBtn x="-115" y="52" width="50" height="22" />
+	<ViewPetSkill_disciplineBtn x="-65" y="52" width="50" height="22" />
+	<ViewPetSkill_perceiveBtn x="203" y="25" width="60" height="85" />
+	<ViewPetSkill_learnBtn2 x="-20" y="42" width="100" height="0" />
+	<ViewPetSkill_point x="226" y="317" />
+	<ViewPetSkill_point1 x="205" y="206"/>
+	<ViewPetSkill_coItemFrame x="194" y="181" width="75" height="85"/>
+	<ViewPetSkill_skillImg x="221" y="297"/>
+	
+	<ViewPetSkill_describe width="78" height="165" />
+	<ViewPetWuRate_check x="155" y="80" width="90" height="20" />
+	<ViewPetWuRate_point x="9" y="130" />
+	<ViewPetWuRate_point1 x="232" y="245" />
+	<ViewPetWuRate_point2 x="232" y="323" />
+	<ViewPetWuRate_point3 x="232" y="206" />
+	<ViewPetWuRate_point4 x="232" y="284" />
+	<ViewPetWuRate_point5 x="232" y="362" />
+	<ViewPetWuRate_itemBtn x="147" y="413" width="120" height="22" />
+	<ViewPetWuRate_autoupBtn x="156" y="123" width="110" height="25" />
+	<ViewPetWuRate_upBtn x="156" y="146" width="110" height="25" />
+	<ViewPetWuRate_growCB x="76" y="102" width="76" height="200" />
+	<ViewPetWuRate_useCB x="76" y="80" width="76" />
+	<ViewPetWuRate_qualityInput x="-51" y="175" width="260" height="22" />
+	<ViewPetWuRate_getText x="211" y="113" />
+	<ViewPetWuRate_radioText x="211" y="185" />
+	<ViewPetWuRate_qualityText x="42" y="425" />
+	<ViewPetWuRate_learnInfo x="4" y="25" width="260" />
+	<ViewPetWuRate_learnFrame x="4" y="25" height="50" />
+	<PetElixierGrid_img x="226" />
+	<PetElixierGrid_bar x="6" y="24" />
+	<PetElixierGrid_layout x="226" />
+	<PetElixierGrid_barBg x="4" y="22" />
+	<PetElixierGrid_title x="4" y="3" />
+	<PetElixierGrid_add x="170" y="3" />
+	<PetElixierGrid_prop x="100" y="3" />
+	<PetElixierGrid_radio x="183" y="1" />
+	<PetElixierGrid_rect height="8" />
+	<PetElixierGrid_frame x="0" y="0" width="222" height="36" />
+	<PetElixierGrid_info x="16" y="4" />
+	<PetDisciplinePanel width="295" height="444" />
+	<PetDisciplinePanel_button x="200" y="370" width="72" height="40" />
+	<PetDisciplinePanel_titleText x="22" y="58" width="245" height="20" />
+	<PetDisciplinePanel_costText x="78" y="304" width="200" height="20" />
+	<PetDisciplinePanel_successText x="78" y="392" width="200" height="20" />
+	<PetDisciplinePanel_labelInfo x="22" y="87" />
+	<PetDisciplinePanel_labelCost x="78" y="289" />
+	<PetDisciplinePanel_labelSpecial x="78" y="375" />
+	<PetDisciplinePanel_frame1 x="22" y="112" width="253" height="228" />
+	<PetDisciplinePanel_frame2 x="22" y="350" width="253" height="70" />
+	<PetDisciplinePanel_grid1 x="31" y="373" />
+	<PetDisciplinePanel_grid2 x="31" y="288" />
+	<PetDisciplinePanel_point1 x="33" y="375" />
+	<PetDisciplinePanel_point2 x="33" y="290" />
+	<PetDisciplinePanel_item x="33" y="290" />
+	<PetDisciplinePanel_item2 x="33" y="280" />
+	<PetDisciplinePanel_textarea x="27" y="120" width="245" height="142" />
+	<!---------------------------------------------宠物详情面板end------------------------------------------->
+	<!---------------------------------------------宠物战斗面板start-------------------------------------------->
+	<PetBattleSkillPanel x="267" y="115" width="295" height="440" />
+	<PetBattleSkillPanel_scroll x="12" y="43" width="240" height="180" />
+	<!---------------------------------------------宠物战斗面板end-------------------------------------------->
+	<!---------------------------------------------人物装备面板start-------------------------------------------->
+	<ViewArm_bg x="74" y="20" />
+	<ViewArm_baseCB x="8" y="245" width="113" height="130" />
+	<ViewArm_magicCB x="130" y="245" width="113" height="130" />
+	<ViewArm_list x="50" y="246" width="122" height="20" />
+	<ViewArm_baseList x="10" y="265" />
+	<ViewArm_magicList x="132" y="265" />
+	<ViewArm_prop1 x="53" y="2" height="18" />
+	<ViewArm_prop2 x="42" />
+	<ViewArm_frameL x="8" y="263" width="112" height="100" />
+	<ViewArm_frameR x="130" y="263" width="112" height="100" />
+	<ViewArm_equip08 x="60" y="10" />
+	<ViewArm_equip00 x="10" y="0" />
+	<ViewArm_equip05 x="210" y="0" />
+	<ViewArm_equip01 x="10" y="80" />
+	<ViewArm_equip03 x="10" y="120" />
+	<ViewArm_equip03_2 x="210" y="120" />
+	<ViewArm_equip02 x="210" y="80" />
+	<ViewArm_equip04 x="10" y="200" />
+	<ViewArm_equip04_2 x="210" y="200" />
+	<ViewArm_equip06 x="10" y="160" />
+	<ViewArm_equip07 x="210" y="160" />
+	<ViewArm_equip10 x="50" y="200" />
+	<ViewArm_equip10_2 x="90" y="200" />
+	<ViewArm_equip10_3 x="130" y="200" />
+	<ViewArm_equip10_4 x="170" y="200" />
+	<ViewArm_equip09 x="160" y="150" />
+	<ViewArm_equip11 x="10" y="40" />
+	<ViewArm_equip12 x="210" y="40" />
+	<ViewArm_equip13 x="160" y="10"/>
+	<ViewArm_equip14 x="60" y="150"/>
+	<!---------------------------------------------人物装备面板end-------------------------------------------->
+	<!---------------------------------------------人物属性面板start-------------------------------------------->
+	<ViewProperty_head x="8" y="18" />
+	<ViewProperty_frame1 x="117" y="5" width="130" height="145" />
+	<ViewProperty_frame2 x="0" y="5" width="111" height="300" />
+	<ViewProperty_frame3 x="117" y="160" width="130" height="145" />
+	<ViewProperty_baseText x="120" y="8" height="17" width="70" align="left" />
+	<ViewProperty_pointText y="160" />
+	<ViewProperty_propertyText x="3" y="8" />
+	<ViewProperty_physicsText y="110" />
+	<ViewProperty_magicText y="200" />
+	<ViewProperty_valueText1 x="53" width="65"/>
+	<ViewProperty_valueText2 x="40" width="80"/>
+	<ViewProperty_pointAdd x="90" y="3" height="17" />
+	<ViewProperty_pointMinus x="105" y="3" height="17" />
+	<ViewProperty_expInput x="-59" y="315" width="194" />
+	<ViewProperty_prestige x="196" y="310" width="54" />
+	<ViewProperty_nameInput x="-59" y="344" width="194" />
+	<ViewProperty_changeNameBtn x="196" y="339" width="54" />
+	<ViewProperty_ferocityBtn x="117" y="264" width="45" height="22" />
+	<ViewProperty_balanceBtn x="160" y="264" width="45" height="22" />
+	<ViewProperty_survivalBtn x="203" y="264" width="45" height="22" />
+	<ViewProperty_confirmBtn x="117" y="284" width="65" height="22" />
+		<ViewProperty_partnerBtn x="183" y="284" width="65" height="22" />
+	<!---------------------------------------------人物属性面板end-------------------------------------------->
+	<!---------------------------------------------人物心法面板start-------------------------------------------->
+	<HeartItemList x="0" y="0" />
+	<HeartItemList_physics x="3" />
+	<HeartItemList_magic x="3" y="50" />
+	<HeartItemList_needInput x="-57" y="315" width="120" />
+	<HeartItemList_curInput x="68" y="315" width="120" />
+	<HeartItemList_heartTop x="90" y="-3" width="40" />
+	<HeartItemList_heartBtm x="90" y="50" width="40" />
+	<HeartItemList_heartPity x="210" />
+	<HeartItemList_heartConfuse x="130" />
+	<HeartItemList_needText x="-53" width="50" height="25" />
+	<HeartItemList_moneyInput x="53" y="340" />
+	<HeartItemList_learnBtn y="-3" width="50" height="25" />
+	<HeartItemList_descFrame x="3" y="130" width="243" height="70" />
+	<HeartItemList_desc x="3" y="132" width="243" height="70" />
+	<!---------------------------------------------人物心法面板end-------------------------------------------->
+	<!---------------------------------------------人物心法start-------------------------------------------->
+	<HeartItem_text x="0" y="-2" width="36" height="10" />
+	<HeartItem_face x="2" y="2" />
+	<HeartItem_frame x="0" y="-1" width="35" height="12" />
+	<HeartLightList x="13" y="105" width="34" />
+	<HeartSkill x="5" y="20" width="13" />
+	<HeartSkill_more y="27" />
+	<HeartSkill_face x="2" y="2" />
+	<HeartSkillView x="3" y="200" />
+	<HeartSkillView_frame x="0" y="9" width="243" height="10" />
+	<HeartSkillView_frameText x="40" y="3" width="173" />
+	<HeartSkillView_text x="4" y="3" />
+	<!---------------------------------------------人物心法end-------------------------------------------->
+	<!---------------------------------------------人物徽章面板start-------------------------------------------->
+	<ViewBagde_label height="23" />
+	<ViewBagde_accordion height="360" />
+	<ViewBagde_button x="0" y="0" width="110" />
+	<ViewBagde_list x="0" y="-3" width="110" height="3" />
+	<ViewBagde_numFrame x="130" y="15" width="50" height="60" />
+	<ViewBagde_iconFrame x="200" y="15" width="50" height="55" />
+	<ViewBagde_getFrame x="130" y="80" width="75" height="125" />
+	<ViewBagde_descFrame x="130" y="170" width="187" height="125" />
+	<ViewBagde_text1 x="130" y="30" />
+	<ViewBagde_text2 x="130" y="90" width="120" />
+	<ViewBagde_text3 x="130" y="180" width="120" />
+	<ViewBagde_grid x="204" y="27" />
+	<ViewBagde_itemBg x="202" y="25" />
+	<!---------------------------------------------人物徽章面板end-------------------------------------------->
+	<!---------------------------------------------人物称号面板start-------------------------------------------->
+	<DesignPanel x="0" y="0" width="295" height="444" />
+	<DesignPanel_grid x="15" y="70" width="175" height="297" hWidth="80,30,30,35" hHeight="24" />
+	<DesignPanel_gridRow height="11" />
+	<DesignPanel_title x="30" y="55" />
+	<DesignPanel_leftBtn x="55" y="405" width="65" />
+	<DesignPanel_rightBtn x="175" y="405" width="65" />
+	<DesignPanel_content x="190" y="70" width="85"  height="330"/>
+	<DesignPanel_tabBar x="15" y="50" width="55"/>
+	<DesignPanel_hadCheckBox x="28" y="375" width="150" height="18"/>
+	<Designpanel_withoutCheckBox x="115" y="375" width="150" height="18"/>
+	
+	
+	<!---------------------------------------------人物称号面板end-------------------------------------------->
+	<!---------------------------------------------领取称号面板start-------------------------------------------->
+	<DesignTakePanel width="512" height="419" />
+	<DesignTakePanel_content x="270" y="66" width="212" height="295" />
+	
+	<!--add by zhangfen (take per design.)0.8.9.1-->
+	
+	<DesignTakePer_button x="280" y="370" width="70" />
+	<DesignTakePanel_button x="397" y="370" width="70"/>
+	<DesignTakePanel_tab x="28" y="46" width="60" />
+	<DesignTakePanel_commonTree x="28" y="66" width="222" height="326" />
+	<DesignTakePanel_specialTree x="28" y="66" width="222" height="326" />
+	<!---------------------------------------------领取称号面板end-------------------------------------------->
+	<!---------------------------------------------称号面板start-------------------------------------------->
+	<HonorPanel width="460" height="275" />
+	<HonorPanel_frame x="19" y="45" width="220" height="28" />
+	<HonorPanel_name x="22" y="50" />
+	<HonorPanel_label x="19" y="80" />
+	<HonorPanel_list x="19" y="100" width="100" height="128" />
+	<HonorPanel_pro x="120" y="80" />
+	<HonorPanel_text x="120" y="100" width="119" />
+	<HonorPanel_changeBtn x="16" y="230" width="90" />
+	<HonorPanel_cancelBtn x="155" y="230" width="90" />
+	<!---------------------------------------------称号面板end-------------------------------------------->
+	<!---------------------------------------------人物关系面板start-------------------------------------------->
+	<ViewReputation_scroll x="1" y="2" width="258" height="380" />
+	<ReputationTab_check x="3" y="3" width="30" height="30"/>
+	<ReputationTab_topItem x="15" />
+	<ReputationTab_subItem x="15" y="3" />
+	<ReputationTab_frame x="0" y="9" width="220" />
+	<ReputationItem_label width="74" />
+	<ReputationItem_progress x="78" y="2" />
+	<!---------------------------------------------人物关系面板end-------------------------------------------->
+	<!---------------------------------------------背包面板start-------------------------------------------->
+	<PlayerItemPanel x="630" y="70" width="250" height="490" />
+	<PlayerItemPanel_tab x="19" y="46" width="43" />
+	<PlayerItemPanel_repairAdvBtn x="35" y="310" width="75" />
+	<PlayerItemPanel_bindBtn x="72" y="310" width="45" />
+	<PlayerItemPanel_appraiseBtn x="109" y="310" />
+	<PlayerItemPanel_useBtn x="146" y="310" />
+	<PlayerItemPanel_dropBtn x="183" y="310" />
+	<PlayerItemPanel_protectBtn x="220" y="310" />
+	<PlayerItemPanel_memberCharge x="18" y="435" width="75" height="27" />
+	<PlayerItemPanel_goldCharge x="93" y="435" width="75" />
+	<PlayerItemPanel_silverCharge x="168" y="435" width="75" />
+	<PlayerItemPanel_silverInput1 x="20" y="335" />
+	<PlayerItemPanel_silverInput2 x="20" y="357" />
+	<PlayerItemPanel_goldInput1 x="20" y="389" />
+	<PlayerItemPanel_goldInput2 x="20" y="411" />
+	<PlayerItemPanel_silverSwitch x="40" />
+	<PlayerItemPanel_goldSwitch x="40" />
+	<PlayerItemPanel_grid x="20" y="70" row="6" col="6" width="37" height="37" />
+	<PlayerItemPanel_battleState x="400" y="320" />
+	<PlayerItemPanel_normalState x="538" y="320" />
+	<!---------------------------------------------背包面板end-------------------------------------------->
+	<!---------------------------------------------宠物背包面板start-------------------------------------------->
+	<PetItemPanel x="538" y="80" width="256" height="340" />
+	<PetItemPanel_button x="220" y="312" width="60" />
+	<PetItemPanel_tab x="19" y="46" width="37" />
+	<PetItemPanel_grid x="20" y="70" row="6" col="6" width="37" height="37" />
+	<!---------------------------------------------宠物背包面板end-------------------------------------------->
+	<!---------------------------------------------仓库面板start-------------------------------------------->
+	<StoreItemPanel x="30" y="76" width="400" height="440" />
+	<StoreItemPanel_grid x="20" y="70" row="9" col="10" width="37" height="37" />
+	<StoreItemPanel_tab x="19" y="46" width="35" />
+	<StoreItemPanel_protectBtn x="164" y="403" width="70"/>
+	<!---------------------------------------------仓库面板end-------------------------------------------->
+	<!---------------------------------------------交易行面板start-------------------------------------------->
+	<AuctionPanel x="15" y="70" width="460" height="460" />
+	<AuctionPanel_input x="-205" y="50" width="145" />
+	<AuctionPanel_comboBox x="23" y="50" width="132" height="200" />
+	<AuctionPanel_searchBtn x="391" y="46" width="54" height="26" />
+	<AuctionPanel_refreshBtn x="172" y="416" width="82" height="28" />
+	<AuctionPanel_viewBtn x="258" y="416" width="82" height="28" />
+	<AuctionPanel_buyBtn x="345" y="416" width="82" height="28" />
+	<AuctionPanel_nameBtn x="21" y="84" width="180" height="22" />
+	<AuctionPanel_timeBtn x="200" y="84" width="76" height="22" />
+	<AuctionPanel_priceBtn x="275" y="84" width="156" height="22" />
+	<AuctionPanel_list x="23" y="105" />
+	<AuctionList_pad width="4" />
+	<AuctionList_item y="4" height="48" />
+	<AuctionList_scroll x="0" y="0" width="420" height="302" />
+	<AutionPage_prev x="0" y="0" />
+	<AutionPage_next x="52" y="0" />
+	<AutionPage_text x="2" y="0" width="50" height="16" />
+	<AuctionPrompt width="265" height="250" />
+	<AuctionPrompt_grid x="26" y="53" />
+	<AuctionPrompt_sellInput x="74" y="74" />
+	<AuctionPrompt_costInput x="74" y="135" />
+	<AuctionPrompt_confirmBtn x="72" y="203" width="76" height="30" />
+	<AuctionPrompt_cancelBtn x="162" y="203" width="76" height="30" />
+	<AuctionPrompt_24Btn x="74" y="170" width="74" height="175" />
+	<AuctionPrompt_48Btn x="164" y="170" width="164" height="175" />
+	<!---------------------------------------------交易行面板end-------------------------------------------->
+	<!---------------------------------------------淘宝行面板start-------------------------------------------->
+	<AuctionSellPanel x="15" y="70" width="460" height="460" />
+	<AuctionSellPanel_text x="317" y="42" width="70" height="40" />
+	<AuctionSellPanel_frame x="305" y="39" width="90" height="40" />
+	<AuctionSellPanel_grid x="400" y="42" />
+	<AuctionSellPanel_input x="-35" y="50" width="200" />
+	<AuctionSellPanel_cancelBtn x="258" y="416" width="82" height="28" />
+	<AuctionSellPanel_refreshBtn x="345" y="416" width="82" height="28" />
+	<AuctionSellPanel_nameBtn x="21" y="84" width="180" height="22" />
+	<AuctionSellPanel_timeBtn x="200" y="84" width="76" height="22" />
+	<AuctionSellPanel_priceBtn x="275" y="84" width="156" height="22" />
+	<AuctionSellPanel_list x="23" y="105" />
+	<AutionItem_default height="46" />
+	<AutionItem_input x="255" y="15" />
+	<AutionItem_title x="48" y="20" height="20" />
+	<AutionItem_item x="48" y="4" width="124" height="20" />
+	<AutionItem_time x="176" y="16" width="69" height="20" />
+	<AutionItem_frame1 x="0" width="172" />
+	<AutionItem_frame2 x="174" width="73" />
+	<AutionItem_frame3 x="249" width="175" />
+	<AutionItem_grid x="4" y="4" />
+	<AuctionTreasureSellPanel_hint x="22" y="416" />
+	<!---------------------------------------------淘宝行面板end-------------------------------------------->
+	<!---------------------------------------------祝福面板start-------------------------------------------->
+	<BenisonPanel_title x="100" y="5" />
+	<BenisonPanel_npc x="20" y="125" width="125" />
+	<BenisonPanel_header x="35" y="65" />
+	<BenisonPanel_dialog x="124" y="55" width="325" height="80" />
+	<BenisonPanel_cancelBtn x="-80" y="-50" width="60" />
+	<BenisonPanel_takeBtn x="10" y="-50" />
+	<BenisonPanel_buyBtn x="10" y="-50" width="60" />
+	<BenisonPanel_finishBtn x="20" y="-50" />
+	<BenisonPanel_spendText x="125" y="145" />
+	<BenisonPanel_spendInput x="165" y="145" width="80" />
+	<BenisonPanel_totalBension x="11" y="172" />
+	<BenisonPanel_eachBension x="232" y="172" />
+	<BenisonPanel_takeNpc x="125" y="150" />
+	<BenisonPanel_takeplayer x="285" y="150" />
+	<BenisonPanel_takeInput1 x="116" y="145" width="100" height="19" />
+	<BenisonPanel_takeInput2 x="276" y="145" width="100" />
+	<Benison_frame width="217" height="221" />
+	<Benison_input width="55" />
+	<Benison_theme y="15" />
+	<Benison_goldInput x="10" y="50" />
+	<Benison_silverInput x="10" y="78" />
+	<Benison_goldInputM x="112" y="50" />
+	<Benison_silverInputM x="112" y="78" />
+	<Benison_expInput x="30" y="115" width="95" />
+	<Benison_item x="-40" y="150" />
+	<!---------------------------------------------祝福面板end-------------------------------------------->
+	<!---------------------------------------------查看物品面板start-------------------------------------------->
+	<WathItemPanel width="370" height="450" />
+	<WathItemPanel_bg x="10" y="85" width="-20" height="-100" />
+	<WathItemPanel_grid y="45" />
+	<WathItemPanel_text x="10" y="10" width="360" />
+	<WathItemPanel_tip x="8" y="40" width="-8" />
+	<!---------------------------------------------查看物品面板end-------------------------------------------->
+	<!---------------------------------------------交易面板start-------------------------------------------->
+	<TradePanel x="30" y="66" width="310" height="505" />
+	<TradePanel_grid x="15" y="70" row="8" col="3" width="36" height="36" />
+	<TradePanel_playerGrid y="283" />
+	<TradePanel_playerMask x="13" y="281" width="282" height="178" />
+	<TradePanel_otherMask x="13" y="68" width="185" height="176" />
+	<TradePanel_frame x="10" y="251" width="287" height="0" />
+	<TradePanel_bg1 x="55" y="44" />
+	<TradePanel_bg2 x="55" y="259" />
+	<TradePanel_label1 x="15" y="46" />
+	<TradePanel_label2 x="16" y="261" />
+	<TradePanel_name1 x="55" y="45" />
+	<TradePanel_name2 x="55" y="260" />
+	<TradePanel_input1 x="20" y="225" />
+	<TradePanel_input2 x="20" y="438" />
+	<TradePanel_petList x="218" y="281" width="78" height="144" />
+	<TradePanel_list1 x="121" y="68" width="78" height="144" />
+	<TradePanel_list2 x="121" y="281" width="78" height="144" />
+	<TradePanel_addBtn x="200" y="366" />
+	<TradePanel_delBtn x="200" y="306" />
+	<TradePanel_viewBtn x="225" y="70" width="45" height="29" />
+	<TradePanel_lockBtn x="20" y="462" />
+	<TradePanel_confirmBtn x="110" y="462" />
+	<TradePanel_cancelBtn x="214" y="462" />
+	<TradePanel_moneyBtn x="214" y="435" />
+	<!---------------------------------------------交易面板end-------------------------------------------->
+	<!---------------------------------------------宠物交易面板start-------------------------------------------->
+	<TradePetPanel x="340" y="66" width="295" height="500" />
+	<TradePetPanel_header x="156" y="135" />
+	<TradePetPanel_logo x="100" y="70" />
+	<TradePetPanel_baseCB x="10" y="355" width="135" height="110" />
+	<TradePetPanel_magicCB x="150" y="355" width="135" height="110" />
+	<TradePetPanel_baseList x="13" y="373" />
+	<TradePetPanel_magicList x="153" y="373" />
+	<TradePetPanel_expInput x="-49" y="465" width="275" />
+	<TradePetPanel_leftProp x="15" y="205" />
+	<TradePetPanel_rightProp x="155" y="205" />
+	<TradePetPanel_prop y="2" width="130" height="16" align="left" />
+	<TradePetPanel_value x="53" />
+	<TradePetPanel_value2 x="42" />
+	<TradePetPanel_button x="110" y="170" width="75" />
+	<TradePetAdvPanel_tab x="12" y="45" width="51" />
+	<TradePetPanel_frame1 x="10" y="200" width="134" height="150" />
+	<TradePetPanel_frame2 x="150" y="200" width="134" height="150" />
+	<TradePetPanel_frame3 x="10" y="365" width="134" height="95" />
+	<TradePetPanel_frame4 x="150" y="365" width="134" height="95" />
+	<TradePetPanel_employSprite x="200" y="50"/>
+	<!---------------------------------------------宠物交易面板end-------------------------------------------->
+	<!---------------------------------------------好友面板start-------------------------------------------->
+	<FriendsPanel x="640" y="90" width="160" height="420" />
+	<FriendsPanel_accordion x="13" y="44" height="332" />
+	<FriendsPanel_label height="20" />
+	<FriendsPanel_scroll width="133" />
+	<FriendsPanel_addBtn width="32" x="46" y="380" />
+	<FriendsPanel_searchBtn width="32" x="80" y="380" />
+	<FriendsPanel_wishBtn x="115" y="380"/>
+	<FriendsPanel_homeBtn x="10" y="380"/>
+	<FriendsPanel_list x="2" height="26" />
+	<!---------------------------------------------好友面板end-------------------------------------------->
+	<!---------------------------------------------技能面板start-------------------------------------------->
+	<PlayerSkillPanel2 width="295" height="444" />
+	<PlayerSkillPanel2_frame x="12" y="65" width="270" height="360" />
+	<PlayerSkillPanel2_tab x="14" y="45" width="50" />
+	<ViewFightSkill x="-2" y="21" />
+	<ViewFightSkill_frame x="45" y="4" width="220" height="38" />
+	<ViewFightSkill_button x="0" height="45" />
+	<ViewFightSkill_descInput x="-14" y="315" width="220" />
+	<ViewFightSkill_expInput x="-14" y="336" width="220" />
+	<ViewFightSkill_dic x="45" y="47" />
+	<ViewFightSkill_icon x="114" y="16" />
+	<ViewLifeSkill x="-2" y="21" />
+	<ViewLifeSkill_list width="270" height="360" />
+	<SkillButton_bg x="5" y="4" />
+	<SkillButton_img x="8" y="7" />
+	<SkillButton_rect x="0" y="0" width="41" height="45" />
+	<SkillItem2_bg x="7" y="13" />
+	<SkillItem2_icon x="9" y="15" />
+	<SkillItem2_title x="41" y="10" height="18" />
+	<SkillItem2_level x="150" y="10" height="18" />
+	<SkillItem2_subLevel x="58" y="31" height="18" />
+	<SkillItem2_exp x="100" y="31" height="18" />
+	<SkillItem2_progress x="48" y="35" width="138" height="17" />
+	<SkillItem2_frame x="0" y="0" width="194" height="61" />
+	<SkillLifeItem_frame x="0" y="0" width="245" height="61" />
+	<SkillLifeItem_button x="202" y="13" />
+	<SkillLifeItem_title x="46" />
+	<SkillList2_item x="3" y="3" height="65" />
+	<!---------------------------------------------技能面板end-------------------------------------------->
+	<!---------------------------------------------技能快捷栏面板start-------------------------------------------->
+	<SkillLevelSelectPanel width="268" height="256" />
+	<SkillLevelSelectPanel_combo x="112" y="59" width="92" height="120" />
+	<SkillLevelSelectPanel_comboContent width="139" />
+	<SkillLevelSelectPanel_frame x="20" y="82" width="230" height="126" />
+	<SkillLevelSelectPanel_button x="-43" y="215" width="230" height="126" />
+	<!---------------------------------------------技能快捷栏面板end-------------------------------------------->
+	<!---------------------------------------------好友信息面板start-------------------------------------------->
+	<RoleInfoPanel width="320" height="350" />
+	<RoleInfoPanel_portrait x="20" y="50" />
+	<RoleInfoPanel_header x="28" y="58" />
+	<RoleInfoPanel_textarea width="220" height="100" x="18" y="200" />
+	<RoleInfoPanel_prop x="145" y="50" height="30" />
+	<RoleInfoPanel_value x="195" y="52" width="30" align="left"/>
+	<RoleInfoPanel_editBtn x="18" y="230" width="45" />
+	<RoleInfoPanel_deleteBtn width="55" x="22" y="310" />
+	<RoleInfoPanel_chatBtn width="55" x="83" y="310" />
+	<RoleInfoPanel_cancelBtn width="75" x="144" y="310" />
+	<RoleInfoPanel_blackBtn width="80" x="227" y="310" />
+	<RoleInfoPanel_panelHeader height="30" />
+	<Role_bg width="133" height="27" />
+	<Role_img x="5" y="2" width="25" height="25" />
+	<Role_portrait x="6" y="4" />
+	<Role_name x="33" y="6" />
+	<Role_viewBtn x="112" y="4" />
+	<Role_wishBtn x="90" y="4"/>
+	<SearchRolePanel width="330" height="335" />
+	<SearchRolePanel_label x="20" y="45" />
+	<SearchRolePanel_input x="5" y="45" />
+	<SearchRolePanel_text x="30" y="75" width="270" height="180" />
+	<SearchRolePanel_searchBtn x="195" y="41" />
+	<SearchRolePanel_Btn x="28" y="-70" width="80" />
+	<!---------------------------------------------好友信息面板end-------------------------------------------->
+	<!---------------------------------------------短消息面板start-------------------------------------------->
+	<MessagePanel width="340" height="320" />
+	<MessagePanel_label x="20" y="42" />
+	<MessagePanel_nameText x="60" y="42" />
+	<MessagePanel_alertText x="20" y="65" width="300" height="42" />
+	<MessagePanel_msgText x="20" y="115" width="300" height="152" />
+	<SendMessagePanel_sendBtn x="50" y="-42" />
+	<SendMessagePanel_clearBtn x="200" y="-42" />
+	<RecevieFriendMsgPanel_time x="200" y="44" />
+	<RecevieFriendMsgPanel_reply x="125" y="-42" />
+	<RecevieStrangeMsgPanel_label x="20" y="42" />
+	<RecevieStrangeMsgPanel_time x="200" y="44" />
+	<RecevieStrangeMsgPanel_nameText x="80" y="42" />
+	<RecevieStrangeMsgPanel_alertText x="20" y="65" width="300" height="42" />
+	<RecevieStrangeMsgPanel_msgText x="20" y="115" width="300" height="152" />
+	<RecevieStrangeMsgPanel_reply x="50" y="-42" />
+	<RecevieStrangeMsgPanel_add x="200" y="-42" />
+	<!---------------------------------------------短消息面板end-------------------------------------------->
+	<!---------------------------------------------任务面板start-------------------------------------------->
+	<TaskListPanel width="490" height="458" />
+	<TaskListPanel_dayBtn x="180" y="416" />
+	<TaskListPanel_deleteBtn x="90" y="416" />
+	<TaskListPanel_label x="15" y="62" />
+	<TaskListPanel_taskBtn x="21" y="50" width="60"/>
+	<TaskListPanel_npcBtn x="83" y="50" width="60"/>
+	<TaskListPanel_tree x="21" y="71" width="178" height="368" />
+	<TaskListPanel_desc x="210" y="0" />
+	<StarItem_star x="53" y="13" width="9" />
+	<TaskIconObject_text x="18" />
+	<TaskIconObject_text2 x="4" />
+	<TaskIconObject_icon x="2" />
+	<!---------------------------------------------任务面板end-------------------------------------------->
+	<!---------------------------------------------接受任务面板start-------------------------------------------->
+	<TalkPanel width="445" height="308" />
+	<TalkPanel_task width="489" height="458" />
+	<TalkPanel_finish width="230" height="345" />
+	<TalkPanel_finishItem x="-43" y="265"/>
+	<TalkPanel_finishtext x="20" width="190" height="120" />
+	<TalkPanel_step width="230" height="345" />
+	<TalkPanel_qa width="230" height="345" />
+	<TalkPanel_tip width="230" height="345" />
+	<TalkPanel_content x="15" y="120" width="190" height="290" />
+	<TalkPanel_content2 x="20" width="190" height="168" />
+	<TalkPanel_attr x="215" y="0" />
+	<TalkPanel_head x="5" y="53" />
+	<TalkPanel_npcName x="87" y="112" width="100"/>
+	<TalkPanel_forwardBtn x="75" y="300" />
+	<TalkPanel_acceptBtn x="18" y="416" />
+	<TalkPanel_cancelBtn x="170" y="416" />
+	<TalkPanel_finishBtn x="75" y="305" />
+	<TalkPanel_backBtn x="75" y="300" />
+	<TalkPanel_deleteBtn x="75" y="300" />
+	<TalkPanel_submitBtn x="70" y="315"/>
+	<TalkPanel_descFrame x="0" y="50" width="0" height="360" />
+	<TalkPanel_content3 x="20" width="190" height="135"/>
+	<TalkPanel_submitEquipFrame x="28" y="260" width="190" height="50"/>
+	<TalkPanel_submitEquipItemPanel x="25" y="270"/>
+	<TalkRight x="8" width="200" height="240" />
+	<TalkRight_text x="0" height="25" />
+	<TalkRight_icon x="3" height="20" />
+	<TalkPanel_honorary width="350" height="300" />
+	<!---------------------------------------------接受任务面板end-------------------------------------------->
+	<!---------------------------------------------帮派捐献面板start-------------------------------------------->
+	<TaskContribution width="200" height="241" x="10" y="46" />
+	<TaskContribution_ImageButton width="50" height="22" x="86" y="250" />
+	<TaskContribution_title x="80" y="56" />
+	<TaskContribution_instruction x="18" y="100" />
+	<TaskContribution_instructionValue x="18" y="121" />
+	<TaskContribution_awardContribution x="30" y="191" />
+	<TaskContribution_awardYuanPo x="30" y="216" />
+	<TaskContribution_item x="94" y="115" />
+	<MartialArts width="480" height="480" />
+	<!---------------------------------------------帮派捐献面板end-------------------------------------------->
+	<!---------------------------------------------任务描述面板start-------------------------------------------->
+	<TaskDescPanel_frame width="250" />
+	<TaskDescPanel_level x="10" y="50" height="32" />
+	<TaskDescPanel_levelText1 x="0" y="10" />
+	<TaskDescPanel_levelText2 x="148" y="10" />
+	<TaskDescPanel_levelText3 x="208" y="10" />
+	<TaskDescPanel_textArea x="10" y="85" height="180" />
+	<TaskDescPanel_bonus x="10" y="276" />
+	<!---------------------------------------------任务描述面板end-------------------------------------------->
+	<!---------------------------------------------任务奖励start-------------------------------------------->
+	<TaskBonus width="250" />
+	<TaskBonus_itemPanel x="1" y="2" />
+	<TaskBonus_input x="10" y="0" width="180" />
+	<TaskBonus_moneyInput x="70" y="0" />
+	<TaskBonus_label width="70" height="20" />
+	<TaskBonus_labelbg width="70" height="19" />
+	<TaskBonus_exp y="0" />
+	<TaskBonus_act y="21" />
+	<TaskBonus_rep y="42" />
+	<TaskBonus_money y="64" />
+	<TaskBonus_item y="0" />
+	<TaskBonus_ChoseItem y="82" />
+	<TaskItemPanel x="85" y="13" />
+	<TaskItemPanel_grid x="70" width="36" height="36" />
+	<!---------------------------------------------任务奖励end-------------------------------------------->
+	<!---------------------------------------------每日任务面板start-------------------------------------------->
+	<TaskDayPanel width="520" height="280" />
+	<TaskDayPanel_grid x="15" y="45" width="490" height="280" hWidth="100,180,55,100,55" hHeight="25" />
+	<TaskDayPanel_gridRow height="7" />
+	<!----------------------------------------------每日任务面板end-------------------------------------------->
+	<!---------------------------------------------打造面板start-------------------------------------------->
+	<FacturePanel x="15" y="70" width="460" height="450" />
+	<FacturePanel_content x="26" y="113" width="190" height="270" />
+	<FacturePanel_button x="16" y="50" width="72" height="25" />
+	<FacturePanel_armMake x="4" y="80" />
+	<FacturePanel_armDecompose x="0" y="80" />
+	<FacturePanel_potionBrew x="0" y="80" />
+	<FacturePanel_revelation x="0" y="80" />
+	<FacturePanel_armUpgrade x="0" />
+	<FacturePanel_makeEffect x="200" y="100" />
+	<!---------------------------------------------打造面板end-------------------------------------------->
+	<!---------------------------------------------原料合成start-------------------------------------------->
+	<SourceMix_comboBox x="260" y="160" width="60" height="80" />
+	<SourceMix_panelcomboBox x="260" y="-60" width="80" height="80" />
+	<SourceMix_moneyInput x="26" y="210" />
+	<SourceMix_input x="10" y="210" width="40" />
+	<SourceMix_grid x="312" y="22" />
+	<SourceMix_grid1 x="312" y="90" />
+	<SourceMix_btn x="360" y="205" width="80" />
+	<SourceMix_btnAll x="275" y="205" width="80" />
+	<!---------------------------------------------原料合成end-------------------------------------------->
+	<!---------------------------------------------装备升星start-------------------------------------------->
+	<ArmAddstar_cbBase x="275" y="145" width="50" height="80" />
+	<ArmAddstar_cbMax x="275" y="170" width="50" height="80" />
+	<ArmAddstar_cbLabel width="85" />
+	<ArmAddstar_grid x="312" y="22" />
+	<ArmAddstar_grid2 x="312" y="80" />
+	<ArmAddstar_moneyInput x="26" y="210" />
+	<ArmAddstar_input y="210" width="40" />
+	<ArmAddstar_btn x="360" y="205" width="80" />
+	<ArmAddstar_btnAuto x="275" y="205" width="80" />
+	<!---------------------------------------------装备升星end-------------------------------------------->
+	<!---------------------------------------------宝石制作start-------------------------------------------->
+	<StoneMake_cbBase x="277" y="170" width="60" height="80" />
+	<StoneMake_cbMax x="277" y="170" width="60" height="80" />
+	<StoneMake_cbLabel width="59" />
+	<StoneMake_moneyInput x="26" y="210" />
+	<StoneMake_input x="10" y="210" width="40" />
+	<StoneMake_btn x="360" y="205" width="80" />
+	<StoneMake_btnAuto x="275" y="205" width="80" />
+	<StoneMake_point1 x="312" y="-8" />
+	<StoneMake_point2 x="248" y="20" />
+	<StoneMake_point3 x="312" y="60" />
+	<StoneMake_point4 x="248" y="60" />
+	<StoneMake_point5 x="376" y="60" />
+	<!---------------------------------------------宝石制作end-------------------------------------------->
+	<!---------------------------------------------装备打孔start-------------------------------------------->
+	<ArmPoke_button x="330" y="205" />
+	<ArmPoke_moneyInput x="26" y="210" />
+	<ArmPoke_labelGrid x="312" y="22" />
+	<ArmPoke_grid x="258" y="85" width="36" height="36" />
+	<!---------------------------------------------装备打孔end-------------------------------------------->
+	<!---------------------------------------------装备改造start-------------------------------------------->
+	<ArmUpgrade2_comboBox x="232" y="-53" width="130" height="120" />
+	<ArmUpgrade2_button x="350" y="205" width="80" />
+	<ArmUpgrade2_gridEquip x="384" y="-63" />
+	<ArmUpgrade2_gridItem x="312" y="75" />
+	<ArmUpgrade2_gridItem2 x="230" y="138" />
+	<ArmUpgrade2_moneyInput x="26" y="210" />
+	<ArmUpgrade2_input x="10" y="210" width="40" />
+	<ArmUpgrade2_describeText x="270" y="138" width="100" height="40" />
+	<ArmUpgrade2_dataGrid x="230" y="20" width="190" height="80" hWidth="150,40" hHeight="20" />
+	<ArmUpgrade2_fontWidthFrame1 x="230" y="-72" width="210" height="54" />
+	<ArmUpgrade2_fontWidthFrame2 x="230" y="-2" width="210" height="194" />
+	<ArmUpgrade2_button_lock x="368" y="137" width="60" height="36" />
+	<ArmUpgrade2_gridItem3 x="310" y="15"/>
+	<ArmUpgrade2_gridMaterial1 x="226" y="90"/>
+	<ArmUpgrade2_gridMaterial2 x="226" y="140"/>
+	<ArmUpgrade2_materialInput x="87" y="12" width="50"/>
+	<ArmUpgrade2_materialLabel x="226" y="60"  width="135"/>
+	<ArmUpgrade2_numberLabel x="366" y="60"  width="60"/>
+	<ArmUpgrade2_gridTextName x="43" y="7" width="95"/>
+	<ArmUpgrade2_gridTextAlert x="60" y="27"/>
+	<ArmUpgradeGrid_frame1 width="135" height="45"/>
+	<ArmUpgradeGrid_frame2 width="60" height="45" x="140"/>
+	<ArmUpgrade_subPanel y = "190"/>
+	<ArmUpgrade2_resultItem x="348" y="29"/>
+	<ArmUpgrade2_wingMaterialLabel x="285" y="35" width="60"/>
+	<ArmUpgrade2_wingCountLabelInput x="258" y="72" width="85"/>
+	<ArmUpgrade2_fateText x="255" y="130"/>
+	<ArmUpgrade2_fateImg x="345" y="120"/>
+	<ArmUpgrade2_fateCount x="380" y="130"/>
+	<ArmUpgrade2_fateProgressBar x="255" y="155" width="150"/>
+	<ArmUpgrade2_makeGridMaterial1 x="226" y="50"/>
+	<ArmUpgrade2_makeGridMaterial2 x="226" y="100"/>
+	<ArmUpgrade2_makeMaterialLabel x="226" y="20"  width="135"/>
+	<ArmUpgrade2_makeNumberLabel x="366" y="20"  width="60"/>
+	<ArmUpgrade2_multipleComboBox x="250" y="100"	width= "60" height="100"/>
+	<ArmUpgrade2_costEvolutionNum x="238" y="70"/>
+	<ArmUpgrade2_cunEvolutionNum  x="250" y="130"	width="60" height="20"/>
+	<ArmUpgrade2_vigourNum  x="250" y="160"	width="60" height="20"/>
+	<ArmUpgrade2_ArmMirage_dataGrid x="230" y="20" width="200" height="120" hWidth="120,80" hHeight="20" />
+	
+	
+	<!---------------------------------------------装备改造end-------------------------------------------->
+	<!---------------------------------------------宝石镶嵌start-------------------------------------------->
+	<ArmStud_labelGrid x="312" y="-50" />
+	<ArmStud_moneyInput x="26" y="210" />
+	<ArmStud_button x="330" y="205" />
+	<ArmStud_grid x="258" y="85" width="36" height="36" />
+	<ArmStud_coItemGrid1 x="251" y="30"/>
+	<ArmStud_coItemGrid2 x="372" y="30"/>
+	<ArmStud_successInput x="10" y="210" width="40"/>
+	<!---------------------------------------------宝石镶嵌end-------------------------------------------->
+	<!---------------------------------------------宝石摘除start-------------------------------------------->
+	<ArmUnStud_labelGrid x="312" y="22" />
+	<ArmUnStud_moneyInput x="26" y="210" />
+	<ArmUnStud_button x="330" y="205" />
+	<ArmUnStud_grid x="258" y="85" width="36" height="36" />
+	<!---------------------------------------------宝石摘除end-------------------------------------------->
+	<!---------------------------------------------装备分解start-------------------------------------------->
+	<ArmDecompose_frame x="16" y="25" />
+	<ArmDecompose_label x="297" y="190" />
+	<ArmDecompose_moneyInput x="26" y="320" />
+	<ArmDecompose_button x="330" y="315" />
+	<ArmDecompose_labelGrid x="314" y="133" />
+	<ArmDecompose_grid1 x="248" y="190" />
+	<ArmDecompose_grid2 x="314" y="230" />
+	<ArmDecompose_grid3 x="380" y="190" />
+	<!---------------------------------------------装备分解end-------------------------------------------->
+	<!---------------------------------------------武器制作start-------------------------------------------->
+	<ArmMake2 x="8" y="20" />
+	<ArmMake2_varietyCb width="106" />
+	<ArmMake2_levelCb x="4" width="73" />
+	<ArmMake2_nameCb x="8" width="156" />
+	<ArmMake2_colorCb x="12" width="80" />
+	<ArmMake2_cbList height="300" />
+	<ArmMake2_point y="315" width="47" />
+	<ArmMake2_point1 x="9" y="133" />
+	<ArmMake2_point2 x="277" y="104" />
+	<ArmMake2_point3 y="48" />
+	<ArmMake2_labelMain y="22" width="170" />
+	<ArmMake2_labelNum x="173" y="22" width="40" />
+	<ArmMake2_labelAddDel x="216" y="22" width="40" />
+	<ArmMake2_makeBtn x="364" y="308" width="80" />
+	<ArmMake2_emuBtn x="272" y="308" width="80" />
+	<ArmMake2_getBtn x="317" y="296" width="40" />
+	<ArmMake2_moneyInput y="312" />
+	<ArmMake2_input x="172" y="312" width="40" />
+	<ArmMake2_textFieldBg x="271" y="63" width="172" height="212" />
+	<ArmMake2_textName x="315" y="30" />
+	<ArmMake2_textNameFrame width="170" height="36" x="271" y="22" />
+	<ArmMake2_textDesc x="271" y="63" width="172" height="212" />
+	<ArmMake2_gridTextName x="43" y="5" />
+	<ArmMake2_gridTextCount x="43" y="23" />
+	<ArmMake2_gridNameFrame width="40" height="42" x="173" />
+	<ArmMake2_gridCountFrame width="40" height="42" x="216" />
+	<ArmMake2_gridTextAlert x="90" y="23" />
+	<ArmMake2_gridShapeBg width="170" height="42" />
+	<ArmMake2_gridStep x="140" y="12" />
+	<!---------------------------------------------武器制作end-------------------------------------------->
+	<!---------------------------------------------药品制作start-------------------------------------------->
+	<PotionBrew_makeBtn x="355" y="305" />
+	<PotionBrew_maxBtn x="2" y="-1" width="50" height="20" />
+	<PotionBrew_proLabel x="140" y="245" />
+	<PotionBrew_subProLabel x="245" y="245" />
+	<PotionBrew_proText x="130" y="28" />
+	<PotionBrew_subProText x="305" y="28" />
+	<PotionBrew_accordionLabel height="23" />
+	<PotionBrew_accordion x="19" y="30" height="300" />
+	<PotionBrew_button width="110" />
+	<PotionBrew_list width="110" />
+	<PotionBrew_mainGrid x="140" y="52" height="41" />
+	<PotionBrew_subGrid x="315" y="52" height="41" />
+	<PotionBrew_proGrid x="195" y="233" />
+	<PotionBrew_subProGrid x="300" y="224" width="45" />
+	<PotionBrew_frame1 x="130" y="45" width="160" height="168" />
+	<PotionBrew_frame2 x="305" y="45" width="130" height="168" />
+	<PotionBrew_frame3 x="130" y="217" width="305" height="65" />
+	<PotionBrew_frame4 x="15" y="25" width="425" height="325" />
+	<PotionBrew_gridNameText x="37" y="0" />
+	<PotionBrew_gridCountTextR x="37" y="15" />
+	<PotionBrew_gridCountTextD x="0" y="38" width="35" height="16" />
+	<PotionBrew_step x="130" y="286" />
+	<PotionBrew_moneyInput x="130" y="308" />
+	<PotionBrew_progress x="19" y="336" width="417" />
+	<!---------------------------------------------药品制作end-------------------------------------------->
+	<!---------------------------------------------装备洗孔---------------------------------------------->
+	<ArmChangeHole_mainGrid x="312" y="22"/>
+	<ArmChangeHole_grid x="258" y="85" width="36" height="36"/>
+	<ArmChangeHole_moneyInput x="26" y="210"/>
+	<ArmChangeHole_successInput x="10" y="210" width="40"/>
+	<ArmChangeHole_button x="330" y="205"/>
+	<!---------------------------------------------装备洗孔end------------------------------------------->
+	<!---------------------------------------------装备兑换---------------------------------------------->
+	<ArmCharge width="447" height="310"/>
+	<ArmCharge_frame x="20" y="45" width="200" height="225"/>
+	<ArmCharge_effectBg x="200" y="30"/>
+	<ArmCharge_putNum x="355" y="116"/>
+	<ArmCharge_resultNum x="355" y="186"/>
+	<ArmCharge_moneyInput x="20" y="278"/>
+	<ArmCharge_chargeAllBtn x="245" y="270" width="68"/>
+	<ArmCharge_chargeBtn x="360" y="270" width="68"/>
+	<ArmCharge_chargeItem x="310" y="105"/>
+	<ArmCharge_resultItem x="310" y="175"/>
+	<!---------------------------------------------装备兑换end------------------------------------------->
+	<!---------------------------------------------帮会列表面板start-------------------------------------------->
+	<GuildListPanel width="462" height="458" />
+	<GuildListPanel_grid x="25" y="55" width="410" height="350" row="12"/>
+	<GuildListPanel_button x="355" y="410" />
+	<!---------------------------------------------帮会列表面板end------------------------------------------->
+	<!---------------------------------------------帮会筹办列表面板start-------------------------------------------->
+	<GuildApplyPanel x="200" y="135" width="400" height="290" />
+	<GuildApplyPanel_donateHint x="30" y="230" />
+	<GuildApplyPanel_text x="30" y="250" />
+	<GuildApplyPanel_button x="290" y="240" width="90"/>
+	<GuildApplyPanel_grid x="30" y="45" width="340" height="100" />
+	<GuildApplyPanel_gridRow height="6" />
+	<!---------------------------------------------帮会筹办列表面板end------------------------------------------->
+	<!---------------------------------------------组队面板start-------------------------------------------->
+	<GroupPanel width="520" height="350" />
+	<GroupPanel_title1 x="20" y="42" />
+	<GroupPanel_title2 x="285" y="42" />
+	<GroupPanel_button1 width="80" />
+	<GroupPanel_button2 width="50" />
+	<GroupPanel_check x="295" y="243" height="17" />
+	<GroupPanel_frame x="285" y="243" width="214" height="51" />
+	<GroupPanel_groupGrid x="20" y="60" width="255" height="350" />
+	<GroupPanel_groupGridRow height="8" />
+	<GroupPanel_groupBtn x="19" y="-40" width="80" />
+	<GroupPanel_joinGrid x="285" y="60" width="215" height="280" />
+	<GroupPanel_joinGridRow height="6" />
+	<GroupPanel_joinBtn x="310" y="-40" width="70" />
+	<!---------------------------------------------组队面板end------------------------------------------->
+	<!---------------------------------------------团队面板start-------------------------------------------->
+	<RaidPanel width="462" height="458" />
+	<RaidPanel_frame x="13" y="85" width="436" height="355" />
+	<RaidPanel_team x="15" y="85" />
+	<RaidPanel_button x="20" y="48" width="75" />
+	<RaidPanel_btnSpace width="86" />
+	<Teamadmin_teamGrid x="3" y="26" row="10" width="210" height="285" />
+	<Teamadmin_joinGrid x="221" y="26" row="7" width="210" height="285" />
+	<Teamadmin_frame x="221" y="245" width="160" height="65" />
+	<Teamadmin_teamText x="10" y="10" />
+	<Teamadmin_joinText x="225" y="10" />
+	<Teamadmin_text x="125" y="10" />
+	<Teamadmin_leaderBtn x="4" y="325" width="65" />
+	<Teamadmin_leaveBtn x="75" y="325" width="65" />
+	<Teamadmin_exitBtn x="145" y="325" width="65" />
+	<Teamadmin_acceptBtn x="255" y="325" width="45" />
+	<Teamadmin_acceptAllBtn x="310" y="325" width="65" />
+	<Teamadmin_clearBtn x="385" y="325" width="45" />
+	<Teamadmin_createBtn x="385" y="260" width="45" height = "40" />
+	<Teamadmin_check width="120" height="20" />
+	<Teamadmin_checkSpace x="235" y="252" height="17" />
+	<QueryProgress_grid x="20" y="26" row="10" width="200" height="285" />
+	<QueryProgress_resetBtn x="55" y="325" width="65" />
+	<QueryProgress_applyBtn x="275" y="325" width="65" />
+	<QueryProgress_contactBtn x="348" y="325" width="65" />
+	<QueryProgress_idText x="20" y="10" />
+	<QueryProgress_teamText x="240" y="10" />
+	<QueryProgress_text x="240" y="26" width="170" height="285" />
+	<!---------------------------------------------团队面板end------------------------------------------->
+	<!---------------------------------------------帮会面板start-------------------------------------------->
+	<GuildPanel x="40" y="51"  width="451" height="458" />
+	<GuildPanel_title y="5" />
+	<GuildPanel_placardTitle x="22" y="280" />
+	<GuildPanel_content x="15" y="300" width="205" height="105" />
+	<GuildPanel_inviteBtn x="20" y="415" width="78" />
+	<GuildPanel_taskBtn x="105" y="415" width="78" />
+	<GuildPanel_recordBtn x="190" y="415" width="78" />
+	<GuildPanel_controlBtn x="275" y="415" width="78" />
+	<GuildPanel_infoBtn x="360" y="415" width="78" />
+	<GuildPanel_grid x="20" y="100" width="-40" height="196" hWidth="85,90,45,45,80,70" hHeight="25" />
+	<GuildPanel_gridRow height="5" />
+	<GuildPanel_activeText x="100" y="45" />
+	<GuildPanel_numText x="25" y="80" />
+	<GuildPanel_moneyText x="85" y="45" />
+	<GuildPanel_rankText x="25" y="45" />
+	<GuildPanel_progress x="85" y="65" width="352" />
+	<GuildPanel_check x="-90" y="80" width="70" height="18" />
+	<GuildPanel_maintainTee x="215" y="80" />
+	<GuildPanel_guildWelfareImg x="230" y="280"/>
+	<GuildPanel_guildWelfareContent x="225" y="300" width="210" height="105"/>
+	<!---------------------------------------------帮会面板end------------------------------------------->
+	<!---------------------------------------------管理帮会面板start-------------------------------------------->
+	<GuildControlPanel x="0" y="0" width="280" height="280" />
+	<GuildControlPanel_rankTitle x="15" y="51" />
+	<GuildControlPanel_rankText x="30" y="103" />
+	<GuildControlPanel_input x="65" y="100" width="120" />
+	<GuildControlPanel_frame x="15" y="90" width="247" height="130" />
+	<GuildControlPanel_editBtn x="15" y="235" width="55" />
+	<GuildControlPanel_changeBtn x="75" y="235" width="63" />
+	<GuildControlPanel_checkBtn x="145" y="235" width="63" />
+	<GuildControlPanel_closeBtn x="210" y="235" width="55" />
+	<GuildControlPanel_check x="30" y="110" width="100" height="20" />
+	<GuildControlPanel_combo x="128" y="50" width="128" height="100" />
+	<!---------------------------------------------管理帮会面板end------------------------------------------->
+	<!---------------------------------------------帮会任务面板start-------------------------------------------->
+	<GuildTaskPanel_grid x="14" y="55" width="355" height="280" hWidth="115,60,120,55" hHeight="25" />
+	<GuildTaskPanel_gridRow height="8" />
+	<GuildTaskPanel_tab x="372" y="75" width="75" height="25" />
+	<GuildTaskPanel_need x="20" y="325" />
+	<GuildTaskPanel_needTitle x="20" y="298" />
+	<GuildTaskPanel_frameL x="24" y="305" width="155" height="135" />
+	<GuildTaskPanel_levelText x="70" y="0" width="60" align="left"/>
+	<GuildTaskPanel_repText x="70" y="20" width="60" align="left"/>
+	<GuildTaskPanel_moneyText x="70" y="40" width="60" align="left"/>
+	<GuildTaskPanel_costText x="70" y="60" width="60" align="left"/>
+	<GuildTaskPanel_bonus x="185" y="314" />
+	<GuildTaskPanel_bonusTitle x="195" y="298" />
+	<GuildTaskPanel_frameR x="185" y="305" width="269" height="135" />
+	<!---------------------------------------------帮会任务面板end------------------------------------------->
+	<!---------------------------------------------帮会信息面板start-------------------------------------------->
+	<GuildIntroPanel x="407" y="75" width="353" height="308" />
+	<GuildIntroPanel_content x="15" y="80" width="323" height="178" />
+	<GuildIntroPanel_tab x="15" y="60" width="80" />
+	<GuildIntroPanel_button x="-100" y="-40" width="63" />
+	<!---------------------------------------------帮会信息面板end------------------------------------------->
+	<!---------------------------------------------帮会成员面板start-------------------------------------------->
+	<MemberInfoPanel x="407" y="75" width="260" height="360" />
+	<MemberInfoPanel_combo x="83" y="125" width="90" height="80" />
+	<MemberInfoPanel_title x="20" y="34" />
+	<MemberInfoPanel_remark1 x="23" y="170" width="223" height="40" />
+	<MemberInfoPanel_remark2 x="23" y="225" width="223" height="40" />
+	<MemberInfoPanel_text1 x="20" y="153" />
+	<MemberInfoPanel_text2 x="20" y="208" />
+	<MemberInfoPanel_delBtn x="171" y="320" width="75" />
+	<MemberInfoPanel_talkBtn x="20" y="290" width="75" />
+	<MemberInfoPanel_mailBtn x="171" y="290" width="75" />
+	<MemberInfoPanel_editBtn x="95" y="290" width="75" />
+	<MemberInfoPanel_quitBtn x="95" y="320" width="75" />
+	<MemberInfoPanel_friendBtn x="20" y="320" width="75" />
+	<MemberInfoPanel_upBtn x="140" y="118" />
+	<MemberInfoPanel_downBtn x="120" y="118" />
+	<MemberInfoPanel_updatePosiBtn x="180" y="120" width="70"/>
+	<MemberInfoPanel_bantalkBtn x="58" y="265" width="75"/>
+	<MemberInfoPanel_canclebanBtn x="133" y="265" width="75"/>
+	<!---------------------------------------------帮会成员面板end------------------------------------------->
+	<!---------------------------------------------帮会商城面板start-------------------------------------------->
+	<GuildMallPanel width="706" height="496" />
+	<GuildMallPanel_scroll x="16" y="100" width="670" height="335" />
+	<GuildMallPanel_button x="570" y="450" width="80" />
+	<GuildMallPanel_text x="20" y="450" />
+	<GuildMallPanel_tab x="18" y="45" width="80" />
+	<GuildMallPanel_space width="20" />
+	<GuildMallPanel_tab2 x="16" y="80" width="62" />
+	<GuildMallPanel_item x="10" y="10" width="212" height="110" />
+	<GuildMallPanel_line y="20" height="10" />
+	<GuildMallPanel_hide x="-100" y="335" />
+	<!---------------------------------------------帮会商城面板end------------------------------------------->
+	<!---------------------------------------------帮会铁匠面板start-------------------------------------------->
+	<GuildSmithPanel x="15" y="70" width="460" height="460" />
+	<GuildSmithPanel_content x="26" y="113" width="190" height="270" />
+	<GuildSmithPanel_panel x="15" y="95" />
+	<GuildSmithPanel_effect x="200" y="100" />
+	<GuildSmithPanel_button x="23" y="55" />
+	<GuildAddstar_frame x="0" y="0" width="425" height="340" />
+	<GuildAddstar_labelBg x="225" y="220" width="170" />
+	<GuildAddstar_frame1 x="0" y="28" width="169" height="41" />
+	<GuildAddstar_frameBg x="0" y="28" />
+	<GuildAddstar_maxText x="10" y="4" />
+	<GuildAddstar_maxStar x="110" y="0" />
+	<GuildAddstar_count x="45" y="35" />
+	<GuildAddstar_moneyInput x="9" y="310" />
+	<GuildAddstar_input x="10" y="310" width="40" />
+	<GuildAddstar_button x="292" y="306" />
+	<GuildAddstar_point1 x="315" y="215" />
+	<GuildAddstar_point2 x="245" y="348" />
+	<GuildAddstar_grid1 x="-15" y="-95" />
+	<GuildAddstar_grid2 x="-15" y="-95" />
+	<!---------------------------------------------帮会铁匠面板end------------------------------------------->
+	<!---------------------------------------------快捷面板start-------------------------------------------->
+	<PromptPanel width="400" height="120" />
+	<PromptPanel_title x="0" y="15" />
+	<PromptPanel_content x="0" y="50" />
+	<PromptPanel_confirmBtn x="-73" y="85" />
+	<PromptPanel_cancelBtn x="20" y="85" />
+	<PromptPanel_confirmBtn2 x="-10" y="-40" />
+	<PromptPanel_cancelBtn2 x="10" y="-40" />
+	<!---------------------------------------------快捷面板end------------------------------------------->
+	<!---------------------------------------------警告面板start-------------------------------------------->
+	<AlertPanel width="400" height="100" />
+	<AlertPanel_button x="-42" y="60" />
+	<AlertPanel_button2 y="-40" />
+	<AlertPanel_content y="20" />
+	<!---------------------------------------------警告面板end------------------------------------------->
+	<!---------------------------------------------死亡面板start-------------------------------------------->
+	<DeadPanel width="400" height="120" />
+	<DeadPanel_remain y="30" />
+	<DeadPanel_button x="110" y="80" width="90" height="27" />
+	<DeadPanel_container x="86" width="24" />
+	<!---------------------------------------------死亡面板end------------------------------------------->
+	<!---------------------------------------------防外挂面板start-------------------------------------------->
+	<ShootPanel width="340" height="280" />
+	<ShootPanel_head x="38" y="120" />
+	<ShootPanel_title x="0" y="15" />
+	<ShootPanel_text x="169" y="134" />
+	<ShootPanel_img x="-75" y="40" />
+	<ShootPanel_button width="105" height="31" />
+	<ShootPanel_space x="45" y="170" width="140" height="47" />
+	<!---------------------------------------------防外挂面板end------------------------------------------->
+	<!---------------------------------------------自动战斗面板start-------------------------------------------->
+	<AutoBattlePanel x="290" y="270" />
+	<AutoBattlePanel_bg x="0" y="0" width="220" height="60" />
+	<AutoBattlePanel_bgCorner width="3" />
+	<AutoBattlePanel_info x="6" y="16" width="287" />
+	<AutoBattlePanel_hint x="12" y="7" width="210" />
+	<AutoBattlePanel_button x="0" y="32" />
+	<ChargePointPanel width="400" height="150" />
+	<ChargePointPanel_text x="136" y="70" />
+	<ChargePointPanel_step x="81" y="70" width="145" />
+	<ChargePointPanel_input x="140" y="90" />
+	<ChargePointPanel_confirmBtn x="100" y="-40" />
+	<ChargePointPanel_cancelBtn x="230" y="-40" />
+	<!---------------------------------------------自动战斗面板end------------------------------------------->
+	<!---------------------------------------------战斗面板start-------------------------------------------->
+	<BattlePanel x="680" y="180" />
+	<BattlePanel_button y="42" height="25" />
+	<BattlePanel_autoBtn width="31" />
+	<BattlePanel_castBtn width="34" />
+	<BattlePanel_itemBtn width="34" />
+	<BattlePanel_defendBtn width="31" />
+	<BattlePanel_summonBtn width="25" />
+	<BattlePanel_catchBtn width="19" />
+	<BattlePanel_blastBtn width="16" />
+	<BattlePanel_fleeBtn width="16" />
+	<!---------------------------------------------战斗面板end------------------------------------------->
+	<!---------------------------------------------在线挂机面板start-------------------------------------------->
+	<BattleMachinePanel width="295" height="445" />
+	<BattleMachinePanel_paddingL x="35" />
+	<BattleMachinePanel_frame1 y="55" width="-50" height="80" />
+	<BattleMachinePanel_frame2 y="145" width="-50" height="145" />
+	<BattleMachinePanel_frame3 y="305" width="120" height="68" /><!--118-->
+	<BattleMachinePanel_frame4 x="165" y="305" width="114" height="28" />
+	<BattleMachinePanel_frame5 x="165" y="345" width="114" height="28" />
+	<BattleMachinePanel_durationText y="65" />
+	<BattleMachinePanel_timeText x="30" y="383" /><!--432-->
+	<BattleMachinePanel_needPoint x="160" y="311" />
+	<BattleMachinePanel_leftPoint x="160" y="352" />
+	<BattleMachinePanel_leftTime x="160" y="381" /><!--450-->
+	<BattleMachinePanel_intro y="115" width="230"/>
+	<BattleMachinePanel_payIntro y="251" />
+	<BattleMachinePanel_chargeBtn x="160" y="392" width="75" />
+	<BattleMachinePanel_startBtn x="50" y="390" width="80" />
+	
+	<BattleMachinePanel_expCB y="180" width="105" />
+	<BattleMachinePanel_petExpCB x="156" y="180" width="105" />
+	<BattleMachinePanel_timeCB y="330" width="105" /><!--345-->
+	<BattleMachinePanel_durationCheck x="80" y="85" width="50" height="18" />
+	<BattleMachinePanel_dataCheck y="160" width="150" height="18" />
+	<BattleMachinePanel_dataCheckSpace width="120" height="45" />
+	<BattleMachinePanel_pauseCheck y="229" />
+	<BattleMachinePanel_tab width="80"  x="25" y="40"/>
+	<BattleMachinePanel_vframe1 y="55" width="-50" height="60"/>
+	<BattleMachinePanel_vframe2 y="125" width="114" height="35"/>
+	<BattleMachinePanel_vframe3 x="165" y="125" width="114" height="35"/>
+	<BattleMachinePanel_vframe4 y="170" width="-50" height="35"/>
+	<BattleMachinePanel_vframe5 y="215" width="114" height="35"/>
+	<BattleMachinePanel_vframe6 x="165" y="215" width="114" height="35"/>
+	<BattleMachinePanel_vframe7 y="260" width="-50" height="35"/>
+	<BattleMachinePanel_vframe8 y="305" width="-50" height="35"/>
+	<BattleMachinePanel_vframe9 y="350" width="114" height="35"/>
+	<BattleMachinePanel_vframe10 x="165" y="350" width="114" height="35"/>
+	<BattleMachinePanel_vframe11 y="170" width="-50" height="80"/>
+	<BattleMachinePanel_Checkbox y="185" x ="80"  width="50" height="18" />
+	<BattleMachinePanel_vtimeCB y="225" x ="160"  width="105"/>
+	<BattleMachinePanel_vtypeCB y="225" width="105"/>
+	
+	<BattleMachinePanel_abilityNumText y="135" x ="70" />
+	<BattleMachinePanel_overVigouNumText y="135" x ="190" />
+	<BattleMachinePanel_infoText y="65" x ="40" />
+	<BattleMachinePanel_incomText y="270" x ="75" />
+	<BattleMachinePanel_timevigousText y="315" x ="125" />
+	<BattleMachinePanel_hookText y="360" x ="60" />
+	<BattleMachinePanel_overHookNumText y="360" x ="190" />
+	<BattleMachinePanel_hookingInfoText y="210" x ="125" />
+	<BattleMachinePanel_stopBtn x="110" y="392" width="80"/>
+	
+	
+	<!-----BattleMachinePanel_timeCheck y="320" width="150" height="15" /---->
+	<!---------------------------------------------在线挂机面板end------------------------------------------->
+	<!---------------------------------------------战斗召唤面板start-------------------------------------------->
+	<SummonPanel width="173" height="320" />
+	<SummonPanel_layer y="35" />
+	<SummonPanel_scroll x="0" y="20" width="150" height="300" />
+	<SummonPanel_button x="26" y="10" height="26" />
+	<!---------------------------------------------战斗召唤面板end------------------------------------------->
+	<!---------------------------------------------战斗对话面板start-------------------------------------------->
+	<BattlePrompt_default width="435" height="100" />
+	<BattlePrompt_maxText width="300" />
+	<BattlePrompt_defaultText width="200" height="60" />
+	<BattlePrompt_bg y="60" height="100" />
+	<BattlePrompt_text x="20" y="10" />
+	<BattlePrompt_tutor x="-10" y="10" />
+	<!---------------------------------------------战斗对话面板end------------------------------------------->
+	<!---------------------------------------------聊天频道面板start-------------------------------------------->
+	<ChannelPanel x="804" y="401" width="84" height="150" />
+	<ChannelPanel_button x="0" y="0" />
+	<ChannelPanel_channel x="7" y="10" height="22" />
+	<ChannelPanel_select x="58" y="10" height="22" />
+	<ChatFacePanel x="804" y="401" width="184" height="150" />
+	<ChatFacePanel_face x="15" y="12" width="27" height="26" />
+	<!---------------------------------------------聊天频道面板end------------------------------------------->
+	<!---------------------------------------------充值面板start-------------------------------------------->
+	<ChargePanel width="280" height="280" />
+	<ChargePanel_hintText x="16" y="50" />
+	<ChargePanel_hintFrame x="16" y="70" width="245" height="50" />
+	<ChargePanel_hintInfo x="30" y="80" width="230"/>
+	<ChargePanel_chargeText x="16" y="130" />
+	<ChargePanel_chargeFrame x="16" y="150" width="245" height="90" />
+	<ChargePanel_chargeInfo x="21" y="155" />
+	<ChargePanel_chargeBtn x="184" y="124" width="70" height="25" />
+	<ChargePanel_refreshBtn x="209" y="153" width="50" />
+	<ChargePanel_confirmBtn x="40" y="243" width="90" />
+	<ChargePanel_cancelBtn x="150" y="243" width="90" />
+	<ChargePanel_remainInput x="-38" y="155" width="120" />
+	<ChargePanel_moneyInput x="21" y="185" />
+	<ChargePanel_chargeInput x="21" y="215" width="114" />
+	<ChargePanel_chargeLabel x="22" y="215" />
+	<!---------------------------------------------充值面板end------------------------------------------->
+	
+	<!---------------------------------------------充值返礼面板start-------------------------------------------->
+	<ChargePanel2 width="605" height="312" />
+	<ChargePanel2_tab x="285" y="37" />
+	<ChargePanel2_hintText x="16" y="50" />
+	<ChargePanel2_hintFrame x="16" y="70" width="245" height="50" />
+	<ChargePanel2_hintInfo x="30" y="80" width="230"/>
+	<ChargePanel2_chargeText x="16" y="130" />
+	<ChargePanel2_chargeFrame x="16" y="150" width="245" height="120" />
+	<ChargePanel2_chargeInfo x="21" y="155" />
+	<ChargePanel2_chargeBtn x="184" y="124" width="70" height="25" />
+	<ChargePanel2_refreshBtn x="209" y="153" width="50" />
+	<ChargePanel2_confirmBtn x="40" y="273" width="90" />
+	<ChargePanel2_cancelBtn x="150" y="273" width="90" />
+	<ChargePanel2_remainInput x="-38" y="155" width="120" />
+	<ChargePanel2_moneyInput x="21" y="185" />
+	<ChargePanel2_chargeInput x="21" y="215" width="114" />
+	<ChargePanel2_chargeVipmoney x="21" y="245" />
+	<ChargePanel2_vipText x="60" y="245" />
+	<ChargePanel2_chargeVipLeveBit x="170" y="239" />
+	<ChargePanel2_chargeLabel x="22" y="215" />
+	<!---------------------------------------------充值返礼面板end------------------------------------------->
 
-<SelectLine x="0" y="0" width="244" height="304" />
-<SelectLine_lineBtn x="29" y="20" width="186" height="29" />
-<SelectLine_backBtn x="0" y="-32" />
-<SelectLine_input x="175" y="3" />
-<SelectLine_text x="30" y="4" />
-<SelectRole_titleBg x="0" y="0" />
-<SelectRole_title width="189" height="44" />
-<SelectRole_role x="2" y="55" height="58" />
-<SelectRole_desc x="380" y="50" width="212" height="200" />
-</layout>
+
+	<!---------------------------------------------离线挂机start-------------------------------------------->
+	<OutlineExp_base x="130" y="55"/>
+	<OutlineExp_textArea x="0" y="0" width="115" height="320"/>
+	<OutlineExp_frame width="180" height="110"/>
+	<OutlineExp_frameSpace width="10" height="15"/>
+	<OutlineExp_mutli y="80" width="80"/>
+	<OutlineExp_exptext y="20" width="135"/>
+	<OutlineExp_money y="50"/>
+	<OutlineExp_button x="115" width="55"/>
+	<OutlineExp_bitmap y="2" width="350" height="22"/>
+	<!---------------------------------------------离线挂机end------------------------------------------->
+	<!---------------------------------------------准师徒簿start-------------------------------------------->
+	<PrenticeBookPanel width="462" height="458" x = "25"/>
+	<PrenticeBookPanel_areaText  y="-160" height="110"/>
+	<PrenticeBookPanel_button x = "85" y="-45"/>
+	<PrenticeBookPanel_datagrid y="45" width="-50" row="8"/>
+	<!---------------------------------------------准师徒簿end------------------------------------------->
+
+	<!---------------------------------------------帮会贡献簿-------------------------------------------->
+	<GuildRecordsPanel width ="268" height= "255"/>
+	<GuildRecordsPanel_scroll width= "235" height= "134" x="15" y="45"/>
+	<GuildRecordsPanel_frame width="235" height="33" x="25" y="205"/>
+	<GuildRecordsPanel_page width="80" x="94" y="182"/>
+	<GuildRecordsPanel_btn width="65" x="115" y="210"/>
+	<!---------------------------------------------帮会贡献簿end-------------------------------------------->
+
+	<!---------------------------------------------世界地图 基本资料start-------------------------------------------->
+	<BigmapHintPanel_bg width="254" height="222" x="3" y="3" />
+	<BigmapHintPanel_title width="160" height="20" x="12" y="16" />
+	<BigmapHintPanel_level width="160" height="20" x="12" y="50" />
+	<BigmapHintPanel_type  width="26" height="20" x="221" y="50" />
+	<BigmapHintPanel_desc  width="230" height="86" x="12" y="70" />
+	<BigmapHintPanel_Frame width="233" height="88" x="11" y="69" />
+	<BigmapHintPanel_4Frame  width="41" height="41" x="11" y="168" />
+	<BigmapHintPanel_button  width="66" x="110" y="13" />
+	<BigmapHintPanel_4MonsterImg x="11" y="168" />
+	<!---------------------------------------------世界地图 基本资料end-------------------------------------------->
+	<!---------------------------------------------世界地图 宠物资料start-------------------------------------------->
+	<BigmapPetPanel_textbg width="90" height="20" x="18" y="64" />
+	<BigmapPetPanel_petSprite x="5" y="5" />
+	<BigmapPetPanel_bg  width="254" height="221" x="0" y="0" />
+	<BigmapPetPanel_frame1  width="235" height="27" x="10" y="17" />
+	<BigmapPetPanel_frame2  width="104" height="158" x="10" y="53" />
+	<BigmapPetPanel_frame3  width="125" height="158" x="120" y="53" />
+	<BigmapPetPanel_title width="220" height="20" x="20" y="22" />
+	<BigmapPetPanel_level width="220" height="20" x="20" y="66" />
+	<BigmapPetPanel_type width="220" height="20" x="20" y="94" />
+	<BigmapPetPanel_xw width="220" height="20" x="20" y="122" />
+	<BigmapPetPanel_age width="220" height="20" x="20" y="151" />
+	<BigmapPetPanel_attack width="220" height="20" x="20" y="179" />
+	<BigmapPetPanel_pet_mc x="170" y="170" />
+	<!---------------------------------------------世界地图 宠物资料end-------------------------------------------->
+	<!--------------------------------------------帮会申请留言---------------------------------------------------->
+	<GuildRequest width="400" height="151"/>
+	<GuildRequest_Button x="290" y="115" width="70" height="20"/>
+	<GuildRequest_textArea x="25" y="65" width="350" height="51"/>
+	<GuildRequest_textField x="25" y="45" />
+	<!--------------------------------------------帮会申请留言结束------------------------------------------------->
+	<!--------------------------------------------帮会审核表----------------------------------------------------->
+	<GuildApplicantList width="462" height="356"/>
+	<GuildApplicantList_grid x="20" y="50" width="420" height="300" row="5"/>
+	<GuildApplicantList_text x="20" y="235" width="420" height="70"/>
+	<GuildApplicantList_button x="365" y="310" width="80" height="20"/>
+	<!---------------------------------------------帮会审核表结束------------------------------------------------->
+	<!--------------------------------------------骑宠面板----------------------------------------------------->
+	<RidePetPanel x="32" y="70" width="295" height="500" />
+	<RidePetPanel_rideList x="160" y="50" width="124" height="100" />
+	<RidePetPanel_petList x="10" y="400" width="124" height="100" />
+	<RidePetPanel_countInput x="101" y="151" width="124" />
+	<RidePetPanel_frame1 x="19" y="205" width="134" height="138" />
+	<RidePetPanel_frame2 x="159" y="205" width="134" height="138" />
+	<RidePetPanel_frame3 x="159" y="352" width="134" height="110" />
+	<RidePetPanel_frame4 x="19" y="352" width="134" height="110" />
+	<RidePetPanel_ridepet x="76" y="140" />
+	<RidePetPanel_state x="20" y="50" />
+	<RidePetPanel_button x="8" y="170" width="-1" />
+	<RidePetPanel_btnFree width="48" />
+	<RidePetPanel_btnRename width="48" />
+	<RidePetPanel_btnRide width="48" />
+	<RidePetPanel_btnInfo width="68" />
+	<RidePetPanel_btnFeed width="69" />
+	<RidePetPanel_btnConfirm x="183" y="310" width="70" />
+	<RidePetPanel_prop height="16" align="left" />
+	<RidePetPanel_propLeft x="13" y="213" />
+	<RidePetPanel_propRight x="153" y="85" />
+	<RidePetPanel_propS x="42" />
+	<RidePetPanel_propL x="53" />
+	<RidePetPanel_propAdd x="246" />
+	<RidePetPanel_propMinus x="260" />
+	<RidePetPanel_special x="155" y="390" width="125" height="25" align="left"/>
+	<RidePetPanel_specialKey x="5" width="48" height="25"/>
+	<RidePetPanel_scroll x="13" y="360" width="129" height="100" />
+	<RidePetPanel_check x="1" y="1" width="113" height="20" />
+	<RidePetPanel_check2 width="128" />
+	<RidePetPanel_exp x="-49" y="465" width="275" />
+	<RidePetPanel_checkbox x="155" y="440"/>
+	<!---------------------------------------------骑宠面板------------------------------------------------->
+	<!--------------------------------------------骑宠高级查看----------------------------------------------------->
+	<RidePetAdvancePanel x="32" y="70" width="295" height="500" />
+	<RidePetAdvancePanel_frame x="12" y="65" width="271" height="421" />
+	<RidePetAdvancePanel_tab x="12" y="45" width="51" />
+	<!---------------------------------------------骑宠高级查看------------------------------------------------->
+	<!--------------------------------------------骑宠详情----------------------------------------------------->
+	<ViewRidePetInfo_frame1 x="5" y="25" width="260" height="224" />
+	<ViewRidePetInfo_frame2 x="5" y="254" width="260" height="100" />
+	<ViewRidePetInfo_frame3 x="5" y="359" width="260" height="75" />
+	<ViewRidePetInfo_frame4 x="8" y="363" width="150" height="65" />
+	<ViewRidePetInfo_frame5 x="14" y="239" width="260" height="85" />
+	<ViewRidePetInfo_propBg x="10" y="30" width="250" height="22" />
+	<ViewRidePetInfo_prop x="15" y="32" width="53" height="22" />
+	<ViewRidePetInfo_prop2 width="65" />
+	<ViewRidePetInfo_lockBtn x="162" y="370" width="100" height="55" />
+	<ViewRidePetInfo_shortkeyBtn x="215" y="217" />
+	<ViewRidePetInfo_auto x="10" y="260" width="250" />
+	<ViewRidePetInfo_desc x="10" y="365" width="150" />
+	<!---------------------------------------------骑宠详情------------------------------------------------->
+	<!--------------------------------------------骑宠资质----------------------------------------------------->
+	<ViewRidePetWuRate_frame x="5" y="25" width="262" height="175" />
+	<ViewRidePetWuRate_desc x="8" y="26" width="256" height="173" />
+	<ViewRidePetWuRate_quaText x="50" y="425" />
+	<!---------------------------------------------购买物品提示------------------------------------------------->
+	<PromptNumberPanel_title size="15" />
+	<!---------------------------------------------购买物品提示------------------------------------------------->
+	<!---------------------------------------------单封邮件------------------------------------------------->
+	<MailItem_iconBg x="6" y="9" />
+	<MailItem_icon x="9" y="12" />
+	<MailItem_send x="43" y="8" />
+	<MailItem_receive x="43" y="22" />
+	<MailItem_rest x="207" y="8" />
+	<MailItem_rest2 x="172" />
+	<MailItem_frame x="0" y="0" width="280" height="52" />
+	<MailItem_item x="6" y="9" />
+	<MailItem_select x="1" y="4" />
+	<!---------------------------------------------单封邮件------------------------------------------------->
+	<!---------------------------------------------查看收信------------------------------------------------>
+	<ReadInBoxPanel x="333" y="70" width="318" height="422" />
+	<ReadInBoxPanel_saveBtn x="160" y="375" width="59" />
+	<ReadInBoxPanel_content x="26" y="137" width="261" height="133" />
+	<ReadInBoxPanel_frame x="18" y="55" width="275" height="311" />
+	<ReadInBoxPanel_mailtoLabel x="30" y="70" />
+	<ReadInBoxPanel_name x="86" y="65" />
+	<ReadInBoxPanel_titleLabel x="41" y="113" />
+	<ReadInBoxPanel_labelBg x="83" y="109" width="205" />
+	<ReadInBoxPanel_title x="87" y="109" />
+	<ReadInBoxPanel_moneyInput x="26" y="284" />
+	<ReadInBoxPanel_outBtn x="217" y="279" width="73" />
+	<ReadInBoxPanel_sendItem x="25" y="320" />
+	<ReadInBoxPanel_addBtn x="127" y="62" width="73" />
+	<ReadInBoxPanel_reBtn x="23" y="375" width="59" />
+	<ReadInBoxPanel_delBtn x="91" y="375" width="59" />
+	<ReadInBoxPanel_closeBtn x="230" y="375" width="59" />
+	<ReadSaveBoxPanel_content x="26" y="137" width="261" height="214" />
+	<ReadInBoxPanel_accusationBtn x="210" y="62" width="73" />
+	<!---------------------------------------------查看收信------------------------------------------------->
+	<!---------------------------------------------人物背包货币输入框------------------------------------------------->
+	<PlayerItemPanel_coinInput width="33" />
+	<TaskBonus_coinInput width="70" />
+	<!---------------------------------------------人物背包货币输入框------------------------------------------------->
+	<!---------------------------------------------宠物领悟技能------------------------------------------------->
+	<PetPerceiveSkill x="32" y="70" width="295" height="500" />
+	<PetPerceiveSkill_titleBg x="12" y="50" width="180" />
+	<PetPerceiveSkill_title x="14" y="50" />
+	<PetPerceiveSkill_skillList x="12" y="73" width="180" height="230" />
+	<PetPerceiveSkill_desc x="196" y="50" width="87" height="255" />
+	<PetPerceiveSkill_frame1 x="21" y="325" width="150" height="115" />
+	<PetPerceiveSkill_frame2 x="65" y="335" width="92" height="60" />
+	<PetPerceiveSkill_frame3 x="176" y="325" width="115" height="115" />
+	<PetPerceiveSkill_arrow x="58" y="350" />
+	<PetPerceiveSkill_intro x="67" y="334" width="88" height="60"/>
+	<PetPerceiveSkill_newSkill x="15" y="395" />
+	<PetPerceiveSkill_cost1 x="170" y="333" />
+	<PetPerceiveSkill_cost2 x="170" y="373" />
+	<PetPerceiveSkill_cost3 x="175" y="418" />
+	<PetPerceiveSkill_cost3bg x="173" y="418" width="104" />
+	<PetPerceiveSkill_addBtn x="18" y="455" width="65" />
+	<PetPerceiveSkill_delBtn x="90" y="455" width="65" />
+	<PetPerceiveSkill_getBtn x="175" y="455" width="95" />
+	<!---------------------------------------------宠物领悟技能------------------------------------------------->
+	<!---------------------------------------------商城面板2start---0.8.7.0---------------------------------->
+	<MallPanel2 width="560" height="390" />
+	<MallPanel2_scroll x="20" y="74" width="440" height="272" />
+	<MallPanel2_text x="20" y="450" />
+	<MallPanel2_tab x="20" y="53" width="73" />
+	<MallPanel2_space width="1" />
+	<MallPanel2_tab2 x="460" y="75" width="79" height="24" />
+	<MallPanel2_item x="10" y="10" width="140" height="45" />
+	<MallPanel2_line y="20" height="10" />
+	<MallPanel2_hide x="-100" y="335" />
+	<MallPanel2_input x="360" y="45" width="140" />
+	<MallPanel2_grid row="6" col="10" x="30" y="83" width="40" height="40" />
+	<MallPanel2_gridBg x="-2" y="-2" />
+	<MallPanel2_mysteryShopBtn x="466" y="290" width="75" height="27" />
+	<MallPanel2_chargGoldButton x="466" y="320" width="75" height="27" />
+	<MallPanel2_purchaseBtn x="466" y="350" width="75" height="27" />
+	<MallPanel2_ItemFrame x="-3" y="-3" />
+	<MallPanel2_activityInfo x="30" y="355"/>
+	<!---------------------------------------------商城面板2end---------------------------------------------->
+	<!---------------------------------------------神秘商店---------------------------------->
+	<MysteryShop width="450" height="320" />
+	<MysteryShop_grid x="350" y="213"/>
+	<MysteryShop_buy x="375" y="270" width="60"/>
+	<MysteryShop_refresh x="305" y="270" width="60"/>
+	<MysteryShop_mallItem x="10" y="10" width="130" height="40" />
+	<!---------------------------------------------神秘商店end---------------------------------------------->
+	<!---------------------------------------------商城面板物品start---0.8.7.0---------------------------------->
+	<MallItemObj width="130" height="40" />
+	<MallItemObj_name x="40" y="2" width="89" height="17" align="left"/>
+	<MallItemObj_grid x="2" y="2" width="80" />
+	<MallItemObj_price x="40" y="21" width="89" height="17" align="left"/>
+	<MallItemObj_saleType x="95" y="0"/>
+	<!---------------------------------------------商城面板物品end---------------------------------------------->
+	<!---------------------------------------------宠物内丹---0.8.7.0------------------------------------------------>
+	<ViewPetNeiDan_frame x="3" y="23" width="146" height="111" />
+	<ViewPetNeiDan_shape x="8" y="28" width="35" height="35" />
+	<ViewPetNeiDan_shapeText x="11" y="37" width="35" height="35" />
+	<ViewPetNeiDan_desc x="153" y="23" width="116" height="112" />
+	<ViewPetNeiDan_offBtn x="2" y="138" width="65" />
+	<ViewPetNeiDan_eatedBtn x="69" y="138" width="65" />
+	<ViewPetNeiDan_expBtn x="137" y="138" width="65" />
+	<ViewPetNeiDan_eatBtn x="205" y="138" width="65" />
+	<ViewPetNeiDan_propFrame x="12" y="173" width="265" height="265" />
+	<ViewPetNeiDan_propBG x="4" y="185" width="263" height="273" />
+	<ViewPetNeiDan_propTips x="10" y="190" width="245" />
+	<ViewPetNeiDan_prop x="6" width="134" height="14" />
+	<ViewPetNeiDan_propValue x="60" />
+	<ViewPetNeiDan_propY1 y="186" />
+	<ViewPetNeiDan_propY2 y="252" width="130" align="left"/>
+	<ViewPetNeiDan_propY3 y="266" width="270" align="left"/>
+	<ViewPetNeiDan_propY4 y="364" width="270" align="left"/>
+	<ViewPetNeiDan_propY5 y="300" width="130" align="left"/>
+	<ViewPetNeiDan_propY6 y="439"/>
+	
+	<ViewPetNeiDan_propNY1 y="0" />
+	<ViewPetNeiDan_propNY2 y="66" width="130" align="left"/>
+	<ViewPetNeiDan_propNY3 y="80" width="270" align="left"/>
+	<ViewPetNeiDan_propNY4 y="158" width="270" align="left"/>
+	<ViewPetNeiDan_propNY5 y="114" width="130" align="left"/>
+	<ViewPetNeiDan_propNY6 y="179"/>
+	<ViewPetNeiDan_tip x="-50" y="50" />
+	<!---------------------------------------------宠物内丹---0.8.7.0---------------------------------------------->
+	<!---------------------------------------------新手进阶礼包---0.8.7.0---------------------------------------------->
+	<Bonus_gridStep row="5" x="33" y="48" width="90" height="55" />
+	<!---------------------------------------------新手进阶礼包---0.8.7.0---------------------------------------------->
+	<!---------------------------------------------充值礼包---0.8.7.0---------------------------------------------->
+	<ChargeComboPanel width="445" height="308" />
+	<ChargeComboPanel_frame x="15" y="45" width="415" height="175" />
+	<ChargeComboPanel_bg1 x="30" y="60" width="109" height="77"/>
+	<ChargeComboPanel_bg2 x="25" y="145" width="114" height="77"/>
+	<ChargeComboPanel_bg3 x="150" y="60" width="128" height="77"/>
+	<ChargeComboPanel_bg4 x="280" y="60" width="146" height="77"/>
+	<ChargeComboPanel_bg5 x="275" y="145" width="252" height="77"/>
+	<ChargeComboPanel_bg6 x="145" y="145" width="121" height="77"/>
+	<ChargeComboPanel_bgRectangle x="10" y="11" width="90" height="57"/>
+	<ChargeComboPanel_cb1 x="85" y="90" />
+	<ChargeComboPanel_cb2 x="80" y="175" />
+	<ChargeComboPanel_cb3 x="210" y="90" />
+	<ChargeComboPanel_cb4 x="360" y="90" />
+	<ChargeComboPanel_cb5 x="358" y="175" />
+	<ChargeComboPanel_cb6 x="200" y="175" />
+	<ChargeComboPanel_info x="0" y="38" />
+	<ChargeComboPanel_accountInput x="25" y="235" width="100" />
+	<ChargeComboPanel_moneyInput x="215" y="235" width="75" />
+	<ChargeComboPanel_chargeBtn x="100" y="265" />
+	<ChargeComboPanel_refreshBtn x="260" y="265" />
+	<!---------------------------------------------充值礼包---0.8.7.0---------------------------------------------->
+	<!---------------------------------------------BOSS查询--0.8.7.2---------------------------------------------->
+	<BossQuery x="20" y="50" />
+	<BossQuery_title x="0" y="0" />
+	<BossQuery_dataGrid x="0" y="25" width="480" height="400" hWidth="60,115,50,90,80,90" hHeight="25" />
+	<!---------------------------------------------BOSS查询---0.8.7.2---------------------------------------------->
+	<!---------------------------------------------装备升星start-------------------------------------------->
+	<ArmCarve_frame x="240" y="-75" width="180" height="20" />
+	<ArmCarve_switch1 x="270" y="-70" width="100" height="20" />
+	<ArmCarve_switch2 x="350" y="-70" width="100" height="20" />
+	<ArmCarve_checkLabel x="255" y="145" width="100" height="20" />
+	<ArmCarve_check x="275" y="145" width="50" height="80" />
+	<ArmCarve_cbMax x="275" y="170" width="50" height="80" />
+	<ArmCarve_cbLabel width="85" />
+	<ArmCarve_grid x="312" y="22" />
+	<ArmCarve_grid2 x="262" y="100" />
+	<ArmCarve_grid3 x="362" y="100" />
+	<!---------------------------------------------装备升星end-------------------------------------------->
+	<!---------------------------------------------副本团队搜索---0.8.7.3-------------------------------------------->
+	<SearchTeambyRaid />
+	<STbyR_combobox x="95" y="10" width="276" />
+	<STbyR_label x="3" y="10" width="93" />
+	<STbyR_textfield x="0" y="35" height="20" width="434"/>
+	<STbyR_datagrid x="3" y="55" width="430" height="270" row="9" hWidth="93,38,60,60,67,110" hHeight="25" />
+	<STbyR_button0 x="375" y="7" width="50"/>
+	<STbyR_button1 x="255" y="325" width="65"/>
+	<STbyR_button2 x="345" y="325" width="65"/>
+	<!---------------------------------------------副本团队搜索end-0.8.7.3------------------------------------------->
+	<!---------------------------------------------团队招募---0.8.7.3-------------------------------------------->
+	<RecruitTeam />
+	<RT_combobox x="95" y="10" width="276" />
+	<RT_label x="3" y="10" width="93" />
+	<RT_textfield x="0" y="35" height="20" width="434"/>
+	<RT_datagrid x="3" y="55" width="430" height="270" row="9" hWidth="107,107,107,107" hHeight="25" />
+	<RT_button0 x="375" y="7" width="50"/>
+	<RT_button1 x="255" y="325" width="65"/>
+	<RT_button2 x="345" y="325" width="65"/>
+	<!---------------------------------------------团队招募end-0.8.7.3------------------------------------------->
+	<!---------------------------------------------申请招募---0.8.7.3-------------------------------------------->
+	<ApplyRecruit />
+	<ARCOM0 x="110" y="40" width="280" />
+	<ARCOM1 x="110" y="68" width="280" />
+	<ARCOM2 x="110" y="99" width="280" />
+	<ARCOM3 x="110" y="203" width="280" />
+	<ARlabel x="23" width="100" />
+	<AR_BTFrame0 x="15" y="12" width="65"/>
+	<AR_BTFrame1 x="15" y="178" width="65"/>
+	<AR_Frame0 x="15" y="32" width="400" height="132"/>
+	<AR_Frame1 x="15" y="198" width="400" height="150"/>
+	<ApplyRecruit_button0 x="180" y="135" width="65"/>
+	<ApplyRecruit_button1 x="180" y="316" width="65"/>
+	<ARCheck0 x="120" y="232" width="50" height="20"/>
+	<ARCheck1 x="176" y="232" width="50" height="20"/>
+	<ARCheck2 x="232" y="232" width="50" height="20"/>
+	<ARCheck3 x="288" y="232" width="50" height="20"/>
+	<ARCheck4 x="342" y="232" width="50" height="20"/>
+	<ARcheckLabel x="35" y="232" width="68" height="20"/>
+	<ARInput x="35" y="266" width="68" height="20"/>
+	<ARStaticText x="200" y="266" width="150" height="20"/>
+	<ARtext x="-36" y="288" width="380" height="20"/>
+	<!---------------------------------------------申请招募end-0.8.7.3------------------------------------------->
+	<!---------------------------------------------登陆删除角色按钮0.8.7.3----------------------------------------------->
+	<SelectRole_delrole x="526" y="438" width="100" height="26"/>
+	<!---------------------------------------------登陆删除角色按钮end0.8.7.3----------------------------------------------->
+	<!---------------------------------------------骑宠技能0.8.7.3----------------------------------------------->
+	<ViewRidePetSkill_frame1 x="5" y="25" width="261" height="309" />
+	<ViewRidePetSkill_frame2 x="10" y="78" width="251" height="97" />
+	<ViewRidePetSkill_frame3 x="10" y="203" width="251" height="126" />
+	<ViewRidePetSkill_frame4 x="20" y="100" width="230" height="40" />
+	<ViewRidePetSkill_default x="22" y="102" width="226" />
+	<ViewRidePetSkill_desc x="10" y="202" width="253" height="129" />
+	<ViewRidePetSkill_descBg x="11" y="203" width="250" height="126" />
+	<ViewRidePetSkill_intro x="5" y="339" width="262" height="98" />
+	<ViewRidePetSkill_tab x="10" y="58" width="51" />
+	<ViewRidePetSkill_grid x="14" y="5" width="48" height="45" />
+	<ViewRidePetSkill_neidan x="0" y="25" />
+	<ViewRidePetSkill_propK1 x="15" y="32" width="40" />
+	<ViewRidePetSkill_propV1 x="65" width="120" />
+	<ViewRidePetSkill_propBg1 x="10" y="30" width="190" />
+	<ViewRidePetSkill_propK2 x="14" y="182" width="40" />
+	<ViewRidePetSkill_propV2 x="61" width="60" />
+	<ViewRidePetSkill_propBg2 x="10" y="180" width="75" />
+	<ViewRidePetSkill_propK3 x="92" y="182" width="50" />
+	<ViewRidePetSkill_propV3 x="151" width="60" />
+	<ViewRidePetSkill_propBg3 x="88" y="180" width="95" />
+	<ViewRidePetSkill_propK4 x="190" y="182" width="40" />
+	<ViewRidePetSkill_propV4 x="237" width="120" />
+	<ViewRidePetSkill_propBg4 x="186" y="180" width="76" />
+	<ViewRidePetSkill_btnTrain x="204" y="26" />
+	<ViewRidePetSkill_btnForget x="204" y="50" />
+	<!---------------------------------------------骑宠技能end0.8.7.3----------------------------------------------->
+	<!---------------------------------------------表单面板-0.8.7.3------------------------------------------------>
+	<FormPanel width="462" height="458" />
+	<FormGuildData x="16" y="50" width="430" height="270" row="13" hWidth="84,70,70,126,80" hHeight="25"/>
+	<FormGuildWarData x="16" y="50" width="430" height="190" row="8" hWidth="104,90,90,146" hHeight="25"/>
+	<FormGuildWarTextArea x="16" y="320" width="430" height="100"/>
+	<!---------------------------------------------表单面板end-0.8.7.3---------------------------------------------->
+	<!---------------------------------------------vip套餐0.8.7.3-------------------------------------------------->
+	<VIPMember x="20" y="40" />
+	<VIPMember_tab x="0" y="10" width="80" />
+	<VIPMember_grid x="13" y="185" width="55" height="40" />
+	<VIPMember_frame1 x="0" y="30" width="490" height="305" />
+	<VIPMember_frame2 x="245" y="175" width="230" height="40" />
+	<VIPMember_line1 x="12" y="175" width="200" />
+	<VIPMember_line2 x="12" y="300" width="200" />
+	<VIPMember_line3 x="230" y="35" height="280" />
+	<VIPMember_desc1 x="10" y="50" width="205" height="100" />
+	<VIPMember_desc2 x="245" y="50" width="230" height="100" />
+	<VIPMember_title1 x="10" y="35" />
+	<VIPMember_title2 x="10" y="160" />
+	<VIPMember_title3 x="10" y="285" />
+	<VIPMember_title4 x="255" y="35" />
+	<VIPMember_title5 x="255" y="160" />
+	<VIPMember_pointBg x="10" y="305" width="200" />
+	<VIPMember_point x="10" y="305" width="200" />
+	<VIPMember_expire x="255" y="185" width="200" />
+	<VIPMember_orderBtn x="305" y="280" width="100" height="30" />
+	<VIPMember_price x="280" y="230" />
+	<!---------------------------------------------vip套餐end-0.8.7.3------------------------------------------------>
+	<!-------------------------------------------帮会堂口0.8.8.2------------------------------------------------------>
+	<HallPanel width="462" height="458"/>
+	<HallPanelClose x="380" y="420" width="60"/>
+	<Halltabbar x="20" y="50" width="69"/>
+	<HallFrame x="20" y="70" />
+	<HallFrame1 x="10" y="15" width="202" height="185"/>
+	<HallFrame2 x="227" y="15" width="202" height="100"/>
+	<HallFrame3 x="227" y="130" width="202" height="70"/>
+	<HallFrame4 x="10" y="215" width="202" height="132"/>
+	<HallFrame5 x="227" y="215" width="202" height="132"/>
+	<HallList x="10" y="25" width="182" height="140" />
+	<HallInfo x="227" y="140" width="182" height="50" />
+	<HallBase x="12" y="227" width="182" height="112" />
+	<HallMetal x="230" y="227" width="182" height="112" />
+	<HallStopButton x="354" y="80" width="60" />
+	<HallUpGradeButton x="16" y="172" width="60" />
+	<HallDeGradeButton x="130" y="172" width="60" />
+	<HallDevelopButton x="65" y="172" width="60" />
+	<HallSpeedUpButton x="354" y="52" width="60"/>
+	<HallComplete x="227" y="60" />
+	<HallState x="168" y="30" width="180" height="19" align="left" />
+	<HallCompleteText x="168" y="84" width="110" height="19" align="left" />
+	<!-------------------------------------------帮会堂口end 0.8.8.2--------------------------------------------------->
+	<!------------------------------------------帮会白虎堂------------------------------------------------------------->
+	<VBaihuFrame1 x="10" y="15" width="202" height="185"/>
+	<VBaihuFrame2 x="227" y="15" width="202" height="185"/>
+	<VBaihuFrame3 x="10" y="215" width="202" height="132"/>
+	<VBaihuFrame4 x="227" y="215" width="202" height="132"/>
+	<VBaihuSellDegree x="225" y="180" />
+	<VBaihuSellDegreeInput x="207" y="176" width="87" height="20" align="left"/>
+	<VBaihuSellAcceptList x="10" y="27" width="185" height="140" />
+	<VBaihuSellingList x="230" y="27" width="185" height="140"/>
+	<VBaihuTerminateBtn x="356" y="173" width="60" height="20"/>
+	<VBaihuSellingButton x="130" y="170" width="60" height="20"/>
+	<!------------------------------------------帮会白虎堂end --------------------------------------------------------->
+	<!-------------------------------------------骑宠洗完美 0.8.9.1---------------------------------------------------->
+	<ViewRidepetDan x="211" y="113"/>
+	<ViewRidepetRatio x="211" y="185"/>
+	<ViewRidepetBP x="45" y="425"/>
+	<!------------------------------------------骑宠洗完美 0.8.9.1end--------------------------------------------------->
+	<!------------------------------------------zhangfen add 等待队员接受面板-------------------------------------------->
+	<WaitTaskPanel width="260" height="70"/>
+	<WaitTaskPanel_content x="-20" y="-20"/>
+	<WaitTaskPanel_button x="-20" y="-40" width="60"/>
+	<!------------------------------------------等待队员接受面板 end----------------------------------------------------->
+	<!------------------------------------------ 帮会堂口任务派发器 0.8.10.1--------------------------------------------->
+	<HallDistribute width="492" height="458"/>
+	<HallDistribute_Desc x="214" y="0"/>
+	<HallDistribute_TreeTitle x="15" y="50" width="72" height="20"/>
+	<HallDistribute_Tree x="15" y="70" width="200" height="368"/>
+	<HallDistribute_Release x="10" y="410" />
+	<HallDistribute_close x="170" y="410"/>
+	<!------------------------------------------帮会堂口任务派发器 0.8.10.1 end------------------------------------------->
+	<!------------------------------------------声望 0.9.1--------------------------------------------------->
+	<PrestigePanel width="560" height="390"/>
+	<PrestigeTree x="15" y="65" width="268" height="305"/>
+	<PrestigeTab x="286" y="45" width="64"/>
+	<PrestigeTabSprite x="286" y="66" width="260" height="305"/>
+	<PrestigeSearch x="-44" y="45" width="248" height="19" align="left"/>
+	<PrestigeSearchBtn x="263" y="45" />
+	<!------------------------------------------声望 0.9.1 end--------------------------------------------------->
+	<!---------------------------------------------帮会科技start--------------------------------------------->
+	<GuildTecPanel width="462" height="458"/> 
+	<GuildTectabbar x="22" y="50" width="69"/>
+	<GuildTecCombox x="22" y="80" width="120" height ="20"/>
+	<GuildTecList x="22" y="105" width="240" height="140"/>
+	<GuildTecFrame1 x="280" y="90" width="160" height="155"/>
+	<GuildTecFrame2 x="32" y="260" width="240" height="150"/>
+	<GuildTecFrame3 x="280" y="260" width="165" height="60"/>
+	<GuildTecFrame4 x="280" y="350" width="165" height="60"/>
+	<GuildTecInfo x="282" y="102" width="140" height="135"/>
+	<GuildTecCondition x="34" y="272" width="220" height="130"/>
+	<GuildTecMaterialItem x="215" y="275"/>
+	<GuildTecResultItem x="215" y="365"/>
+	<GuildTecTargetText x="285" y="360"/>
+	<GuildTecTargetName x="290" y="390"/>
+	<GuildTecUseBtn x="100" y="420" width ="60"/>
+	<GuildTecCloseBtn x="320" y="420" width="60"/>
+	<!---------------------------------------------帮会科技end----------------------------------------------->
+	<!----------------------------------------------骑宠查看---------------------------------------------------------->
+	<ViewRidePetInfo_propFrame x="5" y="26" width="264" height="146" />
+	<ViewRidePetInfo_viewProp x="15" y="30" width="17" height="17" />
+	<!----------------------------------------------骑宠查看end--------------------------------------------------------->
+	<!----------------------------------------------战斗专精------------------------------------------------------------------>
+	<Passive_ComBox x="5" y="5" width="260" height="80"/>
+	<Passive_PageSprite x="25" y="145" width="260" height="80"/>
+	<Passive_Prev x="35" y="0" width="260" height="80"/>
+	<Passive_Next x="185" y="0" width="260" height="80"/>
+	<Passive_PageText x="85" y="2" width="40" height="19"/>
+	<Passive_Desc x="5" y="195" width="260" height="160"/>
+	<Passive_Grid x="15" y="30" width="52" height="55"/>
+	<!----------------------------------------------战斗专精end------------------------------------------------------------------>
+	<!----------------------------------------------city 图标------------------------------------------------------------------->
+	<Face_Map x="83" y="30" width="32" height="31"/>
+	<Face_Hideplayer x="93" y="60" width="26" height="26"/>
+	<Face_Chest x="0" y="28" width="32" height="34"/>
+	<Face_Mall x="32" y="30" width="46" height="44"/>
+	<Face_NPC x="37" y="74" width="39" height="41"/>
+	<Face_System x="3" y="62" width="31" height="31"/>
+	<Face_Board x="13" y="99" width="31" height="31"/>
+	<Face_Line x="132" y="28" width="85" height="33"/>
+	<Face_Petchest x="78" y="89" width="32" height="32"/>
+	<Face_Guide x="38" y="120" width="25" height="26"/>
+	<!----------------------------------------------city 图标end---------------------------------------------------------------->
+	<!----------------------------------------------bottomFace按钮图标---------------------------------------------------------->
+	<BottomFaceList x="0" y="554" width="348" height ="46"/>
+	<BottomFace_ITEM width="40" height="54"/>
+	<BottomFace_offY y="5"/>
+	<BottomFace_BATTLE_MACHINE col="0"/>
+	<BottomFace_MAIL col="1"/>
+	<BottomFace_AUTO_BATTLE col="2"/>
+	<BottomFace_TEAM_RAID   col="3"/>
+	<BottomFace_TEAM col="4"/>
+	<BottomFace_PK  col="5"/>
+	<BottomFace_PLAYER  col="6"/>
+	<BottomFace_PET   col="7"/>
+	<BottomFace_RIDEPET  col="8"/>
+	<BottomFace_ITEM   col="9"/>
+	<BottomFace_TRADE  col="10"/>
+	<BottomFace_SKILL col="11"/>
+	<BottomFace_MADE  col="12"/>
+	<BottomFace_RELATION col="13"/>
+	<BottomFace_PART col="14"/>
+	<BottomFace_TASK col="15"/>
+	<!----------------------------------------------bottomFace按钮图标end------------------------------------------------------->
+	<!----------------------------------------------任务面板活动按钮------------------------------------------------------------->
+	<TaskListPanel_actives x="140" y="48" width="60" height="24" />
+	<!----------------------------------------------任务面板活动按钮------------------------------------------------------------->
+	<!----------------------------------------------科技预览--------------------------------------------------------------------->
+	<PreviewGuildTec width="462" height="458"/>
+	<PGT_tab x="20" y="50" width="70"/>
+	<PGT_combox x="20" y="75" width="165" height="80"/>
+	<PGT_pic1 x="20" y="95" />
+	<PGT_list x="20" y="112" width="165" height="327"/>
+	<PGT_pic2 x="195" y="75" />
+	<PGT_text x="195" y="90" width="248" height="270"/>
+	<PGT_frame x="203" y="375" width="248" height="64"/>
+	<PGT_item x="150" y="392" width="20"/>
+	<!----------------------------------------------科技预览-end------------------------------------------------------------------>
+	<!----------------------------------------------帮会结构--------------------------------------------------------------------->
+	<GuildStatus width="462" height="458"/>
+	<GuildStatusLeader x="12" y="45" width="220" height="394"/>
+	<GuildStatus_0 x="43" y="20" width="135" height="32"/>
+	<GuildStatus_1 x="-2" y="82" width="90" height="41"/>
+	<GuildStatus_2 x="134" y="82" width="90" height="41"/>
+	<GuildStatus_3 x="8" y="178" width="70" height="20"/>
+	<GuildStatus_4 x="142" y="178" width="70" height="20"/>
+	<GuildStatus_5 x="8" y="252" width="70" height="20"/>
+	<GuildStatus_6 x="142" y="252" width="70" height="20"/>
+	<GuildStatus_7 x="8" y="322" width="70" height="20"/>
+	<GuildStatus_8 x="142" y="322" width="70" height="20"/>
+	<GS_Status width="220" height="410"/>
+	<GuildStatusHall x="238" y="45" width="208" height="394"/>
+	<GS_combox x="10" y="15" width="190" height="80"/>
+	<GS_datagrid x="10" y="150" width="190" height="224" col="8"/>
+	<GS_money x="10" y="68" width="100" height="19"/>
+	<GS_text1 x="10" y="35" width="190" height="80"/>
+	<GS_text2 x="10" y="94" width="190" height="80"/>
+	<!---------------------------------------------帮会结构-end------------------------------------------------------------------>
+	<!----------------------------------------------宠物雇佣商店----------------------------------------------------------------->
+	<EmployPetShop x="32" y="70" width="295" height="500"/>
+	<EmployPetShop_frame x="17" y="42" width="260" height="133"/>
+	<EmployPetShop_scrollPane x="21" y="205" width="252" height="175"/>
+	<EmployPetShop_scrollPane1 x="21" y="205" width="252" height="205"/>
+	<EmployPetShop_pageText x="0" y="0" width="40" height="19" align="center"/>
+	<EmployPetShop_pageSprite x="128" y="147"/> 
+	<EmployPetShop_tabBar x="21" y="185" width="110" />
+	<EmployPetShop_gridPoint x="23" y="50" width="8" height="5"/>
+	<EmployPetShop_skillGridPoint x="23" y="395" width="18" height="10"/>
+	<EmployPetShop_preBtn x="79" y="147" />
+	<EmployPetShop_nextBtn x="215" y="147"/>
+	<EmployPetShop_employBtn x="100" y="430" width="90" height="25"/> 
+	<EmployPetShop_prop width="210" size="14"/>
+	<EmployPetShop_prop1 x="0" y="22"/>
+	<EmployPetShop_prop2 x="0" y="70" width="120"/>
+	<EmployPetShop_prop3 x="0" y="105" width="120"/>
+	<EmployPetShop_prop4 x="0" y="167" width="120"/>
+	<EmployPetShop_prop5 x="0" y="45"/>
+	<EmployPetShop_prop6 x="0" y="170"/>
+	<EmployPetShop_nameText  y="2"/>
+	<EmployPetShop_nameText1  y="24"/>
+	<EmployPetShop_conditionText y="5"/>
+	<EmployPetShop_moneyATimeText y="150"/>
+	
+	<!----------------------------------------------宠物雇佣商店end-------------------------------------------------------------->
+	<!----------------------------------------------帮会仓库查看----------------------------------------------------------------->
+	<ViewGuildStorage width="462" height="458"/>
+	<ViewGuildStorageFrame width="140" height="185"/>
+	<ViewGuildStorageFrame1 x="24" y="50"/>
+	<ViewGuildStorageFrame2 x="169" y="50"/>
+	<ViewGuildStorageFrame3 x="314" y="50"/>
+	<ViewGuildStorageFrame4 x="24" y="255"/>
+	<ViewGuildStorageFrame5 x="169" y="255"/>
+	<ViewGuildStorageFrame6 x="314" y="255"/>
+	<ViewGuildStorageText1 x="25" y="70"/>
+	<ViewGuildStorageText2 x="170" y="70"/>
+	<ViewGuildStorageText3 x="315" y="70"/>
+	<ViewGuildStorageText4 x="25" y="275"/>
+	<ViewGuildStorageText5 x="170" y="275"/>
+	<ViewGuildStorageText6 x="315" y="275"/>
+	
+	<!----------------------------------------------帮会仓库查看end-------------------------------------------------------------->
+	<!----------------------------------------------宠物进化---------------------------------------------------------------->
+	<VEevolu_combox x="155" y="242" width="110" height="80"/>
+	<VEexp x="4" y="46" width="262" height="12"/><!--进度条-->
+	<VEcostMoney x="4" y="412" width="120" height="80"/>
+	<VEfontFrame0 x="12" y="250" width="148" height="45"/>
+	<VEfontFrame1 x="12" y="308" width="148" height="130"/>
+	<VEframe x="155" y="266" width="110" height="146"/>
+	<VEGird_0 x="166" y="333"/>
+	<VEGird_1 x="215" y="333"/>
+	<VEGird_2 x="166" y="373"/>
+	<VEGird_3 x="215" y="373"/>
+	<VEGird_4 x="12" y="324"/>
+	<VEGird_5 x="12" y="370"/>
+	<VEButtonAuto x="158" y="308" width="105" height="24"/>
+	<VEButtonSubmit x="172" y="416" width="80" height="24"/>
+	<VETabbar x="4" y="60"/>
+	<VETabbar0 width="65"/>
+	<VETabbar1 width="65"/>
+	<VETabbar2 width="80"/>
+	<VETabbar3 width="50"/>
+	<VEEAbiText x="0" y="20" width="262" height="160"/><!--能力提升-->
+	<VEEAdvText x="151" y="20" width="112" height="160"/><!--高级天赋说明-->
+	<VEEAdvSkill x="0" y="20" width="150" height="160"/><!--高级天赋技能-->
+	<VEnextlvText x="151" y="40" width="112" height="140"/><!--下一级能力-->
+	<VEnextlvSkill x="0" y="40" width="150" height="140"/><!--下一级天赋-->
+	<VEExpText x="156" y="270" width="100" height="19"/><!--进化经验文字-->
+	<VEExpInput x="102" y="290" width="100" height="19"/><!--进化经验文字-->
+	<VEEvoluInput x="-55" y="22" width="262" height="19"/><!--进化等级文字-->
+	<!----------------------------------------------宠物进化end---------------------------------------------------------------->
+	<!----------------------------------------------宠物资质修改-------------------------------------------------------------->
+	<PetElixierGrid2_info x="8" y="10" width="78"/>
+	<PetWuRatioAdd x="190" y="178" />
+	<PetWuRatioText x="204" y="176" />
+	<ViewPetWuRate_qualityAndratio x="72" y="425" />
+	<!----------------------------------------------宠物资质修改end0.9.4-------------------------------------------------------------->
+	<!--------------------------------------------观战列表----------------------------------------------------------------------->
+	<WatchFight width="450" height="350"/>
+	<WatchFightLabel1 x="15" y="45" width="334" height="20"/>
+	<WatchFightLabel2 x="350" y="45" width="84" height="20"/>
+	<WatchFightScroll x="15" y="65" width="420" height="270"/>
+	<WatchFightVSItem x="2" y="3" width="330" height="30"/>
+	<!----------------------------------------------观战列表end 0.9.5------------------------------------------------------------>
+	
+	<!----------------------------------------------PK报名列表------------------------------------------------------------------->
+	<ViewApplyRecord width="630" height="400"/>
+	<ViewApplyRecordTabBar x="25" y="45" width="60"/>
+	<ViewApplyRecordDataGrid x="25" y="70" width="378" height="378" hWidth="50,75,45,50,75,70,70,145" hHeight="23" align="center"/>
+	<ViewApplyRecordDataGridColumn width="145"/>
+	<ViewApplyRecordDataGridColumn1 width="220"/>
+	<ViewApplyArrowLeft x="485" y="360"/>
+	<ViewApplyArrowRight x="550" y="360"/>
+	<ViewApplyPage x="510" y="355"/>
+	<ViewApplyInfoText x="30" y="345" size="12"/>
+	<!----------------------------------------------PK报名列表end---------------------------------------------------------------->
+	<!----------------------------------------------新宠物进化=------------------------------------------------------->
+	<VETab x="5" y="60" width="80"/>
+	<VEInfoTextArea x ="0" y="20" width="260" height="245"/>
+	<VEInfoTextArea2 x ="0" y="290" width="260" height="85"/>
+	<VEPet_Combox x="0" y="24" width="100" height="80"/>
+	<VEPetListImg x="110" y="24" width="150" height="80" />
+	<VEPetListScroll x="110" y="40" width="150" height="83" />
+	<VEVicePetCheckBox x="0" y="0" width="140" height="20"/>
+	<VEPutButton x="130" y="125" width="100" height="25"/>
+	<VEResultText x="0" y="62" width="100" height="80"/>
+	<VEResultImg x="0" y="45" width="100" height="80"/>
+	<!--VEnextImg x="0" y="146" /-->
+	<VEnextImg x="10" y="150" width="260" height="110"/>
+	<VEnexttext x="0" y="160" width="100" height="100"/>
+	<VEnextskill x="105" y="160" width="150" height="100"/>
+	<VESliverInput x="100" y="290" width="90" height="25"/>
+	<VEGoldInput x="100" y="330" width="90" height="25"/>
+	<VECostSliver x="10" y="355" width="90" height="25"/>
+	<VECostGold x="130" y="355" width="90" height="25"/>
+	<!--VECostPropImg x="0" y="265" width="90" height="25"/-->
+	<VECostPropImg x="10" y="270" width="260" height="82"/>
+	<VECostProp0 x="0" y="20" width="90" height="25"/>
+	<VECostProp1 x="50" y="20" width="90" height="25"/>
+	
+	<VEtotaltext x="155" y="24" width="106" height="150"/>
+	<VEtotalskill x="0" y="24" width="150" height="188"/>
+	<VEskilllearn x="160" y="180" width="100" height="30"/>
+	<VEresultInfo x="0" y="220" width="260" height="150"/>
+	<!----------------------------------------------新宠物进化=end------------------------------------------------------->
+	<!-------------在线时常奖励--------------->
+	<GiftFace x="155" y="75"/>
+	<!-----------------------------------宠物炼化----------------------------------->
+	<PetPracticePanel_fontFrame x="15" y="35" width="260" height="225"/>
+	<PetPracticePanel_skillScroll x="10" y="65" width="180" height="190"/>
+	<PetPracticePanel_resultImg x="15" y="272"/>
+	<PetPracticePanel_resultScroll x="5" y="290" width="260" height="80"/>
+	<PetPracticePanel_moneyInput x="5" y="405"/>
+	<PetPracticePanel_practiceInfoBtn x="196" y="45" width="65"/> 
+	<PetPracticePanel_practiceBtn x="185" y="403"/>
+	<PetPracticePanel_petName x="15" y="45" width="140"/>
+	<PetPracticePanel_costText x="10" y="377" />
+	<PetPracticePanel_readTipText x="178" y="372" width="90"/>
+	<PetPracticePanel_point1 x="213" y="95" width="15"/>
+	<PetPracticeInfoPanel x="" y="" height="330" width="295"/>
+	<PetPracticeInfoPanel_infoImg x="25" y="45"/>
+	<PetPracticeInfoPanel_info x="12" y="60" width="268" height="245"/>
+	<!-----------------------------------宠物炼化end-------------------------------->
+	<!---------------------------------每日答题0.9.12-------------------------------------->
+	<QuestionPanel width="450" height="350"/>
+	<QP_effect x="250" y="170" />
+	<QP_frame x="20" y="72" width="410" height="230" />
+	<QP_titleText x="25" y="82" width="390"/>
+	<QP_QIDText x="20" y="50"/>
+	<QP_itemScoreText x="135" y="50"/>
+	<QP_currScoresText x="235" y="50"/>
+	<QP_timerText x="335" y="50"/>
+	<QP_resultText x="60" y="270"/>
+	<QP_sureButton x="355" y="265" width="60"/>
+	<QP_button x="20" y="310" width="60" />
+	<QP_CheckBox x="60" y="120" width="240" height="20"/>
+	<!---------------------------------每日答题end0.9.12-------------------------------------->
+	
+	<!-----------------------------------装备内丹兑换-------------------------------->
+	<EquipExchangePanel width="450" height="350"/>
+	<EquipExchangePanel_mainItem x="280" y="100"/>
+	<EquipExchangePanel_coItem x="378" y="100"/>
+	<EquipExchangePanel_resultItem x="328" y="213"/>
+	<EquipExchangePanel_funImg x="20" y="40"/>
+	<EquipExchangePanel_bonusImg x="20" y="190"/>
+	<EquipExchangePanel_funInfo x="15" y="55" width="230" height="130"/>
+	<EquipExchangePanel_bonusInfo x="15" y="205" width="230" height="130"/>
+	<EquipExchangePanel_addImg x="330" y="105"/>
+	<EquipExchangePanel_leftImg x="295" y="160"/> 
+	<EquipExchangePanel_rightImg x="395" y="160"/>
+	<EquipExchangePanel_exchangeBtn x="300" y="300" width="80" height="30"/>
+	
+	<!-----------------------------------装备内丹兑换end----------------------------->
+	<!---------------------------------------------每日抽奖start-------------------------------------------->
+	<DayChestItemPanel x="272" y="125" width="258" height="400" />
+	<DayChestItemPanel_input x="-42" y="280" width="225" height="55"/>
+	<DayChestItemPanel_checkbox x="25" y="278" width="100" height="30" />
+	<DayChestItemPanel_button x="90" y="343" width="80" height="45" />
+	<DayChestItemPanel_point width="45" height="45" row="5" col="5" />
+	<DayChestItemPanel_point1 x="110" y="140" />
+	<DayChestItemPanel_point2 x="23" y="50" />
+	<DayChestItemPanel_buttonNew x="165" y="280" width="75" height="40" />
+	<DayChestItemPanel_iteminput x="-24" y="240" width="188" height="19" />
+	<DayChestItemPanel_infoText x="20" y="45" width="215" height="110" />
+	<DayChestItemPanel_frame x="28" y="165" width="215" height="105" />
+	<DayChestItemPanel_effect x="-5" y="72"  />
+	<!---------------------------------------------每日抽奖面板end-------------------------------------------->
+	<!-----------------------------------------------元神start0.9.13.1---------------------------------------->
+	<ViewEssenceNeedInput x="-57" y="315" width="120" />
+	<ViewEssenceCurrInput x="68" y="315" width="126"/>
+	<ViewEssenceButton x="200" y="337" width="50" height="25"/>
+	<ViewEssenceText x="0" y="340" />
+	<ViewEssenceMoneyInput x="53" y="340" />
+	<ViewTalentLine x="74" y="50" />
+	<ViewTalentGrid0 x="110" y="40" />
+	<ViewTalentGrid1 x="60" y="85" />
+	<ViewTalentGrid2 x="160" y="85" />
+	<ViewTalentGrid3 x="110" y="115" />
+	<ViewTalentGrid4 x="60" y="155" />
+	<ViewTalentGrid5 x="160" y="155" />
+	<ViewTalentGrid6 x="110" y="188" />
+	<ViewTalentText x="5" y="246" />
+	<ViewTalentInfoText x="0" y="266" width="253" height="45" />
+	<ViewDefenderBtn0 x="98" y="22"/>
+	<ViewDefenderBtn1 x="0" y="107"/>
+	<ViewDefenderBtn2 x="98" y="194"/>
+	<ViewDefenderBtn3 x="196" y="107"/>
+	<ViewDefenderTextFrame x="0" y="250" width="253" height="60"/>
+	<ViewDefenderNameText0 x="5" y="260" width="70" height="20"/>
+	<ViewDefenderNameText3 x="125" y="260" width="70" height="20"/><!--冰-->
+	<ViewDefenderNameText2 x="5" y="285" width="70" height="20"/>
+	<ViewDefenderNameText1 x="125" y="285" width="70" height="20"/><!--毒-->
+	<!-------------------------------------------------元神end 0.9.13.1----------------------------------------->
+	<!------------------------------------------------天资技能 start0.9.13.1------------------------------------->
+	<ViewTalentSkill x="-2" y="21" />
+	<ViewTalentSkill_frame x="25" y="4" width="220" height="38" />
+	<ViewTalentSkill_button x="0" height="45" />
+	<ViewTalentSkill_descInput x="-34" y="315" width="220" />
+	<ViewTalentSkill_expInput x="-34" y="336" width="220" />
+	<ViewTalentSkill_dic x="25" y="47" />
+	<ViewTalentSkill_icon x="114" y="16" />
+	<!------------------------------------------------天资技能 end 0.9.13.1 ------------------------------------->
+	<!---------------------------------------------内丹鉴定start---------------------------------------------->
+	<NeidanAppraisePanel width="450" height="350"/>
+	<NeidanAppraisePanel_frame1 x="293" y="50" width="95" height="60"/>
+	<NeidanAppraisePanel_frame2 x="293" y="250" width="95" height="60"/>
+	<NeidanAppraisePanel_appraiseBtn x="300" y="159" width="68" height="40"/>
+	<NeidanAppraisePanel_addColorBtn x="240" y="123" width="65"/>
+	<NeidanAppraisePanel_addStarBtn x="365" y="123" width="65"/>
+	<NeidanAppraisePanel_appendPropBtn x="240" y="211" width="65"/>
+	<NeidanAppraisePanel_resetBtn x="365" y="211" width="65"/>
+	<NeidanAppraisePanel_moneyInput x="15" y="315" />
+	<NeidanAppraisePanel_content x="15" y="50" width="210" height="260"/>
+	<NeidanAppraisePanel_mainGrid x="315" y="65"/>
+	<NeidanAppraisePanel_resultGrid x="315" y="265"/>
+	<!---------------------------------------------内丹鉴定end------------------------------------------------>
+	<!---------------------------------------------装备附魔--------------------------------------------------->
+	<EquipEnchant_point1 x="314" y="180"/>
+	<EquipEnchant_point2 x="258" y="240"/>
+	<EquipEnchant_point3 x="370" y="240"/>
+	<EquipEnchant_content x="20" y="110" width="190" height="260"/>
+	<EquipEnchant_btn x="360" y="195" width="75" height="40"/>
+	<EquipEnchant_costInput x="20" y="187"/>
+	<EquipEnchant_successInput x="20" y="215" width="60"/>
+	<EquipEnchant_essenseInput x="155" y="215"/>
+	<EquipEnchant_comboBox x="250" y="160" width="100" height="85"/>
+	<!--------------------------------------------装备附魔end------------------------------------------------->
+	<!---------------------------------------------玩法指引0.9.14.1--------------------------------------------------->
+	<themeGuideList x="20" y="55" width="135" height="300"/>
+	<themeGuideSprite x="165" y="0"/>
+	<themeGuideScroll x="0" y="55" width="382" height="300"/>
+	<themeGuidePiece x="0" y="0" width="370" height="127"/>
+	<themeGuidePieceTitle x="10" y="0" width="262" height="20"/>
+	<themeGuidePieceLevel x="256" y="0" width="100" height="20"/>
+	<themeGuidePieceBonus x="10" y="20" width="130" height="20"/>
+	<themeGuidePieceDesx x="10" y="50" width="360" height="80"/>
+	<themeGuidePieceBtn x="280" y="24" width="60" height="24"/>
+	<!--------------------------------------------玩法指引end------------------------------------------------->
+	
+	<!------------------------------------------------副本奖励----------------------------------------------------------->
+	<RaidBonusItem_frame x="80" y="10" width="235" height="55"/>
+	<RaidBonusItem_frameRect x="315" y="10"/> 
+	<RaidBonusItem_playerItem x="15" y="10"/>
+	<RaidBonusItem_userNameBg x="5" y="50" width="65" height="16"/>
+	<RaidBonusItem_gridPoint x="105" y="20" width="78"/>
+	<RaidBonusMyItem_frame x="80" y="10" width="265" height="55"/>
+	<RaidBonusMyItem_frameRect x="340" y="10"/>
+	<RaidBonusMyItem_myGridPoint x="350" y="20"/>
+	<RaidBonusMyItem_costInput x="332" y="25" width="70" height="19"/>
+	<RaidBonusMyItem_tips x="400" y="45" />
+	
+	<RaidBonusPanel width="500" height="400"/>
+	<RaidBonusPanel_userItem x="15" y="30"/>
+	<RaidBonusPanel_otherItem x="15" y="110" height="60"/>
+	<RaidBonusPanel_vipText y="100"/>
+	<RaidBonusPanel_scoreText x="425" y="340"/>
+	<RaidBonusPanel_scoreImg x="420" y="275"/>
+	<RaidBonusPanel_tipText x="40" y="365" width="70"/>
+	<RaidBonusPanel_countTimerSprite x="220" y="15"/>
+	
+	<RaidCleanBag width="450" height="125"/>
+	<RaidCleanBag_progressBar x="5" y="60" width="440"/>
+	<RaidCleanBag_title x="55" y="17"/>
+	<RaidCleanBag_timeSprite x="195" y="90"/>
+	
+	<RaidScore width="500" height="300"/>
+	<RaidScore_nameText x="40" y="65" width="110" height="20" row="25" align="right"/>
+	<RaidScore_valueText x="225" y="65" width="80" height="20" col="175" row="25" align="center"/>
+	<RaidScore_score x="390" y="230"/>
+	<RaidScore_logoImg x="20" y="210"/>
+	<RaidScore_scoreImg y="20"/>
+	<RaidScore_rect x="25" y="50" width="450" height="150"/>
+	<!----------------------------------------------副本奖励end------------------------------------------------------------->
+	<!---------------------------------------------保连登------------------------------------------------------------------>
+	<ProtectLoginPanel width="295" height="465"/>
+	<ProtectLoginPanel_desc x="25" y="45"/>
+	<ProtectLoginPanel_silverPool x="25" y="70" width="30"/>
+	<ProtectLoginPanel_content x="25" y="100" width="250" height="340"/>
+	<ProtectLoginPanel_chargeBtn x="205" y="65" width="70"/>
+	
+	<!-------------------------------------------保连登end------------------------------------------------------------------>
+	<!------------------------------------------宠物培养------------------------------------------------------------------>
+	<PetTrainingPanel width="255" height="340"/><!--宠物使用物品的宽高-->
+	<PetTrainingPanel_propertyPerHeight height="20"/>
+	<PetTrainingPanel_leftProp x="15" y="70"/>
+	<PetTrainingPanel_rightProp x="131" y="70"/>
+	<PetTrainingPanel_propName width="38" />
+	<PetTrainingPanel_propValue width="28" />
+	<PetTrainingPanel_propAddValue width="30"/>
+	<PetTrainingPanel_propState width="10"/>
+	<PetTrainingPanel_frame1 x="22" y="55" width="112" height="118"/>
+	<PetTrainingPanel_frame2 x="139" y="55" width="112" height="118"/>
+	<PetTrainingPanel_frame3 x="22" y="182" width="229" height="58"/>
+	<PetTrainingPanel_silverCheckBox x="45" y="192" width="150" height="18"/>
+	<PetTrainingPanel_goldCheckBox x="45" y="217" width="150" height="18"/>
+	<PetTrainingPanel_trainBtn x="80" y="270" width="110"/>
+	<PetTrainingPanel_saveBtn x="45" y="300" width="70"/>
+	<PetTrainingPanel_cancelBtn x="155" y="300" width="70"/>
+	<PetTrainingPanel_tipText x="15" y="242" width="220"/>
+	
+	
+	<!-----------------------------------------宠物培养end---------------------------------------------------------------->
+	<!-----------------------------------------打金豆--------------------------------------------------------------------->
+	<GoldenBeanPanel width="259" height="350"/>
+	<GoldenBeanPanel_content x="15" y="45" width="225" height="73"/>
+	<GoldenBeanPanel_label1 x="32" y="310"/>
+	<GoldenBeanPanel_label2 x="130" y="310"/>
+	<GoldenBeanPanel_beanCountInput x="16" y="305" width="52" height="19"/>
+	<GoldenBeanPanel_itemNameInput x="-5" y="130" width="150" height="19"/>
+	<GoldenBeanPanel_countInput x="-25" y="210" width="120" height="19"/>
+	<GoldenBeanPanel_nextCheckBox x="35" y="215" width="110" height="15"/>
+	<GoldenBeanPanel_costGoldCheckBox x="35" y="245" width="75" height="15"/>
+	<GoldenBeanPanel_costBeanCheckBox x="35" y="270" width="85" height="15"/>
+	<GoldenBeanPanel_chargeBtn x="170" y="300" width="65" />
+	<GoldenBeanPanel_openBtn x="170" y="210" width="65"/>
+	<GoldenBeanPanel_getBtn x="170" y="255" width="65"/>
+	<GolenBeanPanel_makeEffect x="-5" y="50"/>
+	<GolenBeanPanel_grid x="110" y="160"/>
+	
+	<!-----------------------------------------打金豆end------------------------------------------------------------------>
+	<!-----------------------------------------愿望瓶--------------------------------------------------------------------->
+	<WishBottlePanel width="280" height="280"/>
+	<WishBottlePanel_content x="15" y="210" width="250" height="51"/>
+	<WishBottlePanel_grid x="178" y="122"/>
+	<WishBottlePanel_textImg x="122" y="52"/>
+	<WishBottlePanel_progressBar x="121" y="69" width="135"/>
+	<WishBottlePanel_getBtn x="153" y="175" width="85"/>
+	<WishBottlePanel_bottle x="35" y="43"/>
+	<!-----------------------------------------愿望瓶end------------------------------------------------------------------>
+	<!-----------------------------------------结义管理面板---------------------------------------------------------------->
+	<BrotherBandControlPanel width="355" height="310"/>
+	<BrotherBandControlPanel_list x="25" y="75" width="200" height="200"/>
+	<BrotherBandControlPanel_btn1 x="250" y="75" width="80" height="28"/>
+	<BrotherBandControlPanel_btn2 x="250" y="133" width="80" height="28"/>
+	<BrotherBandControlPanel_btn3 x="250" y="191" width="80" height="28"/>
+	<BrotherBandControlPanel_btn4 x="250" y="249" width="80" height="28"/>
+	<BrotherBandControlPanel_designTitle x="27" y="55"/>
+	
+	<!-----------------------------------------结义管理面板end------------------------------------------------------------->
+	<!-----------------------------------------活跃度面板------------------------------------------------------------------>
+	<LivenessPanel x="20" y="40"/>
+	<LivenessPanel_dataGrid x="0" y="15" width="495" height="202" hWidth="250,245" hHeight="25" />
+	<LivenessPanel_tipsText x="310" y="215"/>
+	<LivenessPanel_numText x="0" y="215"/>
+	<LivenessPanel_bonusItem x="5" y="245" width="112"/>
+	<LivenessPanel_button x="54" y="285" width="69"/>
+	<LivenessPanel_frame x="0" y="235" width="494" height="102"/>
+	
+	<!-----------------------------------------活跃度面板end--------------------------------------------------------------->
+	<!-----------------------------------------伙伴属性面板----------------------------------------------------------------->
+	<ViewPartnerPanel width="295" height="385"/>
+	<ViewPartnerPanel_header x="156" y="135" />
+	<ViewPartnerPanel_logo x="100" y="70" />
+	<ViewPartnerPanel_nameBorder x="10" y="165"/>
+	<ViewPartnerPanel_partnerName  y="159"/>
+	<ViewPartnerPanel_prop1 x="18" y="190"/>
+	<ViewPartnerPanel_prop2 x="159" y="336"/>
+	<ViewPartnerPanel_prop height="17"/>
+	<ViewPartnerPanel_frame1 x="10" y="185" width="134" height="110" />
+	<ViewPartnerPanel_frame2 x="150" y="185" width="134" height="110" />
+	<ViewPartnerPanel_frame3 x="10" y="335" width="134" height="90" />
+	<ViewPartnerPanel_frame4 x="150" y="335" width="134" height="90" />
+	<ViewPartnerPanel_skillText x="10" y="310" width="275" height="49"/>
+	<ViewPartnerPanel_skillItem y="320" width="15"/>
+	
+	<!-----------------------------------------伙伴属性面板end-------------------------------------------------------------->
+	<!-----------------------------------------伙伴招募面板----------------------------------------------------------------->
+	<RecruitPartnerPanel width="460" height="350" x="350" y="150"/>
+	<RecruitPartnerPanel_tab x="19" y="45" width="90"/>
+	<RecruitPartnerPanel_list x="1" y="20" width="200" height="210"/>
+	<RecruitPartnerPanel_desc x="215" y="60" width="210" height="232"/>
+	<RecruitPartnerPanel_petInfoArea x="215" y="0" width="210" height="56"/>
+	<RecruitPartnerPanel_xiayiText x="6" y="0"/>
+	<RecruitPartnerPanel_detailBtn x="0" y="255" width="68" height="27"/>
+	<RecruitPartnerPanel_recruitBtn x="129" y="255" width="68" height="27"/>
+	
+	<RecruitedPartnerPanel_addYuanqiBtn x="119" y="235" width="68" height="27"/>
+	<RecruitedPartnerPanel_battleBtn x="0" y="265" width="68" height="27"/>
+	<RecruitedPartnerPanel_restBtn x="0" y="265" width="68" height="27"/>
+	<RecruitedPartnerPanel_quitBtn x="73" y="265" width="68" height="27"/>
+	
+	<!-----------------------------------------伙伴招募面板end-------------------------------------------------------------->
+	<!-----------------------------------------充入元气--------------------------------------------------------------------->
+	<ChargeYuanqiPanel width="400" height="150"/>
+	<ChargeYuanqiPanel_yuanqiInput x="90" y="60" width="130"/>
+	<ChargeYuanqiPanel_costMoney x="90" y="88" width="130"/>
+	<ChargeYuanqiPanel_chargeBtn x="110" y="110"/>
+	<ChargeYuanqiPanel_cancelBtn x="230" y="110"/>
+	<ChargeYuanqiPanel_yuanqiValueText x="90" y="38"/>
+	<!-----------------------------------------充入元气end------------------------------------------------------------------>
+	<!-----------------------------------------骑宠命格--------------------------------------------------------------------->
+	<ViewRidePetFate_fateAttr x="15" y="35"/>
+	<ViewRidePetFate_fateBag x="30" y="280"/>
+	<ViewRidePetFate_findFateBtn x="190" y="245" width="65"/>
+	<ViewRidePetFate_sellFateBgn x="20" y="245" width="65"/>
+	<ViewRidePetFate_eatAllBtn x="105" y="245" width="65"/>
+	<ViewRidePetFate_horse x="60" y="30"/>
+	<ViewRidePetFate_fateInfoText x="30" y="223"/>
+	
+	<ViewRidePetFate_frame1 x="5" y="25" width="261" height="309" />
+	<ViewRidePetFate_frame x="20" y="100" width="230" height="40" />
+	<ViewRidePetFate_default x="22" y="102" width="226" />
+	<ViewRidePetFate_intro x="5" y="339" width="262" height="98" />
+	
+	<RidePetFateAttrPanel_grid1 x="30" y="0"/>
+	<RidePetFateAttrPanel_grid2 x="10" y="49"/>
+	<RidePetFateAttrPanel_grid3 x="10" y="98"/>
+	<RidePetFateAttrPanel_grid4 x="30" y="147"/>
+	<RidePetFateAttrPanel_grid5 x="105" y="147"/>
+	<RidePetFateAttrPanel_grid6 x="185" y="147"/>
+	<RidePetFateAttrPanel_grid7 x="205" y="98"/>
+	<RidePetFateAttrPanel_grid8 x="205" y="49"/>
+	<RidePetFateAttrPanel_grid9 x="185" y="0"/>
+	
+	<FindRidePetFatePanel width="355" height="310"/>
+	<FindRidePetFatePanel_grid x="40" y="52" width="50"/>
+	<FindRidePetFatePanel_sellAllBtn x="110" y="150" width="65"/>
+	<FindRidePetFatePanel_takeAllBtn x="190" y="150" width="65"/>
+	<FindRidePetFatePanel_takeFateBtn x="30" y="150" width="65"/>
+	<FindRidePetFatePanel_makeEffect x="50" y="30"/>
+	<FindRidePetFatePanel_costText x="27" y="245" width="55"/>
+	<FindRidePetFatePanel_npcHeadBtn x="50" y="220" width="63"/>
+	<FindRidePetFatePanel_freeNumtext x="100" y="280"/>
+	<FindRidePetFatePanel_openNpcBtn x="270" y="150" width="65"/>
+	
+	<!-----------------------------------------骑宠命格end------------------------------------------------------------------>
+	<!-----------------------------------------宠物天灵--------------------------------------------------------------------->
+	<ViewPetTalent_desc x="5" y="25" width="262" height="240"/>
+	<ViewPetTalent_textBg x="5" y="275" width="260"/>
+	<ViewPetTalent_propText x="8" y="275"/>
+	<ViewPetTalent_levelText x="150" y="275"/>
+	<ViewPetTalent_playerEssenceText x="8" y="297"/>
+	<ViewPetTalent_petEssenceText x="8" y="319"/>
+	<ViewPetTalent_needEssenceText x="8" y="341"/>
+	<ViewPetTalent_upgradeText x="20" y="376"/>
+	<ViewPetTalent_money x="85" y="375"/>
+	<ViewPetTalent_learnTalentBtn x="10" y="405"/>
+	<ViewPetTalent_addTalentBtn x="100" y="405"/>
+	<ViewPetTalent_upgradeTalentBtn x="190" y="405"/>
+	
+	<PetAddTalentPanel width="280" height="280"/>
+	<PetAddTalentPanel_addTipImg x="20" y="45"/>
+	<PetAddTalentPanel_tipText x="85" y="45" width="180"/>
+	<PetAddTalentPanel_rateText x="15" y="100" width="255" height="55"/>
+	<PetAddTalentPanel_nomalCheck x="35" y="80" width="70" height="15"/>
+	<PetAddTalentPanel_advanceCheck x="165" y="80" width="70" height="15"/>
+	<PetAddTalentPanel_getBtn x="63" y="242" width="65"/>
+	<PetAddTalentPanel_cancelBtn x="158" y="242" width="65"/>
+	<PetAddTalentPanel_inputNumeric x="30" y="165" width="98"/>
+	<PetAddTalentPanel_getInput x="30" y="186" width="98"/>
+	<PetAddTalentPanel_moneyInput x="30" y="207" width="178"/>
+	
+	<!-----------------------------------------宠物天灵end------------------------------------------------------------------>
+	
+	<!-----------------------------------------坠龙城守卫------------------------------------------------------------------>
+	<ChallengePanel width="350" height="310" x ="100" y="160" />
+	<ChallengePanel_leftBtn x= "130" y= "205"/>
+	<ChallengePanel_rightBtn x= "190" y= "205"/>
+	<ChallengePanel_askImg x= "18" y= "241" />
+	<ChallengePanel_bossImg x= "30" y= "245" />
+	<ChallengePanel_levelName x="30" y="230" width = "160" />
+	<ChallengePanel_challengeNum x="30" y="250" width = "160" />
+	<ChallengePanel_bonus x="89" y="270" width = "160" height ="30"/>
+	<ChallengePanel_challangeBtn x= "260" y="230" width ="70"/>
+	<ChallengePanel_autoChallangeBtn x= "260" y="270" width ="70" />
+	
+	<ChallengePanel_Road_1_0 x= "100" y="62" />
+	<ChallengePanel_Road_1_1 x= "30" y="100" />
+	<ChallengePanel_Road_1_2 x= "55" y="165" />
+	<ChallengePanel_Road_1_3 x= "32" y="208" />
+	<ChallengePanel_Road_1_4 x= "60" y="190" />
+	<ChallengePanel_Road_1_5 x= "74" y="165" />
+	<ChallengePanel_Road_1_6 x= "88" y="145" />
+	<ChallengePanel_Road_1_7 x= "107" y="133" />
+	<ChallengePanel_Road_1_8 x= "150" y="128" />
+	<ChallengePanel_Road_1_9 x= "200" y="130" />
+	<ChallengePanel_Road_1_10 x= "290" y="155"/>
+	<ChallengePanel_Road_1_11 x= "220" y="175" />
+	
+	<ChallengePanel_Road_2_0 x= "270" y="40" />
+	<ChallengePanel_Road_2_1 x= "230" y="90" />
+	<ChallengePanel_Road_2_2 x= "195" y="85" /> 
+	<ChallengePanel_Road_2_3 x= "142" y="62" />  
+	<ChallengePanel_Road_2_4 x= "85" y="65" />
+	<ChallengePanel_Road_2_5 x= "75" y="100" />
+	<ChallengePanel_Road_2_6 x= "36" y="135" />
+	<ChallengePanel_Road_2_7 x= "40" y="175" />
+	<ChallengePanel_Road_2_8 x= "100" y="196" />
+	<ChallengePanel_Road_2_9 x= "180" y="185"/>
+	<ChallengePanel_Road_2_10 x= "250" y="180"/>
+	<ChallengePanel_Road_2_11 x= "290" y="200"/>
+	
+	<ChallengePanel_Road_3_0 x= "270" y="60" />
+	<ChallengePanel_Road_3_1 x= "280" y="95" />
+	<ChallengePanel_Road_3_2 x= "235"  y="95" />
+	<ChallengePanel_Road_3_3 x= "200"  y="120" />
+	<ChallengePanel_Road_3_4 x= "175"  y="160" />
+	<ChallengePanel_Road_3_5 x= "140" y="185" />
+	<ChallengePanel_Road_3_6 x= "100" y="190" />
+	<ChallengePanel_Road_3_7 x= "55" y="175" />
+	<ChallengePanel_Road_3_8 x= "30" y="135" />
+	<ChallengePanel_Road_3_9 x= "55" y="80" />
+	<ChallengePanel_Road_3_10 x= "100" y="92" />
+	<ChallengePanel_Road_3_11 x= "135" y="50" />
+	
+	<ChallengePanel_Road_4_0 x= "240" y="60" />
+	<ChallengePanel_Road_4_1 x= "110"  y="102" />
+	<ChallengePanel_Road_4_2 x= "195" y="175" />
+	<ChallengePanel_Road_4_3 x= "235" y="95" />
+	<ChallengePanel_Road_4_4 x= "175" y="120" />
+	<!-----------------------------------------坠龙城守卫end------------------------------------------------------------->
+	
+	<!-----------------------------------------自动挑战------------------------------------------------------------->
+	<AutoChallengePanel width= "268" height="255" x ="445" y="160"/>
+	<AutoChallengePanel_battReportTxt x= "25" y="45" width= "220" height="135"/>
+	<AutoChallengePanel_startBtn x= "50" y="210" />
+	<AutoChallengePanel_stopBtn x= "155" y="210" />
+	<AutoChallengePanel_timeTxt x= "90" y="185" />
+	<!-----------------------------------------自动挑战end--------------------------------------------------------->
+  
+  <!-----------------------------------------捕鱼玩家奖励面板------------------------------------------------------------->
+  <OtherGameBonusPanel width="353" height="308"/>
+  <OtherGameBonusPanel_submitBt width="140" x="110" y="175"/>
+  <OtherGameBonusPanel_contentField x="20" y="50" width = "320" height="105"/>
+  <OtherGameBonusPanel_awardVIP x="60" y="215"/>
+  <!-----------------------------------------捕鱼玩家奖励面板 end----------------------------------------------------->
+  
+  <!-----------------------------------------武道战面板----------------------------------------------------->
+   <TaskFactionPanel width="485" height="350"/>
+   <TaskFactionPanel_tab width="80"  x="16" y="75"/>
+   <TaskFactionPanel_pubSprite  x="16" y="95"/>
+   <TaskFactionPanel_startBattleBtn   x="160" y="312"/>
+   <TaskFactionPanel_stopBattleBtn    x="270" y="312"/>
+   <TaskFactionPanel_encourageBtn     x="380" y="312"/>
+   <TaskFactionPanel_battReportTxt width="450" height="160" x="0" y="0"/>
+   <TaskFactionPanel_rankingTxt   x="20" y="50"/>
+   <TaskFactionPanel_timeTxt   x="355" y="50"/>
+   <TaskFactionPanel_checkbox width="80" height="20" x="45" y="317"/>
+   
+   <TaskFactionPanel_winNum width="125" height="19" x="-39" y="260"/>
+   <TaskFactionPanel_lossNum width="125" height="19" x="-39" y="290"/>
+   
+   <TaskFactionPanel_topWinNum width="125" height="19" x="120" y="260"/>
+   <TaskFactionPanel_nowWinNum width="125" height="19" x="120" y="290"/>
+   
+   <TaskFactionPanel_coin width="125" height="19" x="280" y="260"/>
+   <TaskFactionPanel_award width="125" height="19" x="280" y="290"/>
+   <TaskFactionPanel_bonusGrid x="0" y="0" width="450" height="200" hWidth="50,180,70,70,80" hHeight="25" />
+   
+   <!-----------------------------------------武道战面板 end----------------------------------------------------------->
+  
+  
+   <!-----------------------------------------武魂面板------------------------------------------------------->
+   <WuHunPanel width="550" height="420"/>
+   <WuHunPanel_point x="500" y="50"/>
+   <WuHunPanel_content x="25" y="45" width="170" height="360"/>
+   <WuHunPanel_phaseLable x="220" y="45" />
+   <WuHunPanel_vitalityLabel x="220" y="60" />
+   <WuHunPanel_acquireLablel1 x="220" y="80" />
+   <WuHunPanel_acquireLablel2 x="380" y="80" />
+   <WuHunPanel_farm1 x="210" y="45" width="325" height="100"/>
+   <WuHunPanel_farm2 x="210" y="150" width="325" height="255"/>
+   <WuHunPanel_tab x="215" y="157" width="50" />
+   <WuHunGrid_dataGrid x="-15" y="90" width="310" height="160" hWidth="200,50,50" hHeight="20"/>
+   <WuHunPanel_nextLevelBtn x="220" y="370" />
+   <WuHunPanel_workBtn x="330" y="370" />
+   <WuHunPanel_blessBtn x="440" y="370" />
+ 
+   <!-----------------------------------------武魂面板end--------------------------------------------------->
+
+   <!-----------------------------------------VIP兑换活力面板------------------------------------------------------->
+   <VipToVigourPanel width="400" height="160" />
+   <VipToVigourPanel_step x="90" y="70" width="145"/>
+   <VipToVigourPanel_vigourNum x="90" y="95" width="145" height="20"/>
+   <VipToVigourPanel_confirmBtn x="100" y="-40" />
+	 <VipToVigourPanel_cancelBtn x="230" y="-40" />
+	 <VipToVigourPanel_lveLable x="75" y="45" />
+	 
+   <!-----------------------------------------VIP兑换活力面板 end------------------------------------------------->
+   
+   
+   <!-----------------------------------------聚宝盆面板----------------------------------------------------->
+   <ConsumeMoneyPanel width="560" height="420"/>
+   <ConsumeMoneyPanel_levelframe x="20" y="50" width="60" height="330"/>
+   <ConsumeMoneyPanel_level x="35" y="70"/>
+   <ConsumeMoneyPanel_scroll x="100" y="74" width="440" height="272" />
+   <ConsumeMoneyPanel_hide x="-100" y="335" />
+   <ConsumeMoneyPanel_tab2 x="100" y="50" width="79" height="24" />
+   <ConsumeMoneyPanel_bonusitem x="250" y="360"/>
+   <ConsumeMoneyPanel_info x="100" y="355" width="175" height="42"/>
+  
+  <!-----------------------------------------聚宝盆面板 end----------------------------------------------------------->
+
+  <!-----------------------------------------官职面板----------------------------------------------------->
+  <PositionPanel width="440" height="400"/>
+  <PositionPanel_positionItem_0 x="200" y="55"/>
+  <PositionPanel_positionItem_1 x="150" y="140"/>
+  <PositionPanel_positionItem_2 x="50" y="225"/>
+  <PositionPanel_positionItem_3 x="50" y="310"/>
+  <PositionItem_submitBtn x="-20" y="45"/>
+  <PositionPanel_positionLable x="100" y="45"/>
+
+  <!-----------------------------------------官职面板 end----------------------------------------------------->
+
+  <!-----------------------------------------夜宴面板----------------------------------------------------->
+  <CookBanquetPanel width="270" height="250"/>
+  <CookBanquetPanel_point0 x="30" y="80"/>
+  <CookBanquetPanel_point1 x="30" y="160"/>
+  <CookBanquetPanel_point2 x="210" y="80"/>
+  <CookBanquetPanel_point3 x="210" y="160"/>
+  <CookBanquetPanel_cookName1 x="-30" y="50" width="220" height="19"/>
+  <CookBanquetPanel_cookName2 x="-30" y="130" width="220" height="19"/>
+  <CookBanquetPanel_bg1 x="80" y="78"/>
+  <CookBanquetPanel_bg2 x="80" y="160"/>
+  <CookBanquetPanel_submitBt x="90" y="210"/>
+    
+  <CookPanel width="300" height="470"/>
+  <CookPanel_Numfarm x="10" y="50" width="277" height="30"/>
+  <CookPanel_numberPeople x="20" y="56"/>
+  <CookPanel_farm0 x="10" y="90" width="136" height="150"/>
+  <CookPanel_farm1 x="150" y="90"/>
+  <CookPanel_farm2 x="10" y="290"/>
+  <CookPanel_farm3 x="150" y="290"/>
+  
+  <CookPanel_cooker0 x="70" y="100"/>
+  <CookPanel_cooker1 x="210" y="100"/>
+  <CookPanel_cooker2 x="70" y="300"/>
+  <CookPanel_cooker3 x="210" y="300"/>
+  
+  <CookPanel_point0 x="20" y="140"/>
+  <CookPanel_point1 x="20" y="200"/>
+  <CookPanel_point2 x="160" y="140"/>
+  <CookPanel_point3 x="160" y="200"/>
+  <CookPanel_point4 x="20" y="340"/>
+  <CookPanel_point5 x="20" y="400"/>
+  <CookPanel_point6 x="160" y="340"/>
+  <CookPanel_point7 x="160" y="400"/>
+  
+   
+  <!-----------------------------------------夜宴面板 end----------------------------------------------------->
+
+  <!-----------------------------------------修行之塔面板 ------------------------------------------------------>
+  <TaskPraticeTower width="350" height="400"/>
+  <TaskPraticeTower_frame1  height="40" y = "210"/>
+  <TaskPraticeTower_frame2  height="40" y = "260"/>
+  <TaskPraticeTower_frame3  height="40" y = "310"/>
+  
+  <TaskPraticeTower_challengeBtn x="20" y="355" />
+  <TaskPraticeTower_cutBtn x="100" y="355" />
+  <TaskPraticeTower_refurbishBtn x="180" y="355" />
+  <TaskPraticeTower_wipeOutBtn x="260" y="355" />
+  
+  <TaskPraticeTower_cunTowerImg x="105" y="45" />
+  <TaskPraticeTower_otherTowerImg x="25" y="60" />
+  <TaskPraticeTower_otherTowerImg1 x="212" y="60" />
+  
+  <TaskPraticeTower_towerInfo x="25" y="215" />
+  <TaskPraticeTower_cunFloorNum x="25" y="265" />
+  <TaskPraticeTower_freeCutNum x="25" y="324" />
+  
+  <TaskPraticeTower_makeEffect x="70" y="190" />
+  
+  
+  <!-----------------------------------------修行之塔面板 end--------------------------------------------------->
+  
+  
+  <!-----------------------------------------小精灵面板 --------------------------------------------------->
+   <ScriptPetPanel width="350" height="330"/>
+   <ScriptPetPanel_logo x="30" y="55"/>
+   <ScriptPetPanel_header x="110" y="115"/>
+   <ScriptPetPanel_headerNew x="35" y="132"/>
+   <ScriptPetPanel_commonTrainBtn x="30" y="250"/>
+   <ScriptPetPanel_goldTrainBtn x="30" y="290"/>
+   <ScriptPetPanel_scriptNameText x="185" y="60"/>
+   <ScriptPetPanel_scriptExperienceText x="185" y="80"/>
+   <ScriptPetPanel_protiListText x="185" y="185"/>
+   <ScriptPetPanel_trainNumText x="185" y="100"/>
+   <ScriptPetPanel_scriptTypeText x="185" y="120"/>
+   <ScriptPetPanel_followCheckBox x="25" y="180"/>
+   <ScriptPetPanel_joinBattleCheckBox x="100" y="180"/>
+   <ScriptPetPanel_farm0   width="160" height="110" x="175" y="50" />
+   <ScriptPetPanel_farm1   width="160" height="135" x="175" y="175" />
+   
+   
+   <ScriptPetPanelNew width="390" height="380"/>
+   <ScriptPetPanelNew_farm0   width="200" height="175" x="175" y="50" />
+   <ScriptPetPanelNew_farm1   width="200" height="125" x="175" y="240" />
+   <ScriptPetPanelNew_protiListText x="185" y="250"/>
+   <ScriptPetPanel_pkPercInfoText x="185" y="140"/>
+   <ScriptPetPanel_personPercText x="185" y="160"/>
+   <ScriptPetPanel_petPercText x="185" y="180"/>
+   <ScriptPetPanel_personBtn x="257" y="155"/>
+   <ScriptPetPanel_petBtn x="257" y="180"/>
+   <ScriptPetPanel_fuseBtn x="310" y="250"/>
+   <ScriptPetPanel_point_0 x="325" y="165"/>
+   <ScriptPetPanel_point_1 x="325" y="280"/>
+   <ScriptPetPanel_fuseCoefficientText x="304" y="315"/>
+   		 
+   
+  <!-----------------------------------------小精灵面板 end--------------------------------------------------->
+  
+  <!-----------------------------------------宠物寄养面板 --------------------------------------------------->
+  <PetFosterConstPanel width="300" height="160"/>
+  <PetFosterPanel width="240" height="400" />
+  <PetFosterPanel_fosterBtn  x="30" y="365" />
+  <PetFosterPanel_cancelBtn  x="150" y="365" />
+  <PetFosterItem width="185" height="60"/> 
+  <PetFosterConstPanel_confirmBtn x="60" y="-35" />
+	<PetFosterConstPanel_cancelBtn x="180" y="-35" />
+  <!-----------------------------------------宠物寄养面板 end--------------------------------------------------->
+  
+  <!-----------------------------------------幸运轮盘面板-------------------------------------------------->
+   <TaskRotaryTable width="530" height="460"/>
+   <TaskFactionPanel_farm0 width="260" height="140" x="15" y="300" />
+   <TaskFactionPanel_farm1 width="230" height="250" x="280" y="45" />
+   <TaskFactionPanel_farm2 width="230" height="140" x="280" y="300" />
+   <TaskRotaryTable_startBtn x="280" y="410" />
+   <TaskRotaryTable_againBtn x="360" y="410" />
+   <TaskRotaryTable_confirmBtn x="440" y="410" />
+   <TaskRotaryTable_dataGrid x="280" y="87" width="230" height="10" hWidth="40,140,50" hHeight="20" />
+   <TaskFactionPanel_luckConstellNameTxt x="350" y="48" />
+   <TaskFactionPanel_divinationInfoTxt x="285" y="310" />
+   <TaskFactionPanel_luckNumTxt x="285" y="372" />
+   <TaskFactionPanel_surplusTxt x="285" y="390" />
+  <!-----------------------------------------幸运轮盘面板  end-------------------------------------------------->
+ 
+  <!-----------------------------------------夺旗提示面板-------------------------------------------------->
+  <BattleFlagPrompt width="400" height="140" />
+	<BattleFlagPrompt_confirmBtn x="-73" y="105" />
+	<BattleFlagPrompt_cancelBtn x="20" y="105" />
+	<!-----------------------------------------夺旗提示面板  end-------------------------------------------------->
+
+  <!-----------------------------------------宠物装备 ---------------------------------------------------------->
+  <PetEquip width="370" height="310" />
+  <PetEquip_tab x="20" y="40" width ="55"/>
+  <PetEquip_btn x="270" y="83" />
+  <PetEquip_farm0 x="20" y="60" width="320" height="160"/>
+  <PetEquip_farm1 x="20" y="225" width="320" height="70"/>
+  <PetEquip_grid0  x="220" y="80" />
+  <PetEquip_grid1  x="220" y="130" />
+  <PetEquip_grid2  x="220" y="180" />
+  <PetEquip_grid3  x="220" y="245" />
+  <PetEquip_bg0 x= "224" y="65" />
+  <PetEquip_bg1 x= "224" y="115" />
+  <PetEquip_bg2 x= "224" y="165" />
+  <PetEquip_tipImg x = "30" y="100" />
+  <PetEquip_bgImg x = "90" y="65" />
+  <PetEquip_exchangeBtn x="270" y="247" />
+  <PetEquip_ExchangeInfo x="35" y="267" />
+  <PetEquip_exchangeVauleTxt x="105" y="265" />
+  <PetEquip_jiantouImg x="120" y="90" />
+  <PetEquip_lfVauleText x = "105" y="240" />
+  <PetEquip_petEquipngeHaveNum x="35" y="242" />
+  
+  <PetEquipEvolution width="350" height="300" />
+  <PetEquipEvolution_farm x="20" y="45" width="305" height="240"/>
+  <PetEquipEvolution_closeBtn x="150" y="255" />
+  <PetEquipEvolution_img0 x="100" y="110" />
+  <PetEquipEvolution_img1 x="160" y="110" />
+  <PetEquipEvolution_img2 x="220" y="110" />
+  <PetEquipEvolution_point x="160" y="65" />
+  <PetEquipEvolution_btn_0 x="235" y="140" />
+  <PetEquipEvolution_btn_1 x="235" y="180" />
+  <PetEquipEvolution_btn_2 x="235" y="220" />
+  <PetEquipEvolution_lab_0 x="0" y="145" />
+  <PetEquipEvolution_lab_1 x="0" y="185" />
+  <PetEquipEvolution_lab_2 x="0" y="225" />
+  
+  <!-----------------------------------------宠物装备  end ------------------------------------------------------->
+<!------武装打磨--------->
+  <ArmPolishPanel width="268" height="255"/>
+  <ArmPolishPanel_linsTxt x="98" y="62"/>
+  <ArmPolishPanel_depleteTxt x="79" y="160"/>121 103
+  <ArmPolishPanel_grid x="121" y="103"/>
+  <ArmPolishPanel_poBtn x="102" y="208"/>
+  <ArmPolishPanel_rect x="13" y="48" width="243" height="152"/>
+<!------武装打磨 end--------->
+ <!-----武装培育----->
+  <PetRaiseArmPanel width="443" height="280"/>
+  <PetRaiseArmPanel_raiseArm x="113" y="123"/>
+  <PetRaiseArmPanel_area x="270" y="40" width="152" height="230"/>
+  <PetRaiseArmPanel_composeBtn x="107" y="140"/>
+  <PetRaiseArmPanel_grid1 x="189" y="136"/>
+  <PetRaiseArmPanel_grid2 x="55" y="136"/>
+  <PetRaiseArmPanel_grid3 x="189" y="205"/>
+  <PetRaiseArmPanel_grid4 x="55" y="205"/>
+  <PetRaiseArmPanel_grid5 x="121" y="67"/>
+  <PetRaiseArmPanel_prelook x="124" y="69"/>
+  <PetRaiseArmPanel_pretxt x="117" y="50"/>
+  <PetRaiseArmPanel_effect x="5" y="24"/>
+<!-----武装培育 end----->
+
+<!-----灵符兑换 ----->
+<PromptExchangePanel width="360" height="140"/>
+<PromptExchangePanel_step x="78" y="40"/>
+<PromptExchangePanel_input x="78" y="65"/>
+<PromptExchangePanel_title x="150" y="10" size="14"/>
+<!-----灵符兑换 end----->
+
+<!-----仙缘进宝 ----->
+<XianYuanPanel width="559" height="390"/>
+<XianYuanPanel_P x="25" y="52"/>
+<XianYuanPanel_cardBg x="21" y="166" width="517" height="120"/>
+<XianYuanPanel_rewardBg x="305" y="301" width="138" height="65"/>
+<XianYuanPanel_card x="77" y="172"/>
+<XianYuanPanel_gift x="150" y="10" size="14"/>
+<XianYuanPanel_area x="21" y="292" width="270" height="84"/>
+<XianYuanPanel_ask x="454" y="303"/>
+<XianYuanPanel_refresh x="454" y="337"/>
+<XianYuanPanel_big x="434" y="62"/>
+<XianYuanPanel_frame x="20" y="44" width="516" height="118"/>
+<!-----仙缘进宝 end----->
+
+<!-----pk投注 ----->
+<BetPanel width="559" height="455"/>
+<BetPanel_tip x="22" y="405"/>
+<BetPanel_guess x="235" y="394"/>
+<BetReward width="307" height="231"/>
+<BetReward_guess x="85" y="140"/>
+<BetReward_reward x="35" y="110"/>
+<!-----pk投注 end----->
+
+<!-----至尊拼图 ----->
+<PuzzlePanel width="620" height="400"/>
+<PuzzlePanel_little x="45" y="57" width="212" height="212"/>
+<PuzzlePanel_big x="298" y="54" width="273" height="250"/>
+<PuzzlePanel_bigBtn x="52" y="272"/>
+<PuzzlePanel_patchBtn x="158" y="272 "/>
+<PuzzlePanel_feteBtn x="329" y="343"/>
+<PuzzlePanel_batchBtn x="466" y="343"/>
+<PuzzlePanel_txt x="324" y="315" width="221" height="18"/>
+<PuzzlePanel_area x="22" y="307" width="252" height="71"/>
+<!-----至尊拼图 end----->
+
+<!-----家园系统 ----->
+<HomePanel width="630" height="409"/>
+<HomePanel_fountain x="529" y="110"/>
+<HomePanel_farm x="399" y="285"/>
+<HomePanel_treasure x="523" y="144"/>
+<HomePanel_mw_farm x="112" y="244"/>
+<HomePanel_hall x="129" y="34"/>
+<HomePanel_luckTree x="326" y="126"/>
+<HomePanel_beast x="356" y="34 "/>
+<HomePanel_childHome x="8" y="74"/>
+<HomePanel_fruit x="7" y="241"/>
+<HomePanel_mountain x="484" y="34"/>
+<FarmPanel width="630" height="409"/>
+<FarmPanel_buy x="49" y="359"/>
+<FarmPanel_harvets x="295" y="358"/>
+<FarmPanel_qharvets x="453" y="358"/>
+<FarmPanel_combox x="49" y="330" width="144" height="80"/>
+<FarmPanel_txtMoney x="230" y="328"/>
+<FarmPanel_txtExc x="332" y="328"/>
+<FarmPanel_txtTime x="469" y="328"/>
+
+<!--- 家园大厅面板--->
+<HomeHallPanel width="240" height="323"/>
+<HomeHallPanel_ower x="30" y="49"/>
+<HomeHallPanel_level x="30" y="66"/>
+<HomeHallPanel_luxury x="30" y="84"/>
+<HomeHallPanel_durable x="30" y="100"/>
+<HomeHallPanel_wife x="30" y="115"/>
+<HomeHallPanel_repeiar x="78" y="281"/>
+<HomeHallPanel_close x="129" y="268"/>
+<HomeHallPanel_grid x="29" y="145" width="197" height="122"/>
+<HomeRepairPanel width="250" height="162"/>
+<!--- 家园招财树--->
+<HomeTreePanel width="478" height="390"/>
+<HomeTreePanel_buy x="156" y="68"/>
+<HomeTreePanel_call x="87" y="341"/>
+<HomeTreePanel_callLuck x="315" y="341"/>
+<HomeTreePanel_timeBar x="65" y="289"/>
+<HomeTreePanel_proBar x="265" y="263"/>
+<HomeTreePanel_tree x="37" y="123"/>
+<HomeTreePanel_manmon x="275" y="67"/>
+<HomeTreePanel_manIcon x="31" y="61"/>
+
+<!-----家园系统 end----->
+
+
+<!-----英雄升级系统 ----->
+<HeroUpPanel width="462" height="225"/>
+<HeroUpPanel_level x="329" y="59"/>
+<HeroUpPanel_list x="17" y="43" width="127" height="166"/>
+<HeroUpPanel_item x="164" y="53"/>
+<HeroUpPanel_btnUp x="348" y="171"/>
+<HeroUpPanel_luckTxt x="332" y="106"/>
+<HeroUpPanel_fullTxt x="25" y="9"/>
+
+<!-----英雄升级系统 end----->
+
+<!-----参赛名单start-------->
+<ContestantPanel width="395" height="386" />
+
+<!-----宠物融合面板start-------->
+<PetBlendPanel width="375" height="505" />
+
+</Panel>
