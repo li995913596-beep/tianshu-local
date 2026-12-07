@@ -4,7 +4,9 @@
 <UserLogin_inputBg1 x="126" y="50" width="110" height="25" />
 <UserLogin_inputBg2 x="126" y="84" width="110" height="25" />
 <UserLogin_username x="130" y="52" width="100" height="20" />
+<UserLogin_inputName x="130" y="52" width="100" height="20" />
 <UserLogin_password x="130" y="86" width="100" height="20" />
+<UserLogin_inputPassword x="130" y="86" width="100" height="20" />
 <UserLogin_loginBtn x="18" y="142" />
 <UserLogin_saveCB x="40" y="115" width="100" height="24" />
 <UserLogin_forceCB x="150" y="115" width="100" height="24" />
@@ -14,5 +16,7 @@
 <UserLogin_soundOffCB x="-220" y="265" width="90" height="223" />
 <UserLogin_textWelcome x="200" y="20" width="200" height="30" />
 <UserLogin_textUsername x="50" y="52" width="70" height="20" />
+<UserLogin_textName x="50" y="52" width="70" height="20" />
 <UserLogin_textPassword x="50" y="86" width="70" height="20" />
+<UserLogin_textPassWord x="50" y="86" width="70" height="20" />
 </layout>

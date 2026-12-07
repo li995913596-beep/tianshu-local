@@ -8,9 +8,9 @@
 <money></money>
 <remain></remain>
 <midrate></midrate>
-<web_btn_img></web_btn_img>
-<user_img></user_img>
-<welcome_img></welcome_img>
+<web_btn_img>loginwebsite</web_btn_img>
+<user_img>textloginuser</user_img>
+<welcome_img>loginweltianshu</welcome_img>
 <facebook></facebook>
 <tohave_petchest>false</tohave_petchest>
 <tohave_reg>false</tohave_reg>
