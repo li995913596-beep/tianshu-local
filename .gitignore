@@ -1,0 +1,7 @@
+.vscode/
+__pycache__/
+*.pyc
+*.har
+server.log
+server.err.log
+local_roles.json
