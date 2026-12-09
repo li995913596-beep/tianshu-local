@@ -7,6 +7,23 @@
 body { margin: 0; padding: 0; background: #000; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
 #container { width: 1005px; height: 600px; background: #111; }
 </style>
+<script>
+// Ruffle socketProxy: 将客户端对 127.0.0.1:7800 的 TCP Socket 转发到本地 WebSocket (7801)
+window.RufflePlayer = window.RufflePlayer || {};
+(function() {
+    var wsHost = window.location.hostname || "127.0.0.1";
+    var wsProto = window.location.protocol === "https:" ? "wss://" : "ws://";
+    var wsUrl = wsProto + wsHost + ":7801";
+    window.RufflePlayer.config = {
+        autoplay: "on",
+        unmuteOverlay: "hidden",
+        socketProxy: [
+            { host: "127.0.0.1", port: 7800, proxyUrl: wsUrl },
+            { host: "localhost", port: 7800, proxyUrl: wsUrl }
+        ]
+    };
+})();
+</script>
 </head>
 <body>
 <div id="container">
@@ -22,12 +39,21 @@ body { margin: 0; padding: 0; background: #000; display: flex; justify-content: 
 <script>
 // JS functions for ExternalInterface
 window.checkSoundPlugins = function() {
-    console.log("checkSoundPlugins called");
     return false;
 };
-window.getUserId = function() { return ""; };
+window.getUserId = function() { return "test"; };
 window.insertJs = function(url) { console.log("insertJs:", url); };
-window.setcookie = function(n, v, d) { console.log("setcookie:", n, v); };
+window.setcookie = function(n, v, d) {
+    try { localStorage.setItem("tianshu_cookie_" + n, String(v)); } catch (e) {}
+};
+window.getcookie = function(n) {
+    try {
+        var val = localStorage.getItem("tianshu_cookie_" + n);
+        if (val !== null) return val;
+    } catch (e) {}
+    if (n === "loginStatus") return "true,test,false";
+    return "fail";
+};
 
 console.log("Page loaded, waiting for Ruffle...");
 </script>

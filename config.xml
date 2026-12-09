@@ -6,10 +6,10 @@
 <username>test</username>
 <password>123456</password>
 <policy_url></policy_url>
-<login>0</login>
+<login>1</login>
 <debug>1</debug>
 <multiopen>1</multiopen>
-<localconnection>0</localconnection>
+<localconnection>2</localconnection>
 <operation_com>0</operation_com>
 <sound_url>./sound/</sound_url>
 <resource_url>./</resource_url>
